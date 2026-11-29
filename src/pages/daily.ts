@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261130Zh from "../content/daily/2026-11-30.zh.html";
+import daily20261130En from "../content/daily/2026-11-30.en.html";
 import daily20261129Zh from "../content/daily/2026-11-29.zh.html";
 import daily20261129En from "../content/daily/2026-11-29.en.html";
 import daily20261128Zh from "../content/daily/2026-11-28.zh.html";
@@ -259,6 +261,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-11-30",
+    cover: "/covers/daily/2026-11-30.jpg",
+    meta: {
+      zh: { title: "2026年11月30日宜忌·猴", description: "2026年11月30日黄历宜忌：戊申猴日天刑黑道值日，母仓、除神两吉在列，宜祭祀、沐浴、捕捉、畋猎、结网、扫舍六事，忌嫁娶、纳采、订盟、安床、动土、破土、安葬七事；劫煞、月害、地囊、五离随之，大驿土纳音，冲虎煞南，农历十月廿二；生肖猴今日运势与「五离月害：拆合之神」科普。" },
+      en: { title: "Daily Almanac — November 30, 2026 (Monkey)", description: "Daily almanac for November 30, 2026: a Wù Shēn Monkey day under Tiānxíng 天刑, the Heavenly Punishment of the Black Path, with the Mother's Granary and the Removal Spirit opening a narrow lane of six favorable matters from worship and bathing through capturing, hunting, net-weaving and sweeping the house, while marriage, proposal gifts, betrothal pledges, setting the bed, breaking ground and burial stay avoided under the Robbery Sha, the Month Harm, the Earth's Pouch and the Five Partings; a Great Post-Road Earth day clashing the Tiger with the Sha in the South, the twenty-second day of the tenth lunar month; Monkey fortunes today and an insight into the bond-breaking spirits: how the Five Partings and the six harms are born from harmonies clashed apart." },
+    },
+    content: { zh: daily20261130Zh, en: daily20261130En },
+  },
   {
     date: "2026-11-29",
     cover: "/covers/daily/2026-11-29.jpg",
