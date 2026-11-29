@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import weekly20261130Zh from "../content/weekly/2026-11-30.zh.html";
+import weekly20261130En from "../content/weekly/2026-11-30.en.html";
 import weekly20261116Zh from "../content/weekly/2026-11-16.zh.html";
 import weekly20261116En from "../content/weekly/2026-11-16.en.html";
 import weekly20261109Zh from "../content/weekly/2026-11-09.zh.html";
@@ -48,6 +50,20 @@ export const WEEKLY_ARCHIVE_META = {
 } as const;
 
 export const WEEKLY_POSTS: readonly WeeklyPost[] = [
+  {
+    monday: "2026-11-30",
+    meta: {
+      zh: {
+        title: "十二生肖一周运势（2026年11月30日–12月6日）",
+        description: "2026年11月30日至12月6日十二生肖每周运势：特吉生肖龙、鼠、牛，次吉生肖蛇、虎、兔，属羊者本周宜守；周一戊申天刑凶日冲虎宜项精简，周二己酉朱雀凶日宜项众多、开市纳财皆宜，周三庚戌金匮吉日冲龙宜祭祀理发置产，周四辛亥天德吉日冲蛇馀事勿取，周五壬子白虎凶日冲马却宜项全周最丰、嫁娶移徙入宅修造皆宜，周六癸丑玉堂吉日冲羊宜塑绘会亲友，周日甲寅天牢凶日冲猴宜纳采开市交易立券；逐日干支速览与每日冲忌提醒。",
+      },
+      en: {
+        title: "Weekly Horoscope for All 12 Zodiacs — Nov 30–Dec 6, 2026",
+        description: "Weekly fortune for all twelve Chinese zodiac signs, November 30–December 6, 2026: Dragon, Rat and Ox top the luckiest signs with Snake, Tiger and Rabbit following, while Goat is advised to play it safe; Monday's Heavenly Punishment day keeps the almanac spare, Tuesday's Vermilion Bird day runs rich with market openings and wealth-taking favored, Wednesday's Golden Chest day suits haircuts and property purchases, Thursday's Heavenly Virtue day marks nothing else advisable, Friday's White Tiger day carries the week's richest almanac with weddings, moving in and construction favored, Saturday's Jade Hall day favors icon-painting and gatherings, and Sunday's Heavenly Prison day closes with betrothal, market openings and contracts favored; plus a day-by-day stems-and-branches overview with daily clash alerts.",
+      },
+    },
+    content: { zh: weekly20261130Zh, en: weekly20261130En },
+  },
   {
     monday: "2026-11-16",
     meta: {
