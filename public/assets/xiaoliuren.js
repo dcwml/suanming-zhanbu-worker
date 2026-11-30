@@ -363,26 +363,23 @@
     return html;
   }
 
-  /* ---------- 五行定祸福卡（月宫=环境、落宫=个人） ---------- */
+  /* ---------- 五行定祸福卡（月宫=环境、落宫=个人） ----------
+     关系统行按生克公式方向书写（发生方在前，如 木生火、金克木），与破解句口径一致：
+     月生落/月克月段序为环境→个人，落生月/落克月段序为个人→环境。 */
   function renderFortuneCard(f) {
     var MB = WUXING.bits[f.monthElement];
     var RB = WUXING.bits[f.resultElement];
     var glyph = f.relation === "比和" ? T.relMatch : f.relation === "月生落" || f.relation === "落生月" ? T.relGenerate : T.relOvercome;
+    var segMonth = LANG === "zh"
+      ? esc(T.monthPalace) + "·" + esc(f.monthElement) + "（" + esc(T.envLabel) + "）"
+      : esc(T.monthPalace) + " · " + esc(MB.en) + " (" + esc(T.envLabel) + ")";
+    var segResult = LANG === "zh"
+      ? esc(T.resultPalace) + "·" + esc(f.resultElement) + "（" + esc(T.selfLabel) + "）"
+      : esc(T.resultPalace) + " · " + esc(RB.en) + " (" + esc(T.selfLabel) + ")";
+    var segs = f.relation === "落生月" || f.relation === "落克月" ? [segResult, segMonth] : [segMonth, segResult];
     var html = '<div class="xiaoliuren-fortune" data-fortune="' + esc(f.grade) + '">';
     html += "<h3>" + esc(T.fortuneTitle) + "</h3>";
-    html += '<p class="xiaoliuren-fortune-rel">';
-    if (LANG === "zh") {
-      html += esc(T.monthPalace) + "·" + esc(f.monthElement) + "（" + esc(T.envLabel) + "）";
-    } else {
-      html += esc(T.monthPalace) + " · " + esc(MB.en) + " (" + esc(T.envLabel) + ")";
-    }
-    html += '<span class="rel-glyph">' + esc(glyph) + "</span>";
-    if (LANG === "zh") {
-      html += esc(T.resultPalace) + "·" + esc(f.resultElement) + "（" + esc(T.selfLabel) + "）";
-    } else {
-      html += esc(T.resultPalace) + " · " + esc(RB.en) + " (" + esc(T.selfLabel) + ")";
-    }
-    html += "</p>";
+    html += '<p class="xiaoliuren-fortune-rel">' + segs[0] + '<span class="rel-glyph">' + esc(glyph) + "</span>" + segs[1] + "</p>";
     html += '<div class="xiaoliuren-fortune-grade">' + esc(LANG === "zh" ? f.grade : WUXING.grades[f.grade].en) + "</div>";
     html += '<p class="xiaoliuren-fortune-verdict">' + esc(WUXING.grades[f.grade].verdict[LANG]) + "</p>";
     if (f.remedy) {
