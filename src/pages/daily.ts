@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261201Zh from "../content/daily/2026-12-01.zh.html";
+import daily20261201En from "../content/daily/2026-12-01.en.html";
 import daily20261130Zh from "../content/daily/2026-11-30.zh.html";
 import daily20261130En from "../content/daily/2026-11-30.en.html";
 import daily20261129Zh from "../content/daily/2026-11-29.zh.html";
@@ -261,6 +263,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-01",
+    cover: "/covers/daily/2026-12-01.jpg",
+    meta: {
+      zh: { title: "2026年12月1日宜忌·鸡", description: "2026年12月1日黄历宜忌：己酉鸡日朱雀黑道值日而八吉压四凶，月德、天恩、母仓、时阳、生气、圣心、除神、鸣吠齐聚，宜开市、纳财、出行、祭祀、祈福、问名、起基、定磉、置产、动土等二十一事，忌移徙、入宅、出火、入殓、安葬五事；灾煞、天火、五离随之，大驿土纳音，冲兔煞东，农历十月廿三；生肖鸡今日运势与「天恩十五日」科普。" },
+      en: { title: "Daily Almanac — December 1, 2026 (Rooster)", description: "Daily almanac for December 1, 2026: a Jǐ Yǒu Rooster day under Zhūquè 朱雀 of the Black Path yet turned workable as eight auspicious spirits — Yuèdé, Tiān'ēn, Mǔcāng, Shíyáng, Shēngqì, Shèngxīn, Chúshén and Míngfèi — outnumber four baleful ones, opening twenty-one favorable matters from opening a business, collecting wealth, travel, worship and laying foundations to breaking ground, while moving house, entering a new home, relocating the stove fire, encoffining and burial stay avoided under Tiānhuǒ, Zāishà and Wǔlí; a Great Post-Road Earth day clashing the Rabbit with the Sha in the East, the twenty-third day of the tenth lunar month; Rooster fortunes today and an insight into the fifteen Heavenly Grace (Tiān'ēn) days." },
+    },
+    content: { zh: daily20261201Zh, en: daily20261201En },
+  },
   {
     date: "2026-11-30",
     cover: "/covers/daily/2026-11-30.jpg",
