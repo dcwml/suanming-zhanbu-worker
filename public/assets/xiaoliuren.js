@@ -14,6 +14,10 @@
       lunarLabel: "农历",
       monthPalace: "月宫", dayPalace: "日宫", resultPalace: "落宫",
       verseTitle: "落宫口诀",
+      fortuneTitle: "五行定祸福",
+      envLabel: "环境", selfLabel: "个人",
+      relGenerate: "生", relOvercome: "克", relMatch: "比和",
+      fortuneNote: "依民间通行口径，属民俗文化参考",
       loading: "正在解读…", retry: "重试", failed: "解读失败：",
       noQuestion: "请先输入所求之事",
       invalidNumbers: "请输入 1 到 100000 之间的三个整数",
@@ -35,6 +39,10 @@
       lunarLabel: "Lunar",
       monthPalace: "Month palace", dayPalace: "Day palace", resultPalace: "Result palace",
       verseTitle: "Result palace verse",
+      fortuneTitle: "Five-Element Verdict",
+      envLabel: "Environment", selfLabel: "You",
+      relGenerate: "generates", relOvercome: "overcomes", relMatch: "matches",
+      fortuneNote: "Per prevailing folk usage; offered for cultural reference.",
       loading: "Interpreting…", retry: "Retry", failed: "Reading failed: ",
       noQuestion: "Please enter your question first",
       invalidNumbers: "Please enter three integers between 1 and 100000",
@@ -121,6 +129,85 @@
       },
     },
   ];
+
+  /* ---------- 五行定祸福（民间生克断；与后端 src/xiaoliuren/wuxing.ts 同表同逻辑） ----------
+     月宫=环境、落宫=个人：月生落大福、落克月小福、月克落大祸（通关化解）、落生月小祸（补益化解）、比和中平。 */
+  var WUXING = {
+    generates: { 木: "火", 火: "土", 土: "金", 金: "水", 水: "木" },
+    generatedBy: { 火: "木", 土: "火", 金: "土", 水: "金", 木: "水" },
+    overcomes: { 木: "土", 土: "水", 水: "火", 火: "金", 金: "木" },
+    bits: {
+      木: { en: "Wood", dir: { zh: "东方", en: "east" }, color: { zh: "青绿", en: "green" }, hour: { zh: "寅卯之时", en: "the yin–mao hours (3–7 a.m.)" } },
+      火: { en: "Fire", dir: { zh: "南方", en: "south" }, color: { zh: "红", en: "red" }, hour: { zh: "巳午之时", en: "the si–wu hours (9 a.m.–1 p.m.)" } },
+      土: { en: "Earth", dir: { zh: "西南", en: "southwest" }, color: { zh: "黄", en: "yellow" }, hour: { zh: "辰戌丑未之时", en: "the chen–xu–chou–wei hours" } },
+      金: { en: "Metal", dir: { zh: "西方", en: "west" }, color: { zh: "白", en: "white" }, hour: { zh: "申酉之时", en: "the shen–you hours (3–7 p.m.)" } },
+      水: { en: "Water", dir: { zh: "北方", en: "north" }, color: { zh: "黑蓝", en: "dark blue or black" }, hour: { zh: "亥子之时", en: "the hai–zi hours (9 p.m.–1 a.m.)" } },
+    },
+    grades: {
+      大福: {
+        en: "Great Fortune",
+        verdict: { zh: "环境生身，是为大福：外境相扶，所求易成，宜乘势而进。", en: "The environment nourishes you — great fortune: circumstances lend a helping hand and the matter comes easy; press ahead on this momentum." },
+      },
+      小福: {
+        en: "Minor Fortune",
+        verdict: { zh: "我克外境，是为小福：事可为而须费力，宜主动经营，不宜坐等。", en: "You hold the upper hand over circumstances — minor fortune: the matter is within reach but takes effort; manage it actively rather than sit and wait." },
+      },
+      中: {
+        en: "Neutral",
+        verdict: { zh: "两宫比和，不生不克，是为中平：不进不退，守常则安。", en: "Both palaces share one element — neither generating nor overcoming — a neutral verdict: hold your usual course and things stay calm." },
+      },
+      小祸: {
+        en: "Minor Misfortune",
+        verdict: { zh: "我生外境，是为小祸：气力外泄，得不偿失，宜节力守持。", en: "Your energy drains outward — minor misfortune: what you give out outweighs what you get back; conserve your strength and hold what you have." },
+      },
+      大祸: {
+        en: "Great Misfortune",
+        verdict: { zh: "外境克身，是为大祸：外力相压，强进有损，宜缓宜避。", en: "The environment bears down on you — great misfortune: outside pressure mounts; forcing ahead brings loss — slow down and steer clear." },
+      },
+    },
+    relations: {
+      月生落: { zh: "环境生身", en: "the environment nourishes you" },
+      落生月: { zh: "我生外境", en: "your energy drains outward" },
+      月克落: { zh: "环境克身", en: "the environment overcomes you" },
+      落克月: { zh: "我克外境", en: "you hold the upper hand" },
+      比和: { zh: "不生不克", en: "neither generates nor overcomes" },
+    },
+  };
+
+  function deriveWuxing(monthPalace, resultPalace) {
+    var M = monthPalace.element.zh;
+    var R = resultPalace.element.zh;
+    var relation;
+    if (M === R) relation = "比和";
+    else if (WUXING.generates[M] === R) relation = "月生落";
+    else if (WUXING.overcomes[M] === R) relation = "月克落";
+    else if (WUXING.generates[R] === M) relation = "落生月";
+    else relation = "落克月";
+    var grade = relation === "比和" ? "中" : relation === "月生落" ? "大福" : relation === "月克落" ? "大祸" : relation === "落生月" ? "小祸" : "小福";
+    var remedy = null;
+    if (relation === "月克落") {
+      var bridge = WUXING.generates[M];
+      remedy = {
+        mode: "通关",
+        element: bridge,
+        sentence: {
+          zh: "破解之方：" + M + "克" + R + "，以" + bridge + "通关——宜" + WUXING.bits[bridge].dir.zh + "、" + WUXING.bits[bridge].color.zh + "色系，择" + WUXING.bits[bridge].hour.zh + "另起一课再问。",
+          en: "Remedy: " + WUXING.bits[M].en + " overcomes " + WUXING.bits[R].en + " — let " + WUXING.bits[bridge].en + " bridge the two. Favor the " + WUXING.bits[bridge].dir.en + ", " + WUXING.bits[bridge].color.en + " tones; cast anew in " + WUXING.bits[bridge].hour.en + ".",
+        },
+      };
+    } else if (relation === "落生月") {
+      var boost = WUXING.generatedBy[R];
+      remedy = {
+        mode: "补益",
+        element: boost,
+        sentence: {
+          zh: "补益之方：" + R + "生" + M + "，泄身太过，以" + boost + "补身——宜" + WUXING.bits[boost].dir.zh + "、" + WUXING.bits[boost].color.zh + "色系，择" + WUXING.bits[boost].hour.zh + "再问。",
+          en: "Remedy: " + WUXING.bits[R].en + " feeds " + WUXING.bits[M].en + ", draining your element — reinforce with " + WUXING.bits[boost].en + ". Favor the " + WUXING.bits[boost].dir.en + ", " + WUXING.bits[boost].color.en + " tones; ask again in " + WUXING.bits[boost].hour.en + ".",
+        },
+      };
+    }
+    return { monthElement: M, resultElement: R, relation: relation, grade: grade, remedy: remedy };
+  }
 
   var ZHI = ["子", "丑", "寅", "卯", "辰", "巳", "午", "未", "申", "酉", "戌", "亥"];
 
@@ -276,6 +363,36 @@
     return html;
   }
 
+  /* ---------- 五行定祸福卡（月宫=环境、落宫=个人） ---------- */
+  function renderFortuneCard(f) {
+    var MB = WUXING.bits[f.monthElement];
+    var RB = WUXING.bits[f.resultElement];
+    var glyph = f.relation === "比和" ? T.relMatch : f.relation === "月生落" || f.relation === "落生月" ? T.relGenerate : T.relOvercome;
+    var html = '<div class="xiaoliuren-fortune" data-fortune="' + esc(f.grade) + '">';
+    html += "<h3>" + esc(T.fortuneTitle) + "</h3>";
+    html += '<p class="xiaoliuren-fortune-rel">';
+    if (LANG === "zh") {
+      html += esc(T.monthPalace) + "·" + esc(f.monthElement) + "（" + esc(T.envLabel) + "）";
+    } else {
+      html += esc(T.monthPalace) + " · " + esc(MB.en) + " (" + esc(T.envLabel) + ")";
+    }
+    html += '<span class="rel-glyph">' + esc(glyph) + "</span>";
+    if (LANG === "zh") {
+      html += esc(T.resultPalace) + "·" + esc(f.resultElement) + "（" + esc(T.selfLabel) + "）";
+    } else {
+      html += esc(T.resultPalace) + " · " + esc(RB.en) + " (" + esc(T.selfLabel) + ")";
+    }
+    html += "</p>";
+    html += '<div class="xiaoliuren-fortune-grade">' + esc(LANG === "zh" ? f.grade : WUXING.grades[f.grade].en) + "</div>";
+    html += '<p class="xiaoliuren-fortune-verdict">' + esc(WUXING.grades[f.grade].verdict[LANG]) + "</p>";
+    if (f.remedy) {
+      html += '<p class="xiaoliuren-fortune-remedy">' + esc(f.remedy.sentence[LANG]) + "</p>";
+    }
+    html += '<p class="xiaoliuren-fortune-note">' + esc(T.fortuneNote) + "</p>";
+    html += "</div>";
+    return html;
+  }
+
   function showResult(chart) {
     var meta = chart.meta;
     var labels = [T.monthPalace, T.dayPalace, T.resultPalace];
@@ -292,6 +409,7 @@
       html += palaceCard(labels[i], PALACES[chart.palaces[i]], i === 2);
     }
     html += "</div>";
+    html += renderFortuneCard(deriveWuxing(PALACES[chart.palaces[0]], PALACES[chart.palaces[2]]));
     var result = PALACES[chart.palaces[2]];
     html += '<div class="xiaoliuren-verse">';
     html += "<h3>" + esc(T.verseTitle) + "</h3>";

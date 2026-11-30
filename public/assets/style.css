@@ -522,6 +522,19 @@ code {
 .xiaoliuren-grade[data-grade="大吉"], .xiaoliuren-grade[data-grade="吉"] { color: #1e7e34; }
 .xiaoliuren-grade[data-grade="平"] { color: var(--muted); }
 .xiaoliuren-grade[data-grade="凶"] { color: #c0392b; }
+.xiaoliuren-fortune { max-width: 34rem; margin: 0 auto 1.5rem; padding: 1rem 1.2rem; border: 1px solid var(--border, #e0e0e0); border-radius: 8px; text-align: center; }
+.xiaoliuren-fortune h3 { margin: 0 0 0.6rem; font-size: 1.05rem; }
+.xiaoliuren-fortune-rel { margin: 0.2rem 0; font-size: 1rem; }
+.xiaoliuren-fortune-rel .rel-glyph { display: inline-block; margin: 0 0.6rem; padding: 0 0.6rem; border: 1px solid currentColor; border-radius: 999px; font-size: 0.85rem; }
+.xiaoliuren-fortune-grade { display: inline-block; margin: 0.5rem 0 0.3rem; padding: 0.15rem 1.1rem; border-radius: 999px; font-size: 1.05rem; font-weight: 700; border: 1px solid currentColor; }
+.xiaoliuren-fortune-verdict { margin: 0.3rem 0 0; line-height: 1.7; }
+.xiaoliuren-fortune-remedy { margin: 0.7rem 0 0; padding-top: 0.7rem; border-top: 1px dashed var(--border, #e0e0e0); font-size: 0.92rem; line-height: 1.7; text-align: left; }
+.xiaoliuren-fortune-note { margin: 0.7rem 0 0; color: var(--muted); font-size: 0.8rem; }
+.xiaoliuren-fortune[data-fortune="大福"] .rel-glyph, .xiaoliuren-fortune[data-fortune="大福"] .xiaoliuren-fortune-grade,
+.xiaoliuren-fortune[data-fortune="小福"] .rel-glyph, .xiaoliuren-fortune[data-fortune="小福"] .xiaoliuren-fortune-grade { color: #1e7e34; }
+.xiaoliuren-fortune[data-fortune="中"] .rel-glyph, .xiaoliuren-fortune[data-fortune="中"] .xiaoliuren-fortune-grade { color: var(--muted, #888); }
+.xiaoliuren-fortune[data-fortune="小祸"] .rel-glyph, .xiaoliuren-fortune[data-fortune="小祸"] .xiaoliuren-fortune-grade { color: #c0392b; }
+.xiaoliuren-fortune[data-fortune="大祸"] .rel-glyph, .xiaoliuren-fortune[data-fortune="大祸"] .xiaoliuren-fortune-grade { color: #8b1a12; }
 .xiaoliuren-verse { max-width: 34rem; margin: 0 auto; text-align: center; }
 .xiaoliuren-verse h3 { margin: 1rem 0 0.4rem; font-size: 1.05rem; }
 .xiaoliuren-omen { font-weight: 600; margin: 0.3rem 0; }

@@ -24,6 +24,13 @@ describe("xiaoliuren buildSystemPrompt", () => {
     expect(buildSystemPrompt("en")).toContain("artificial intelligence");
     expect(buildSystemPrompt("zh")).not.toMatch(/AI|LLM/i);
   });
+
+  it("requires a closing remedy section with folk-boundary constraints", () => {
+    expect(buildSystemPrompt("zh")).toContain("趋避之方");
+    expect(buildSystemPrompt("zh")).toContain("不涉及符咒");
+    expect(buildSystemPrompt("en")).toContain("Ways of Remedy");
+    expect(buildSystemPrompt("en")).toContain("never charms");
+  });
 });
 
 describe("xiaoliuren buildUserPrompt", () => {
@@ -36,6 +43,8 @@ describe("xiaoliuren buildUserPrompt", () => {
     expect(p).toContain("月宫：大安（青龙·木·大吉）");
     expect(p).toContain("日宫：速喜（朱雀·火·吉）");
     expect(p).toContain("落宫：速喜（朱雀·火·吉）");
+    expect(p).toContain("五行断：月宫属木，落宫属火，木生火——环境生身，定为「大福」。");
+    expect(p).toContain("「趋避之方」");
     expect(p).toContain("速喜喜来临");
     expect(p).toContain("500 字左右");
   });
@@ -46,6 +55,8 @@ describe("xiaoliuren buildUserPrompt", () => {
     expect(p).toContain("所报数字：3、5、7");
     expect(p).not.toContain("公历时刻");
     expect(p).toContain("落宫：大安（青龙·木·大吉）");
+    expect(p).toContain("五行断：月宫属火，落宫属木，木生火——我生外境，定为「小祸」。");
+    expect(p).toContain("补益之方：木生火，泄身太过，以水补身——宜北方、黑蓝色系，择亥子之时再问。");
     expect(p).toContain("大安事事昌");
   });
 
@@ -57,6 +68,7 @@ describe("xiaoliuren buildUserPrompt", () => {
     expect(p).toContain("Casting method: time casting");
     expect(p).toContain("Month palace: 大安 (Da An (Great Peace) — Green Dragon, Wood, Great Fortune)");
     expect(p).toContain("Result palace: 速喜 (Su Xi (Swift Joy) — Vermilion Bird, Fire, Favorable)");
+    expect(p).toContain("Five-element verdict: month palace Wood, result palace Fire; Wood generates Fire — the environment nourishes you, graded 大福 (Great Fortune).");
     expect(p).toContain("About 400 words");
   });
 });
