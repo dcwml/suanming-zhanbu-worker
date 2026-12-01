@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261202Zh from "../content/daily/2026-12-02.zh.html";
+import daily20261202En from "../content/daily/2026-12-02.en.html";
 import daily20261201Zh from "../content/daily/2026-12-01.zh.html";
 import daily20261201En from "../content/daily/2026-12-01.en.html";
 import daily20261130Zh from "../content/daily/2026-11-30.zh.html";
@@ -263,6 +265,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-02",
+    cover: "/covers/daily/2026-12-02.jpg",
+    meta: {
+      zh: { title: "2026年12月2日宜忌·狗", description: "2026年12月2日黄历宜忌：庚戌狗日金匮黄道值日，天德合、月空、天恩、益后、金匮五吉照应，月煞、月虚、血支、五虚并临，宜祭祀、理发、置产、塞穴、除服、成服、移柩、入殓、破土、安葬十事，忌嫁娶、入宅、安床、掘井、开光五事；钗钏金纳音开篇，冲龙煞北，农历十月廿四；生肖狗今日运势与「月虚与五虚：黄道日何以忌入宅嫁娶」科普。" },
+      en: { title: "Daily Almanac — December 2, 2026 (Dog)", description: "Daily almanac for December 2, 2026: a Gēng Xū Dog day under Jīnkuì 金匮, the Golden Coffer of the Yellow Path, with five auspicious spirits — Tiāndéhé, Yuèkōng, Tiān'ēn, Yìhòu and Jīnkuì — balanced by Yuèshà, Yuèxū, Xuèzhī and Wǔxū, opening ten favorable matters from worship, haircut, acquiring property and sealing holes to mourning and burial rites while marriage, entering a new home, setting the bed, digging a well and consecration stay avoided; opening the Hairpin and Bracelet Metal pair, clashing the Dragon with the Sha in the North, the twenty-fourth day of the tenth lunar month; Dog fortunes today and an insight into Monthly Emptiness and the Five Emptinesses." },
+    },
+    content: { zh: daily20261202Zh, en: daily20261202En },
+  },
   {
     date: "2026-12-01",
     cover: "/covers/daily/2026-12-01.jpg",
