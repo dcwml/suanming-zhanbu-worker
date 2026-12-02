@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261203Zh from "../content/daily/2026-12-03.zh.html";
+import daily20261203En from "../content/daily/2026-12-03.en.html";
 import daily20261202Zh from "../content/daily/2026-12-02.zh.html";
 import daily20261202En from "../content/daily/2026-12-02.en.html";
 import daily20261201Zh from "../content/daily/2026-12-01.zh.html";
@@ -265,6 +267,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-03",
+    cover: "/covers/daily/2026-12-03.jpg",
+    meta: {
+      zh: { title: "2026年12月3日宜忌·猪", description: "2026年12月3日黄历宜忌：辛亥猪日天德黄道值日而月建当值，天恩、王日、续世、宝光四吉照应，月刑、九坎、九焦、血忌、重日环列，宜祭祀、沐浴、出行三事馀事勿取，忌开市、动土、破土、行丧、安葬五事，钗钏金纳音续章，冲蛇煞西，农历十月廿五；生肖猪今日运势与「月建当值：建除十二神之首的建日」科普。" },
+      en: { title: "Daily Almanac — December 3, 2026 (Pig)", description: "Daily almanac for December 3, 2026: a Xīn Hài Pig day under Tiāndé 天德, the Heavenly Virtue of the Yellow Path, with four auspicious spirits — Tiān'ēn, Wángrì, Xùshì and Bǎoguāng — facing Yuèjiàn, the Monthly Establish, joined by Yuèxíng, Jiǔkǎn, Jiǔjiāo, Xuèjì and Chòngrì, opening only worship, bathing and travel with all other matters set aside while opening a business, breaking ground, funeral procession and burial stay avoided; continuing the Hairpin and Bracelet Metal pair, clashing the Snake with the Sha in the West, the twenty-fifth day of the tenth lunar month; Pig fortunes today and an insight into the Establish, chief of the twelve Establish-and-Remove gods." },
+    },
+    content: { zh: daily20261203Zh, en: daily20261203En },
+  },
   {
     date: "2026-12-02",
     cover: "/covers/daily/2026-12-02.jpg",
