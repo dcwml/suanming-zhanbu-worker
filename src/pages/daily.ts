@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261204Zh from "../content/daily/2026-12-04.zh.html";
+import daily20261204En from "../content/daily/2026-12-04.en.html";
 import daily20261203Zh from "../content/daily/2026-12-03.zh.html";
 import daily20261203En from "../content/daily/2026-12-03.en.html";
 import daily20261202Zh from "../content/daily/2026-12-02.zh.html";
@@ -267,6 +269,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-04",
+    cover: "/covers/daily/2026-12-04.jpg",
+    meta: {
+      zh: { title: "2026年12月4日宜忌·鼠", description: "2026年12月4日黄历宜忌：壬子鼠日白虎黑道值日而六吉化煞，天恩、官日、天马、吉期、要安、鸣吠对齐聚，大时、大败、咸池、四忌、六蛇、复日、白虎、岁薄在列，宜嫁娶、出行、会亲友、移徙、入宅、修造、动土、扫舍等二十二事，忌开市、纳采、造庙、安床、开渠、安葬六事，桑柘木纳音开篇，冲马煞南，农历十月廿六；生肖鼠今日运势与「重日与复日：吉事不忌重、凶事最忌重」科普。" },
+      en: { title: "Daily Almanac — December 4, 2026 (Rat)", description: "Daily almanac for December 4, 2026: a Rén Zǐ Rat day under Báihǔ 白虎, the White Tiger of the Black Path, balanced as six auspicious spirits — Tiān'ēn, Guānrì, Tiānmǎ, Jíqī, Yào'ān and Míngfèiduì — answer Dàshí, Dàbài, Xiánchí, Sìjì, Liùshé, Fùrì, Báihǔ and Suìbó, opening twenty-two favorable matters from marriage, travel, moving house, entering a new home and renovation to sweeping the house while opening a business, proposal gifts, building a temple, setting the bed, digging a canal and burial stay avoided; opening the Mulberry Wood pair, clashing the Horse with the Sha in the South, the twenty-sixth day of the tenth lunar month; Rat fortunes today and an insight into Chòngrì and Fùrì, the Double and Repeat Days." },
+    },
+    content: { zh: daily20261204Zh, en: daily20261204En },
+  },
   {
     date: "2026-12-03",
     cover: "/covers/daily/2026-12-03.jpg",
