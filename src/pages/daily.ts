@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261208Zh from "../content/daily/2026-12-08.zh.html";
+import daily20261208En from "../content/daily/2026-12-08.en.html";
 import daily20261204Zh from "../content/daily/2026-12-04.zh.html";
 import daily20261204En from "../content/daily/2026-12-04.en.html";
 import daily20261203Zh from "../content/daily/2026-12-03.zh.html";
@@ -269,6 +271,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-08",
+    cover: "/covers/daily/2026-12-08.jpg",
+    meta: {
+      zh: { title: "2026年12月8日宜忌·龙", description: "2026年12月8日黄历宜忌：丙辰龙日天牢黑道值日而六吉化煞，月空、三合、临日、时阴、天仓、圣心齐聚，死气、天牢在列，宜入宅、安床、开光、祭祀、出火、拆卸、动土、挂匾、入殓、破土、安葬、纳畜十二事，忌嫁娶、开市、作灶、置产、作梁、伐木六事，沙中土纳音，冲狗煞南，农历十月三十晦日；生肖龙今日运势与「晦日送穷：月尽之夜的送旧风俗」科普。" },
+      en: { title: "Daily Almanac — December 8, 2026 (Dragon)", description: "Daily almanac for December 8, 2026: a Bǐng Chén Dragon day under Tiānláo 天牢, the Heavenly Prison of the Black Path, answered by six auspicious spirits — Yuèkōng, Sānhé, Línrì, Shíyīn, Tiāncāng and Shèngxīn — against Sǐqì and Tiānláo, opening twelve favorable matters from moving in, setting the bed, consecration, worship, kindling the hearth and hanging plaques to burial and taking in livestock while marriages, business openings, stove-building, property purchases, beams and felling stay avoided; Earth in the Sand Na Yin, clashing the Dog with the Sha in the South, the thirtieth day of the tenth lunar month — the Obscure Day; Dragon fortunes today and an insight into sending off the poor on the Obscure Day." },
+    },
+    content: { zh: daily20261208Zh, en: daily20261208En },
+  },
   {
     date: "2026-12-04",
     cover: "/covers/daily/2026-12-04.jpg",
