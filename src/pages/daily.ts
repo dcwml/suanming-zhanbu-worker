@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261209Zh from "../content/daily/2026-12-09.zh.html";
+import daily20261209En from "../content/daily/2026-12-09.en.html";
 import daily20261208Zh from "../content/daily/2026-12-08.zh.html";
 import daily20261208En from "../content/daily/2026-12-08.en.html";
 import daily20261204Zh from "../content/daily/2026-12-04.zh.html";
@@ -271,6 +273,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-09",
+    cover: "/covers/daily/2026-12-09.jpg",
+    meta: {
+      zh: { title: "2026年12月9日宜忌·蛇", description: "2026年12月9日黄历宜忌：丁巳蛇日玄武黑道值日又逢冬令四废，月德合、五富、不将、益后四吉照应，劫煞、小耗、四废、重日、元武并临，宜祭祀、解除、馀事勿取，忌诸事不宜，沙中土纳音收官，冲猪煞东，农历冬月初一朔日；生肖蛇今日运势与「四废日：冬月何以诸事不宜」科普。" },
+      en: { title: "Daily Almanac — December 9, 2026 (Snake)", description: "Daily almanac for December 9, 2026: a Dīng Sì Snake day under Xuánwǔ 玄武 of the Black Path and winter's Sìfèi 四废 (Four Wastes), with four auspicious spirits — Yuèdéhé, Wǔfù, Bùjiāng and Yìhòu — facing Jiéshà, Xiǎohào, Sìfèi, Chòngrì and Yuánwǔ, narrowing favorable matters to worship, cleansing and setting all other matters aside while major undertakings stay avoided; concluding the Earth in the Sand Na Yin pair, clashing the Pig with the Sha in the East, the first day of the eleventh lunar month; Snake fortunes today and an insight into the Four Wastes day." },
+    },
+    content: { zh: daily20261209Zh, en: daily20261209En },
+  },
   {
     date: "2026-12-08",
     cover: "/covers/daily/2026-12-08.jpg",
