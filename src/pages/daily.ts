@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261210Zh from "../content/daily/2026-12-10.zh.html";
+import daily20261210En from "../content/daily/2026-12-10.en.html";
 import daily20261209Zh from "../content/daily/2026-12-09.zh.html";
 import daily20261209En from "../content/daily/2026-12-09.en.html";
 import daily20261208Zh from "../content/daily/2026-12-08.zh.html";
@@ -273,6 +275,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-10",
+    cover: "/covers/daily/2026-12-10.jpg",
+    meta: {
+      zh: { title: "2026年12月10日宜忌·马", description: "2026年12月10日黄历宜忌：戊午马日司命黄道值日而月破大耗当头，阳德、六仪、续世、解神四吉环列，灾煞、天火、血忌、五虚相随，宜破屋、坏垣、祭祀、沐浴、馀事勿取，忌诸事不宜，天上火纳音，冲鼠煞北，农历冬月初二；生肖马今日运势与「冬月天上火：最亮的太阳为何不暖」科普。" },
+      en: { title: "Daily Almanac — December 10, 2026 (Horse)", description: "Daily almanac for December 10, 2026: a Wù Wǔ Horse day under Sīmìng 司命 of the Yellow Path, yet Yuèpò 月破 (Month Breaker) and Dàhào 大耗 (Great Consumer) head the day as the Horse branch clashes the Rat-ruled winter month, with Yángdé, Liùyí, Xùshì and Jiěshén ringing the day while Zāishà, Tiānhuǒ, Xuèjì and Wǔxū follow, narrowing favorable matters to demolishing, wall-clearing, worship and bathing while major undertakings stay avoided; Heavenly Fire Na Yin, clashing the Rat with the Sha in the North, the second day of the eleventh lunar month; Horse fortunes today and an insight into the winter sun of Heavenly Fire." },
+    },
+    content: { zh: daily20261210Zh, en: daily20261210En },
+  },
   {
     date: "2026-12-09",
     cover: "/covers/daily/2026-12-09.jpg",
