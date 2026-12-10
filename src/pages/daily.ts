@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261211Zh from "../content/daily/2026-12-11.zh.html";
+import daily20261211En from "../content/daily/2026-12-11.en.html";
 import daily20261210Zh from "../content/daily/2026-12-10.zh.html";
 import daily20261210En from "../content/daily/2026-12-10.en.html";
 import daily20261209Zh from "../content/daily/2026-12-09.zh.html";
@@ -275,6 +277,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-11",
+    cover: "/covers/daily/2026-12-11.jpg",
+    meta: {
+      zh: { title: "2026年12月11日宜忌·羊", description: "2026年12月11日黄历宜忌：己未羊日勾陈黑道值日，吉神唯要安一位，月煞、月虚、月害、四击、八专五凶环列，宜安床、祭祀、祈福、求嗣、冠笄、动土、开池等十四事，忌安门、栽种、作灶、治病，天上火纳音，冲牛煞西，农历冬月初三；生肖羊今日运势与「八专日：干支一气」科普。" },
+      en: { title: "Daily Almanac — December 11, 2026 (Goat)", description: "Daily almanac for December 11, 2026: a Jǐ Wèi Goat day under Gōuchén 勾陈 of the Black Path with a lone auspicious spirit Yào'ān 要安, as Yuèshà 月煞, Yuèxū 月虚, Yuèhài 月害 (Month Harm), Sìjī 四击 and Bāzhuān 八专 crowd the day, opening fourteen favorable matters from setting the bed, worship, praying for blessings and heirs to ground-breaking, pond-digging and net-weaving while installing doors, planting, stove-building and medical treatment stay avoided; Heavenly Fire Na Yin, clashing the Ox with the Sha in the West, the third day of the eleventh lunar month; Goat fortunes today and an insight into the Bāzhuān days of shared stem-and-branch qi." },
+    },
+    content: { zh: daily20261211Zh, en: daily20261211En },
+  },
   {
     date: "2026-12-10",
     cover: "/covers/daily/2026-12-10.jpg",
