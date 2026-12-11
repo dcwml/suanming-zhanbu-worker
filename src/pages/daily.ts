@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261212Zh from "../content/daily/2026-12-12.zh.html";
+import daily20261212En from "../content/daily/2026-12-12.en.html";
 import daily20261211Zh from "../content/daily/2026-12-11.zh.html";
 import daily20261211En from "../content/daily/2026-12-11.en.html";
 import daily20261210Zh from "../content/daily/2026-12-10.zh.html";
@@ -277,6 +279,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-12",
+    cover: "/covers/daily/2026-12-12.jpg",
+    meta: {
+      zh: { title: "2026年12月12日宜忌·猴", description: "2026年12月12日黄历宜忌：庚申猴日青龙黄道值日，母仓、三合、天喜、天医、玉宇、除神、鸣吠七吉环列，九坎、九焦、土符、大煞、五离、八专六凶相随，宜解除、扫舍、馀事勿取，忌诸事不宜，石榴木纳音，冲虎煞南，农历冬月初四；生肖猴今日运势与「五离日：金石亦有分离时」科普。" },
+      en: { title: "Daily Almanac — December 12, 2026 (Monkey)", description: "Daily almanac for December 12, 2026: a Gēng Shēn Monkey day under Qīnglóng 青龙, the Azure Dragon of the Yellow Path, with seven auspicious spirits — Mǔcāng, Sānhé, Tiānxǐ, Tiānyī, Yùyǔ, Chúshén and Míngfèi — ringing the day against Jiǔkǎn, Jiǔjiāo, Tǔfú, Dàshà, Wǔlí 五离 (the Five Partings) and Bāzhuān 八专, narrowing favorable matters to cleansing and sweeping the house with all other matters set aside while major undertakings stay avoided; Pomegranate Wood Na Yin, clashing the Tiger with the Sha in the South, the fourth day of the eleventh lunar month; Monkey fortunes today and an insight into the Wǔlí days when even metal and stone part ways." },
+    },
+    content: { zh: daily20261212Zh, en: daily20261212En },
+  },
   {
     date: "2026-12-11",
     cover: "/covers/daily/2026-12-11.jpg",
