@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261213Zh from "../content/daily/2026-12-13.zh.html";
+import daily20261213En from "../content/daily/2026-12-13.en.html";
 import daily20261212Zh from "../content/daily/2026-12-12.zh.html";
 import daily20261212En from "../content/daily/2026-12-12.en.html";
 import daily20261211Zh from "../content/daily/2026-12-11.zh.html";
@@ -279,6 +281,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-13",
+    cover: "/covers/daily/2026-12-13.jpg",
+    meta: {
+      zh: { title: "2026年12月13日宜忌·鸡", description: "2026年12月13日黄历宜忌：辛酉鸡日明堂黄道值日，母仓、金堂、除神、鸣吠四吉拱护，河魁、大时、大败、咸池、四耗、地囊、五离七煞环列，宜祭祀、开光、理发、整手足甲、安床、作灶、扫舍、教牛马八事，忌嫁娶、开市、交易、动土、安葬诸大事，石榴木纳音，冲兔煞东，农历冬月初五；生肖鸡今日运势与「明堂黄道：光明通达的第二尊吉神」科普。" },
+      en: { title: "Daily Almanac — December 13, 2026 (Rooster)", description: "Daily almanac for December 13, 2026: a Xīn Yǒu Rooster day under Míngtáng 明堂, the Bright Hall of the Yellow Path, with four auspicious escorts — Mǔcāng, Jīntáng, Chúshén and Míngfèi — guarding the day against Hékuí, Dàshí, Dàbài, Xiánchí, Sìhào, Dìnáng and Wǔlí 五离, favoring worship, consecration, grooming, bed-making, stove-building and sweeping the house while marriage, market openings, trading and burial stand avoided; Pomegranate Wood Na Yin, clashing the Rabbit with the Sha in the East, the fifth day of the eleventh lunar month; Rooster fortunes today and an insight into the Bright Hall, second auspicious of the twelve Yellow Path gods, with the old mnemonic of the walking radical." },
+    },
+    content: { zh: daily20261213Zh, en: daily20261213En },
+  },
   {
     date: "2026-12-12",
     cover: "/covers/daily/2026-12-12.jpg",
