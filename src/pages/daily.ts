@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261214Zh from "../content/daily/2026-12-14.zh.html";
+import daily20261214En from "../content/daily/2026-12-14.en.html";
 import daily20261213Zh from "../content/daily/2026-12-13.zh.html";
 import daily20261213En from "../content/daily/2026-12-13.en.html";
 import daily20261212Zh from "../content/daily/2026-12-12.zh.html";
@@ -281,6 +283,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-14",
+    cover: "/covers/daily/2026-12-14.jpg",
+    meta: {
+      zh: { title: "2026年12月14日宜忌·狗", description: "2026年12月14日黄历宜忌：壬戌狗日天刑黑道值日，月德、时阳、生气三吉拱护而月德正临日干，五虚、九空、往亡、天刑四煞相随，宜祭祀、祈福、求嗣、开光、拆卸、修造、动土、上梁、安床、置产、栽种、破土十二事，忌嫁娶、进人口、安葬、出行、赴任、入宅、移徙、入殓、开渠九事，大海水纳音，冲龙煞北，农历冬月初六；生肖狗今日运势与「月德贵人：凶煞逢德则解」科普。" },
+      en: { title: "Daily Almanac — December 14, 2026 (Dog)", description: "Daily almanac for December 14, 2026: a Rén Xū Dog day under Tiānxíng 天刑, first Black Path spirit after the Yellow, yet with Yuèdé 月德 — the Month's Virtue standing right on the day's stem — flanked by Shíyáng and Shēngqì, while Wǔxū, Jiǔkōng, Wǎngwáng and Tiānxíng crowd the day, opening twelve favorable matters from worship, blessings and consecration to demolition, construction, beam-raising, property purchase and planting while marriage, travel, relocation and burial stand avoided; Sea Water Na Yin, clashing the Dragon with the Sha in the North, the sixth day of the eleventh lunar month; Dog fortunes today and an insight into Yuèdé, the Month's Virtue — when the malevolent spirits meet a virtue, they are dissolved." },
+    },
+    content: { zh: daily20261214Zh, en: daily20261214En },
+  },
   {
     date: "2026-12-13",
     cover: "/covers/daily/2026-12-13.jpg",
