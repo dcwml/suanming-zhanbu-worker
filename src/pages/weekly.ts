@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import weekly20261214Zh from "../content/weekly/2026-12-14.zh.html";
+import weekly20261214En from "../content/weekly/2026-12-14.en.html";
 import weekly20261130Zh from "../content/weekly/2026-11-30.zh.html";
 import weekly20261130En from "../content/weekly/2026-11-30.en.html";
 import weekly20261116Zh from "../content/weekly/2026-11-16.zh.html";
@@ -50,6 +52,20 @@ export const WEEKLY_ARCHIVE_META = {
 } as const;
 
 export const WEEKLY_POSTS: readonly WeeklyPost[] = [
+  {
+    monday: "2026-12-14",
+    meta: {
+      zh: {
+        title: "十二生肖一周运势（2026年12月14日–20日）",
+        description: "2026年12月14日至20日十二生肖每周运势：特吉生肖鼠、虎、猪，次吉生肖兔、狗、牛，属龙者本周宜守；周一壬戌天刑凶日冲龙宜祭祀修造置产，周二癸亥朱雀凶日冲蛇宜沐浴裁衣筑堤，周三甲子金匮吉日冲马宜交易进人口，周四乙丑天德吉日冲羊宜项全周最全、嫁娶出行入宅交易皆宜，周五丙寅白虎凶日冲猴却宜项最丰、开市交易立券皆宜，周六丁卯玉堂吉日冲鸡馀事勿取，周日戊辰天牢凶日冲狗宜纳采订盟移徙安葬而忌开市置产；逐日干支速览与每日冲忌提醒。",
+      },
+      en: {
+        title: "Weekly Horoscope for All 12 Zodiacs — Dec 14–20, 2026",
+        description: "Weekly fortune for all twelve Chinese zodiac signs, December 14–20, 2026: Rat, Tiger and Pig top the luckiest signs with Rabbit, Dog and Ox following, while Dragon is advised to play it safe; Monday's Heavenly Punishment day clashes the Dragon with worship, construction and property purchases favored, Tuesday's Vermilion Bird day suits bathing and tailoring, Wednesday's Golden Chest 甲子 day favors trade, Thursday's Heavenly Virtue day carries the week's most complete almanac with weddings, travel, moving in and trade all favored, Friday's White Tiger day runs the richest do-list with market openings and contracts favored yet weddings barred, Saturday's Jade Hall day marks nothing else advisable, and Sunday's Heavenly Prison day closes with betrothal and burials favored while market openings are barred; plus a day-by-day stems-and-branches overview with daily clash alerts.",
+      },
+    },
+    content: { zh: weekly20261214Zh, en: weekly20261214En },
+  },
   {
     monday: "2026-11-30",
     meta: {
