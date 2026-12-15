@@ -4,6 +4,7 @@ import { DAILY_ARCHIVE_META } from "../pages/daily";
 import { WEEKLY_ARCHIVE_META } from "../pages/weekly";
 import { MONTHLY_ARCHIVE_META } from "../pages/monthly";
 import { TUIYAN_ARCHIVE_META } from "../pages/tuiyan";
+import { ZIPING_ARCHIVE_META } from "../pages/ziping";
 import { escapeHtml } from "../seo/meta";
 
 /** 「运势」下拉菜单：导航用标签与各归档页标题解耦（daily 页标题仍为「今日宜忌」） */
@@ -20,10 +21,12 @@ export const FORTUNE_NAV_ITEMS: readonly { slug: string; label: Record<Lang, str
 export const MINGLI_NAV_LABEL: Record<Lang, string> = { zh: "命理", en: "Destiny" };
 
 export const MINGLI_NAV_ITEMS: readonly { slug: string; label: Record<Lang, string> }[] = [
-  "bazi",
-  "ziwei",
-  "hehun",
-].map((slug) => ({ slug, label: { zh: findPage(slug)!.meta.zh.title, en: findPage(slug)!.meta.en.title } }));
+  ...["bazi", "ziwei", "hehun"].map((slug) => ({
+    slug,
+    label: { zh: findPage(slug)!.meta.zh.title, en: findPage(slug)!.meta.en.title },
+  })),
+  { slug: ZIPING_ARCHIVE_META.slug, label: ZIPING_ARCHIVE_META.title },
+];
 
 /** 「占卜」下拉菜单：标签直接取 registry 页面标题（单一来源），不重复维护文案 */
 export const DIVINATION_NAV_LABEL: Record<Lang, string> = { zh: "占卜", en: "Divination" };

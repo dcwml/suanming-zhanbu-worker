@@ -2042,8 +2042,29 @@ label:has(#zeji-strict:disabled) {
 /* 归档列表条目 */
 .weekly-archive-item,
 .monthly-archive-item,
-.tuiyan-archive-item {
+.tuiyan-archive-item,
+.ziping-archive-item {
   margin-bottom: 1rem;
+}
+
+/* 子平学堂：归档导语与课程翻页 */
+.ziping-archive-lede {
+  margin: 0 0 1.5rem;
+  color: var(--muted);
+}
+
+.ziping-pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(176, 141, 87, 0.35);
+}
+
+.ziping-pager a {
+  color: var(--fg);
 }
 
 @media (max-width: 800px) {

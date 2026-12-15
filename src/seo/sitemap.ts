@@ -9,6 +9,7 @@ import { DAILY_POSTS } from "../pages/daily";
 import { WEEKLY_POSTS } from "../pages/weekly";
 import { MONTHLY_POSTS } from "../pages/monthly";
 import { TUIYAN_POSTS } from "../pages/tuiyan";
+import { ZIPING_LESSONS } from "../pages/ziping";
 
 export function buildSitemapXml(): string {
   const pageUrls = PAGES.filter((page) => !page.excludeFromSitemap).flatMap((page) =>
@@ -39,6 +40,12 @@ export function buildSitemapXml(): string {
     LANGS.map((lang) => ({ lang, slug: `tuiyan/${post.firstDay}` })),
   );
 
+  const zipingArchiveUrls = LANGS.map((lang) => ({ lang, slug: "ziping" }));
+
+  const zipingPostUrls = ZIPING_LESSONS.flatMap((lesson) =>
+    LANGS.map((lang) => ({ lang, slug: `ziping/${lesson.slug}` })),
+  );
+
   const allUrls = [
     ...pageUrls,
     ...dailyArchiveUrls,
@@ -49,6 +56,8 @@ export function buildSitemapXml(): string {
     ...monthlyPostUrls,
     ...tuiyanArchiveUrls,
     ...tuiyanPostUrls,
+    ...zipingArchiveUrls,
+    ...zipingPostUrls,
   ];
 
   const urls = allUrls

@@ -1,0 +1,69 @@
+import { describe, expect, it } from "vitest";
+import {
+  ZIPING_ARCHIVE_META,
+  ZIPING_LESSONS,
+  findZipingLesson,
+  zipingArchive,
+  zipingNeighbors,
+} from "../src/pages/ziping";
+
+describe("ziping archive module", () => {
+  it("registers lesson 1 (introduction) in both languages", () => {
+    const lesson = findZipingLesson("introduction");
+    expect(lesson).toBeDefined();
+    expect(lesson!.no).toBe(1);
+    expect(lesson!.stage).toBe(1);
+    expect(lesson!.publishedAt).toBe("2026-12-15");
+    expect(lesson!.meta.zh.title).toContain("什么是子平学");
+    expect(lesson!.meta.en.title).toContain("What Is Ziping");
+    for (const section of [
+      "ziping-goals",
+      "ziping-body",
+      "ziping-practice",
+      "ziping-recap",
+      "ziping-disclaimer",
+    ]) {
+      expect(lesson!.content.zh).toContain(`class="${section}"`);
+      expect(lesson!.content.en).toContain(`class="${section}"`);
+    }
+    expect(lesson!.content.zh).toContain("<h1>");
+    expect(lesson!.content.en).toContain("<h1>");
+  });
+
+  it("keeps lessons ordered by course number with unique slugs starting at 1", () => {
+    const nos = ZIPING_LESSONS.map((l) => l.no);
+    expect([...nos].sort((a, b) => a - b)).toEqual(nos);
+    expect(nos[0]).toBe(1);
+    expect(new Set(ZIPING_LESSONS.map((l) => l.slug)).size).toBe(ZIPING_LESSONS.length);
+  });
+
+  it("finds lessons by slug and misses unknown slugs", () => {
+    expect(findZipingLesson("introduction")?.slug).toBe("introduction");
+    expect(findZipingLesson("nope")).toBeUndefined();
+  });
+
+  it("returns course-order archive items and archive meta for nav and footer", () => {
+    const items = zipingArchive();
+    expect(items.length).toBe(ZIPING_LESSONS.length);
+    expect(items[0].no).toBe(1);
+    expect(items[0].title.zh).toContain("什么是子平学");
+    expect(items[0].title.en).toContain("What Is Ziping");
+    expect(ZIPING_ARCHIVE_META.slug).toBe("ziping");
+    expect(ZIPING_ARCHIVE_META.title.zh).toBe("子平学堂");
+    expect(ZIPING_ARCHIVE_META.title.en).toBe("Ziping Academy");
+  });
+
+  it("gives the first lesson no previous and the last lesson no next", () => {
+    const first = zipingNeighbors(ZIPING_LESSONS[0].slug);
+    expect(first.prev).toBeUndefined();
+    const last = zipingNeighbors(ZIPING_LESSONS[ZIPING_LESSONS.length - 1].slug);
+    expect(last.next).toBeUndefined();
+  });
+
+  it("keeps the copy red line: no AI mention in lesson content", () => {
+    for (const lesson of ZIPING_LESSONS) {
+      expect(lesson.content.zh).not.toContain("AI");
+      expect(lesson.content.en).not.toContain("AI");
+    }
+  });
+});

@@ -11,11 +11,14 @@ import {
   renderTuiyanPost,
   renderWeeklyArchive,
   renderWeeklyPost,
+  renderZipingArchive,
+  renderZipingPost,
 } from "../layout/render";
 import { dailyArchive, findDailyPost } from "../pages/daily";
 import { findWeeklyPost, weeklyArchive } from "../pages/weekly";
 import { findMonthlyPost, monthlyArchive } from "../pages/monthly";
 import { findTuiyanPost, tuiyanArchive } from "../pages/tuiyan";
+import { findZipingLesson, zipingArchive } from "../pages/ziping";
 import { findPage } from "../pages/registry";
 import { buildRobotsTxt, buildSitemapXml } from "../seo/sitemap";
 import { getRealIp, recordPageView, getStats } from "../stats";
@@ -179,6 +182,38 @@ pages.get("/:lang/tuiyan/:firstDay/", (c) => {
   const post = findTuiyanPost(firstDay);
   if (!post) return c.notFound();
   return c.html(renderTuiyanPost(post, lang));
+});
+
+// /zh/ziping → 301 补尾斜杠
+pages.get("/:lang/ziping", (c) => {
+  const lang = c.req.param("lang");
+  if (!isLang(lang)) return c.notFound();
+  return c.redirect(pagePath(lang, "ziping"), 301);
+});
+
+// /zh/ziping/ → 归档页
+pages.get("/:lang/ziping/", (c) => {
+  const lang = c.req.param("lang");
+  if (!isLang(lang)) return c.notFound();
+  return c.html(renderZipingArchive(zipingArchive(), lang));
+});
+
+// /zh/ziping/introduction → 301 补尾斜杠
+pages.get("/:lang/ziping/:slug", (c) => {
+  const lang = c.req.param("lang");
+  const slug = c.req.param("slug");
+  if (!isLang(lang)) return c.notFound();
+  return c.redirect(pagePath(lang, `ziping/${slug}`), 301);
+});
+
+// /zh/ziping/introduction/ → 单篇
+pages.get("/:lang/ziping/:slug/", (c) => {
+  const lang = c.req.param("lang");
+  const slug = c.req.param("slug");
+  if (!isLang(lang)) return c.notFound();
+  const lesson = findZipingLesson(slug);
+  if (!lesson) return c.notFound();
+  return c.html(renderZipingPost(lesson, lang));
 });
 
 // /zh/bazi → 301 补尾斜杠

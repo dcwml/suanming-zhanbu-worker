@@ -97,6 +97,19 @@ describe("buildSitemapXml", () => {
       `<xhtml:link rel="alternate" hreflang="en" href="${SITE_ORIGIN}/en/tuiyan/2026-11-09/"/>`,
     );
   });
+
+  it("includes ziping archive and lessons with bilingual alternates", () => {
+    expect(xml).toContain(`<loc>${SITE_ORIGIN}/zh/ziping/</loc>`);
+    expect(xml).toContain(`<loc>${SITE_ORIGIN}/en/ziping/</loc>`);
+    expect(xml).toContain(`<loc>${SITE_ORIGIN}/zh/ziping/introduction/</loc>`);
+    expect(xml).toContain(`<loc>${SITE_ORIGIN}/en/ziping/introduction/</loc>`);
+    expect(xml).toContain(
+      `<xhtml:link rel="alternate" hreflang="zh-CN" href="${SITE_ORIGIN}/zh/ziping/introduction/"/>`,
+    );
+    expect(xml).toContain(
+      `<xhtml:link rel="alternate" hreflang="en" href="${SITE_ORIGIN}/en/ziping/introduction/"/>`,
+    );
+  });
 });
 
 describe("buildRobotsTxt", () => {

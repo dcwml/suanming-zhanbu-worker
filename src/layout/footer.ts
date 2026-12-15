@@ -1,5 +1,6 @@
 import { SITE_NAME, SITE_NAME_EN, SITE_SLOGAN, SITE_SLOGAN_EN, pagePath, type Lang } from "../config/site";
 import { findPage } from "../pages/registry";
+import { ZIPING_ARCHIVE_META } from "../pages/ziping";
 import { FORTUNE_NAV_ITEMS, FORTUNE_NAV_LABEL } from "./nav";
 import { escapeHtml } from "../seo/meta";
 
@@ -26,8 +27,12 @@ export function renderFooter(lang: Lang): string {
   const fortuneLinks = FORTUNE_NAV_ITEMS.map(
     (item) => `<a href="${pagePath(lang, item.slug)}">${escapeHtml(item.label[lang])}</a>`,
   ).join("\n          ");
+  // 子平学堂为聚合栏目（不在 registry），标题取归档元信息
   const aboutLinks = ["", "about", "methodology"]
     .map((slug) => `<a href="${pagePath(lang, slug)}">${title(slug)}</a>`)
+    .concat(
+      `<a href="${pagePath(lang, ZIPING_ARCHIVE_META.slug)}">${escapeHtml(ZIPING_ARCHIVE_META.title[lang])}</a>`,
+    )
     .join("\n          ");
 
   return `<footer class="site-footer">

@@ -3,6 +3,7 @@ import type { DailyPost } from "../pages/daily";
 import type { WeeklyPost } from "../pages/weekly";
 import type { MonthlyPost } from "../pages/monthly";
 import type { TuiyanPost } from "../pages/tuiyan";
+import type { ZipingLesson } from "../pages/ziping";
 import {
   DEFAULT_LANG,
   HREFLANG_CODE,
@@ -27,6 +28,7 @@ import {
   toJsonLdScript,
   tuiyanArticleJsonLd,
   weeklyArticleJsonLd,
+  zipingArticleJsonLd,
 } from "./jsonld";
 
 export function escapeHtml(s: string): string {
@@ -269,6 +271,35 @@ export function buildTuiyanArchiveHead(lang: Lang): string {
     ogType: "website",
     jsonLdHtml: toJsonLdScript(
       collectionPageJsonLd(lang, lang === "zh" ? "时辰推演" : "Hour Omens", "tuiyan"),
+    ),
+  });
+}
+
+/** ziping 单篇 head：canonical 指向 /:lang/ziping/:slug/ */
+export function buildZipingPostHead(lesson: ZipingLesson, lang: Lang): string {
+  return buildStandardHead({
+    lang,
+    slug: `ziping/${lesson.slug}`,
+    title: `${lesson.meta[lang].title} - ${siteName(lang)}`,
+    description: lesson.meta[lang].description,
+    ogType: "article",
+    jsonLdHtml: toJsonLdScript(zipingArticleJsonLd(lesson, lang)),
+  });
+}
+
+/** ziping 归档页 head */
+export function buildZipingArchiveHead(lang: Lang): string {
+  return buildStandardHead({
+    lang,
+    slug: "ziping",
+    title: lang === "zh" ? `子平学堂 - ${SITE_NAME}` : `Ziping Academy - ${SITE_NAME_EN}`,
+    description:
+      lang === "zh"
+        ? "子平学堂：从阴阳五行、排盘十神到格局用神的子平学系统课程，六阶二十九讲，每天一讲，零基础学会八字论命。"
+        : "Ziping Academy: a 29-lesson Ziping course from yin-yang and the five elements to structures and the useful god — learn BaZi step by step, one lesson a day.",
+    ogType: "website",
+    jsonLdHtml: toJsonLdScript(
+      collectionPageJsonLd(lang, lang === "zh" ? "子平学堂" : "Ziping Academy", "ziping"),
     ),
   });
 }

@@ -1185,3 +1185,75 @@ describe("footer about column", () => {
     expect(html).toContain('href="/en/methodology/"');
   });
 });
+
+describe("ziping", () => {
+  it("renders zh ziping archive in course order with lede", async () => {
+    const res = await fetchNoFollow("/zh/ziping/");
+    expect(res.status).toBe(200);
+    const html = await res.text();
+    expect(html).toContain("<h1>子平学堂</h1>");
+    expect(html).toContain("ziping-archive-lede");
+    expect(html).toContain('href="/zh/ziping/introduction/"');
+    expect(html).toContain("第 1 讲 · 导论：什么是子平学");
+  });
+
+  it("renders en ziping archive in course order", async () => {
+    const res = await fetchNoFollow("/en/ziping/");
+    expect(res.status).toBe(200);
+    const html = await res.text();
+    expect(html).toContain("<h1>Ziping Academy</h1>");
+    expect(html).toContain('href="/en/ziping/introduction/"');
+    expect(html).toContain("Lesson 1: What Is Ziping?");
+  });
+
+  it("renders zh ziping lesson with sections, canonical and article jsonld", async () => {
+    const res = await fetchNoFollow("/zh/ziping/introduction/");
+    expect(res.status).toBe(200);
+    const html = await res.text();
+    expect(html).toContain("ziping-goals");
+    expect(html).toContain("ziping-body");
+    expect(html).toContain("ziping-practice");
+    expect(html).toContain("ziping-recap");
+    expect(html).toContain("ziping-disclaimer");
+    expect(html).toContain(`<link rel="canonical" href="${SITE_ORIGIN}/zh/ziping/introduction/">`);
+    expect(html).toContain('"@type":"Article"');
+    expect(html).toContain('"datePublished":"2026-12-15"');
+  });
+
+  it("renders en ziping lesson with full hreflang set and nav highlight", async () => {
+    const res = await fetchNoFollow("/en/ziping/introduction/");
+    expect(res.status).toBe(200);
+    const html = await res.text();
+    expect(html).toContain(`<link rel="canonical" href="${SITE_ORIGIN}/en/ziping/introduction/">`);
+    expect(html).toContain(
+      `<link rel="alternate" hreflang="zh-CN" href="${SITE_ORIGIN}/zh/ziping/introduction/">`,
+    );
+    expect(html).toContain(
+      `<link rel="alternate" hreflang="en" href="${SITE_ORIGIN}/en/ziping/introduction/">`,
+    );
+    expect(html).toContain(
+      `<link rel="alternate" hreflang="x-default" href="${SITE_ORIGIN}/zh/ziping/introduction/">`,
+    );
+    expect(html).toContain('href="/en/ziping/" class="active" aria-current="page"');
+  });
+
+  it("renders zh lesson 1 without a previous-lesson link", async () => {
+    const res = await fetchNoFollow("/zh/ziping/introduction/");
+    const html = await res.text();
+    expect(html).not.toContain("← 上一讲");
+  });
+
+  it("redirects /zh/ziping and /zh/ziping/introduction to trailing slash", async () => {
+    const archive = await fetchNoFollow("/zh/ziping");
+    expect(archive.status).toBe(301);
+    expect(archive.headers.get("location")).toBe("/zh/ziping/");
+    const post = await fetchNoFollow("/en/ziping/introduction");
+    expect(post.status).toBe(301);
+    expect(post.headers.get("location")).toBe("/en/ziping/introduction/");
+  });
+
+  it("404s unknown ziping lesson", async () => {
+    const res = await fetchNoFollow("/zh/ziping/not-a-lesson/");
+    expect(res.status).toBe(404);
+  });
+});

@@ -3,6 +3,7 @@ import type { DailyPost } from "../pages/daily";
 import type { WeeklyPost } from "../pages/weekly";
 import type { MonthlyPost } from "../pages/monthly";
 import type { TuiyanPost } from "../pages/tuiyan";
+import type { ZipingLesson } from "../pages/ziping";
 import {
   HREFLANG_CODE,
   SITE_NAME,
@@ -134,6 +135,16 @@ export function tuiyanArticleJsonLd(post: TuiyanPost, lang: Lang): Record<string
     description: post.meta[lang].description,
     date: post.firstDay,
     slug: `tuiyan/${post.firstDay}`,
+    lang,
+  });
+}
+
+export function zipingArticleJsonLd(lesson: ZipingLesson, lang: Lang): Record<string, unknown> {
+  return articleJsonLdBase({
+    headline: lesson.meta[lang].title,
+    description: lesson.meta[lang].description,
+    date: lesson.publishedAt,
+    slug: `ziping/${lesson.slug}`,
     lang,
   });
 }

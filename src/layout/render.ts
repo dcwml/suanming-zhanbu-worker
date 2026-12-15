@@ -18,6 +18,8 @@ import type { MonthlyArchiveItem, MonthlyPost } from "../pages/monthly";
 import { MONTHLY_ARCHIVE_META } from "../pages/monthly";
 import type { TuiyanArchiveItem, TuiyanPost } from "../pages/tuiyan";
 import { TUIYAN_ARCHIVE_META } from "../pages/tuiyan";
+import type { ZipingArchiveItem, ZipingLesson } from "../pages/ziping";
+import { ZIPING_ARCHIVE_META, zipingNeighbors } from "../pages/ziping";
 import {
   buildDailyArchiveHead,
   buildDailyPostHead,
@@ -29,6 +31,8 @@ import {
   buildTuiyanPostHead,
   buildWeeklyArchiveHead,
   buildWeeklyPostHead,
+  buildZipingArchiveHead,
+  buildZipingPostHead,
 } from "../seo/meta";
 import { renderFooter } from "./footer";
 import { renderNav } from "./nav";
@@ -288,4 +292,60 @@ export function renderTuiyanArchive(items: TuiyanArchiveItem[], lang: Lang): str
     .join("\n");
   const main = `      <h1>${title}</h1>\n${links}`;
   return layout(lang, buildTuiyanArchiveHead(lang), renderNav(lang, "tuiyan", "tuiyan"), main);
+}
+
+/** ziping 单篇：导航高亮归档页（slug="ziping"），语言切换指向同篇另一语言版；正文后附上一讲/下一讲翻页 */
+export function renderZipingPost(lesson: ZipingLesson, lang: Lang): string {
+  const pager = zipingPagerHtml(lesson, lang);
+  const main = pager ? `${lesson.content[lang]}\n${pager}` : lesson.content[lang];
+  return layout(
+    lang,
+    buildZipingPostHead(lesson, lang),
+    renderNav(lang, "ziping", `ziping/${lesson.slug}`),
+    main,
+  );
+}
+
+/** ziping 单篇翻页：按课程序号相邻，首讲无上一讲、末讲无下一讲 */
+function zipingPagerHtml(lesson: ZipingLesson, lang: Lang): string {
+  const { prev, next } = zipingNeighbors(lesson.slug);
+  const links: string[] = [];
+  if (prev) {
+    const text =
+      lang === "zh"
+        ? `← 上一讲 · 第 ${prev.no} 讲 · ${escapeHtml(prev.meta[lang].title)}`
+        : `← Previous · Lesson ${prev.no}: ${escapeHtml(prev.meta[lang].title)}`;
+    links.push(
+      `<a class="ziping-pager-prev" href="${pagePath(lang, `ziping/${prev.slug}`)}" rel="prev">${text}</a>`,
+    );
+  }
+  if (next) {
+    const text =
+      lang === "zh"
+        ? `下一讲 · 第 ${next.no} 讲 · ${escapeHtml(next.meta[lang].title)} →`
+        : `Next · Lesson ${next.no}: ${escapeHtml(next.meta[lang].title)} →`;
+    links.push(
+      `<a class="ziping-pager-next" href="${pagePath(lang, `ziping/${next.slug}`)}" rel="next">${text}</a>`,
+    );
+  }
+  if (links.length === 0) return "";
+  const aria = lang === "zh" ? "子平学堂课程翻页" : "Ziping Academy pager";
+  return `      <nav class="ziping-pager" aria-label="${aria}">\n        ${links.join("\n        ")}\n      </nav>`;
+}
+
+/** ziping 归档页：按课程序号正序列出各讲（与日期倒序栏目相反，课程按学习顺序排列） */
+export function renderZipingArchive(items: ZipingArchiveItem[], lang: Lang): string {
+  const title = ZIPING_ARCHIVE_META.title[lang];
+  const lede =
+    lang === "zh"
+      ? "从阴阳五行到格局用神：六阶二十九讲，每天一讲，从零学会子平论命。"
+      : "From yin-yang and the five elements to structures and the useful god — six stages, twenty-nine lessons, one a day.";
+  const links = items
+    .map((item) => {
+      const prefix = lang === "zh" ? `第 ${item.no} 讲 · ` : `Lesson ${item.no}: `;
+      return `      <article class="ziping-archive-item">\n        <h2><a href="${pagePath(lang, `ziping/${item.slug}`)}">${prefix}${escapeHtml(item.title[lang])}</a></h2>\n      </article>`;
+    })
+    .join("\n");
+  const main = `      <h1>${escapeHtml(title)}</h1>\n      <p class="ziping-archive-lede">${escapeHtml(lede)}</p>\n${links}`;
+  return layout(lang, buildZipingArchiveHead(lang), renderNav(lang, "ziping", "ziping"), main);
 }

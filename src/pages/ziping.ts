@@ -1,0 +1,77 @@
+import type { Lang } from "../config/site";
+import type { PageMeta } from "./registry";
+import zipingIntroductionZh from "../content/ziping/introduction.zh.html";
+import zipingIntroductionEn from "../content/ziping/introduction.en.html";
+
+export interface ZipingLesson {
+  /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
+  slug: string;
+  /** 所属阶 1..6 */
+  stage: 1 | 2 | 3 | 4 | 5 | 6;
+  /** 全课程序号 1..29（排序与上一讲/下一讲的依据） */
+  no: number;
+  /** 发布日 ISO "YYYY-MM-DD"（Article JSON-LD datePublished） */
+  publishedAt: string;
+  meta: Record<Lang, PageMeta>;
+  content: Record<Lang, string>;
+}
+
+export interface ZipingArchiveItem {
+  slug: string;
+  stage: 1 | 2 | 3 | 4 | 5 | 6;
+  no: number;
+  title: Record<Lang, string>;
+}
+
+/** 归档页元信息：供 nav.ts / footer.ts 引用（不进 registry） */
+export const ZIPING_ARCHIVE_META = {
+  title: { zh: "子平学堂", en: "Ziping Academy" } as Record<Lang, string>,
+  slug: "ziping",
+} as const;
+
+/** 课程讲次，按全课程序号升序维护；新增一讲 = 加内容文件 + 本数组追加一条 */
+export const ZIPING_LESSONS: readonly ZipingLesson[] = [
+  {
+    slug: "introduction",
+    stage: 1,
+    no: 1,
+    publishedAt: "2026-12-15",
+    meta: {
+      zh: {
+        title: "导论：什么是子平学",
+        description:
+          "子平学堂第 1 讲：从李虚中三柱到徐子平四柱的源流，四部经典各自的侧重，与课程六阶二十九讲的学习路线。",
+      },
+      en: {
+        title: "What Is Ziping?",
+        description:
+          "Lesson 1 of Ziping Academy: from Li Xuzhong's three pillars to Xu Ziping's four, what each of the four classics contributes, and the full 29-lesson roadmap.",
+      },
+    },
+    content: { zh: zipingIntroductionZh, en: zipingIntroductionEn },
+  },
+];
+
+export function findZipingLesson(slug: string): ZipingLesson | undefined {
+  return ZIPING_LESSONS.find((l) => l.slug === slug);
+}
+
+/** 上一讲/下一讲（按序号相邻；首讲无上一讲、末讲无下一讲） */
+export function zipingNeighbors(
+  slug: string,
+): { prev: ZipingLesson | undefined; next: ZipingLesson | undefined } {
+  const i = ZIPING_LESSONS.findIndex((l) => l.slug === slug);
+  if (i === -1) return { prev: undefined, next: undefined };
+  return { prev: ZIPING_LESSONS[i - 1], next: ZIPING_LESSONS[i + 1] };
+}
+
+export function zipingArchive(): ZipingArchiveItem[] {
+  return [...ZIPING_LESSONS]
+    .sort((a, b) => a.no - b.no)
+    .map((l) => ({
+      slug: l.slug,
+      stage: l.stage,
+      no: l.no,
+      title: { zh: l.meta.zh.title, en: l.meta.en.title },
+    }));
+}
