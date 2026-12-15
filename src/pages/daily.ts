@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261216Zh from "../content/daily/2026-12-16.zh.html";
+import daily20261216En from "../content/daily/2026-12-16.en.html";
 import daily20261215Zh from "../content/daily/2026-12-15.zh.html";
 import daily20261215En from "../content/daily/2026-12-15.en.html";
 import daily20261214Zh from "../content/daily/2026-12-14.zh.html";
@@ -285,6 +287,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-16",
+    cover: "/covers/daily/2026-12-16.jpg",
+    meta: {
+      zh: { title: "2026年12月16日宜忌·鼠", description: "2026年12月16日黄历宜忌：甲子鼠日金匮黄道值日而恰逢冬季天赦日，天恩、月恩、四相、官日、敬安七吉环列，月建、小时、土府、月厌、地火五煞相随，宜交易、进人口、祭祀、沐浴、捕捉、入殓、除服、成服、安葬、谢土、启钻、修坟十二事，忌斋醮、入宅、修造、动土、破土五事，海中金纳音，冲马煞南，农历冬月初八；生肖鼠今日运势与「天赦日：新周期始于赦免」科普。" },
+      en: { title: "Daily Almanac — December 16, 2026 (Rat)", description: "Daily almanac for December 16, 2026: a Jiǎ Zǐ Rat day under Jīnkuì 金匮, the Golden Vault of the Yellow Path, falling on winter's Tiānshè 天赦 — Heaven's Pardon — with Tiān'ēn, Yuè'ēn, Sìxiàng, Guān Rì and Jìng'ān rounding out seven auspicious spirits, while Yuèjiàn, Xiǎoshí, Tǔfǔ, Yuèyàn and Dìhuǒ stand against, opening twelve favorable matters from trading, taking in new members, worship and bathing to coffin-sealing, mourning rites, burial and grave-tending while Daoist rites, moving into a new home, construction and ground-breaking stand avoided; Gold-in-the-Sea Na Yin, clashing the Horse with the Sha in the South, the eighth day of the eleventh lunar month; Rat fortunes today and an insight into the Day of Heaven's Pardon — the new cycle begins with forgiveness." },
+    },
+    content: { zh: daily20261216Zh, en: daily20261216En },
+  },
   {
     date: "2026-12-15",
     cover: "/covers/daily/2026-12-15.jpg",
