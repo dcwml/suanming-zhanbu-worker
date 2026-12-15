@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261215Zh from "../content/daily/2026-12-15.zh.html";
+import daily20261215En from "../content/daily/2026-12-15.en.html";
 import daily20261214Zh from "../content/daily/2026-12-14.zh.html";
 import daily20261214En from "../content/daily/2026-12-14.en.html";
 import daily20261213Zh from "../content/daily/2026-12-13.zh.html";
@@ -283,6 +285,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-15",
+    cover: "/covers/daily/2026-12-15.jpg",
+    meta: {
+      zh: { title: "2026年12月15日宜忌·猪", description: "2026年12月15日黄历宜忌：癸亥猪日朱雀黑道值日，吉神唯王日一位而冬水得令、四时旺气加身，游祸、血支、四穷、六蛇、复日、重日、朱雀七煞环列，宜沐浴、冠笄、补垣、塞穴、裁衣、修造、作梁、开柱眼、安碓磑、筑堤、开厕、断蚁十二事，忌移徙、入宅、嫁娶、祈福、开光、掘井六事，大海水纳音，冲蛇煞西，农历冬月初七；生肖猪今日运势与「癸亥收官：六十甲子一元复始」科普。" },
+      en: { title: "Daily Almanac — December 15, 2026 (Pig)", description: "Daily almanac for December 15, 2026: a Guǐ Hài Pig day under Zhūquè 朱雀, the Vermilion Bird of the Black Path, with Wáng Rì 王日 — the King's Day of winter's water command — as the lone auspicious spirit while Yóuhuò, Xuèzhī, Sìqióng, Liùshé, Fùrì, Chóngrì and Zhūquè crowd the day, opening twelve favorable matters from bathing and grooming to mending walls, plugging holes, making beams and building dikes while relocation, moving into a new home, marriage, blessing-prayers, consecration and well-digging stand avoided; Sea Water Na Yin, clashing the Snake with the Sha in the West, the seventh day of the eleventh lunar month; Pig fortunes today and an insight into Guǐ Hài — the sixtieth day that closes the sexagenary wheel before a fresh Jiǎzǐ begins." },
+    },
+    content: { zh: daily20261215Zh, en: daily20261215En },
+  },
   {
     date: "2026-12-14",
     cover: "/covers/daily/2026-12-14.jpg",
