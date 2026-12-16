@@ -2,6 +2,8 @@ import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
 import zipingIntroductionZh from "../content/ziping/introduction.zh.html";
 import zipingIntroductionEn from "../content/ziping/introduction.en.html";
+import zipingYinYangWuxingZh from "../content/ziping/yin-yang-wuxing.zh.html";
+import zipingYinYangWuxingEn from "../content/ziping/yin-yang-wuxing.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -49,6 +51,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingIntroductionZh, en: zipingIntroductionEn },
+  },
+  {
+    slug: "yin-yang-wuxing",
+    stage: 1,
+    no: 2,
+    publishedAt: "2026-12-16",
+    meta: {
+      zh: {
+        title: "阴阳与五行",
+        description:
+          "子平学堂第 2 讲：阴阳四性，五行生克四向全表，五行配四时方位与土王四季，旺相休囚死五档强弱口诀与全表。",
+      },
+      en: {
+        title: "Yin, Yang and the Five Elements",
+        description:
+          "Lesson 2 of Ziping Academy: the four properties of yin and yang, the full four-neighbour table of generation and control, the elements across seasons and directions, and the wang-xiang-xiu-qiu-si ladder of strength.",
+      },
+    },
+    content: { zh: zipingYinYangWuxingZh, en: zipingYinYangWuxingEn },
   },
 ];
 

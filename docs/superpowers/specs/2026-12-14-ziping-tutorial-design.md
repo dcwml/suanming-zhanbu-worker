@@ -68,7 +68,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | # | slug | 中文标题 | 英文标题 | 状态 |
 |---|---|---|---|---|
 | 1 | `introduction` | 导论：什么是子平学 | What Is Ziping? | ✅ 2026-12-15 |
-| 2 | `yin-yang-wuxing` | 阴阳与五行 | Yin, Yang and the Five Elements | 未写 |
+| 2 | `yin-yang-wuxing` | 阴阳与五行 | Yin, Yang and the Five Elements | ✅ 2026-12-16 |
 | 3 | `tian-gan` | 天干：属性、五合与四冲 | The Ten Heavenly Stems | 未写 |
 | 4 | `di-zhi-1` | 地支（上）：月建、六合与六冲 | Earthly Branches I: Month Order, Harmonies and Clashes | 未写 |
 | 5 | `di-zhi-2` | 地支（下）：三合、六害、相刑与藏干 | Earthly Branches II: Trines, Harms, Punishments and Hidden Stems | 未写 |
@@ -267,6 +267,8 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 人元司令分野 | Month-Command division of hidden stems | |
 | 通根 / 虚浮 | rooted / rootless (floating) | |
 | 得令 / 得地 / 得势 | in season / rooted / supported | |
+| 旺相休囚死 | wang / xiang / xiu / qiu / si (prosperous, rising, resting, imprisoned, dead) | 拼音 + 释义 |
+| 土王四季 | Earth commanding the season's end | 土寄旺于每季之末十八日 |
 | 十神 | Ten Gods | |
 | 正官 / 七杀 | Direct Officer / Seven Killings | |
 | 正印 / 偏印（枭） | Direct Resource / Indirect Resource (Owl Star) | |
