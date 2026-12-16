@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261217Zh from "../content/daily/2026-12-17.zh.html";
+import daily20261217En from "../content/daily/2026-12-17.en.html";
 import daily20261216Zh from "../content/daily/2026-12-16.zh.html";
 import daily20261216En from "../content/daily/2026-12-16.en.html";
 import daily20261215Zh from "../content/daily/2026-12-15.zh.html";
@@ -287,6 +289,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-17",
+    cover: "/covers/daily/2026-12-17.jpg",
+    meta: {
+      zh: { title: "2026年12月17日宜忌·牛", description: "2026年12月17日黄历宜忌：乙丑牛日天德黄道值日，天恩、四相、阴德、守日、吉期、六合、普护、宝光八吉环列而凶煞仅三丧、鬼哭二位，月建子水与日支丑土六合相合，宜嫁娶、纳采、订盟、造车器、祭祀、祈福、造庙、安香、出火、出行、归宁、入学、入宅、交易、立券、求医、治病、修造、动土、竖柱、上梁、盖屋、起基、安门二十四事，忌斋醮、伐木、作梁、安葬、行丧五事，海中金纳音，冲羊煞东，农历冬月初九；生肖牛今日运势与「建除十二神：今日除日除旧布新」科普。" },
+      en: { title: "Daily Almanac — December 17, 2026 (Ox)", description: "Daily almanac for December 17, 2026: a Yǐ Chǒu Ox day under Tiāndé 天德, the Heavenly Virtue of the Yellow Path (Bǎoguāng 宝光), with eight auspicious spirits — Tiān'ēn, Sìxiàng, Yīndé, Shǒurì, Jíqī, Liùhé, Pǔhù and Bǎoguāng — against just two inauspicious ones, Sānsāng and Guǐkū; the month-builder Zǐ water forms the Six Harmony with the day branch Chǒu earth, opening twenty-four favorable matters from marriage, betrothal, travel, schooling and moving into a new home to trading, contracts, healing, construction, beam-raising and door-setting, while Daoist rites, felling timber, making beams, burial and funeral processions stand avoided; Gold-in-the-Sea Na Yin, clashing the Goat with the Sha in the East, the ninth day of the eleventh lunar month; Ox fortunes today and an insight into the Twelve Day-Lords — today a Chú 除 day, for sweeping out the old." },
+    },
+    content: { zh: daily20261217Zh, en: daily20261217En },
+  },
   {
     date: "2026-12-16",
     cover: "/covers/daily/2026-12-16.jpg",
