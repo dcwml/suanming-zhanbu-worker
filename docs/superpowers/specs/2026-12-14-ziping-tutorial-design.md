@@ -69,7 +69,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 |---|---|---|---|---|
 | 1 | `introduction` | 导论：什么是子平学 | What Is Ziping? | ✅ 2026-12-15 |
 | 2 | `yin-yang-wuxing` | 阴阳与五行 | Yin, Yang and the Five Elements | ✅ 2026-12-16 |
-| 3 | `tian-gan` | 天干：属性、五合与四冲 | The Ten Heavenly Stems | 未写 |
+| 3 | `tian-gan` | 天干：属性、五合与四冲 | The Ten Heavenly Stems | ✅ 2026-12-17 |
 | 4 | `di-zhi-1` | 地支（上）：月建、六合与六冲 | Earthly Branches I: Month Order, Harmonies and Clashes | 未写 |
 | 5 | `di-zhi-2` | 地支（下）：三合、六害、相刑与藏干 | Earthly Branches II: Trines, Harms, Punishments and Hidden Stems | 未写 |
 | 6 | `nian-zhu-yue-zhu` | 年柱与月柱：立春与五虎遁 | Year and Month Pillars: Lichun and the Five-Tiger Method | 未写 |
@@ -258,6 +258,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 |---|---|---|
 | 子平学 | Ziping (Four Pillars of Destiny) | 首次出现全称 |
 | 四柱 / 八字 | Four Pillars / BaZi | |
+| 天干 / 地支 | Heavenly Stems / Earthly Branches | 干支合称 ganzhi |
 | 命盘 / 命例 | chart / case | |
 | 排盘 | casting the chart | |
 | 日主 | Day Master | |
@@ -294,6 +295,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 六合 / 六冲 / 三合 / 半合 | six harmonies / six clashes / three harmonies (trine) / half combination | |
 | 六害 / 相刑 / 自刑 | six harms / punishments / self-punishments | |
 | 五合 / 四冲（天干） | five stem combinations / four stem clashes | |
+| 合化 / 引化 | transformation of a combination / drawn-out by the Month Branch | 合而不化 = combines but does not transform |
 | 神煞 | Symbolic Stars | |
 | 天乙贵人 / 桃花 / 驿马 | Nobleman / Peach Blossom / Travel Horse | 驿马亦作 Sky Horse，统一 Travel Horse |
 | 华盖 / 文昌 / 红鸾 / 魁罡 | Canopy / Literary Star / Red Phoenix / Kui-Gang | |

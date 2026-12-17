@@ -4,6 +4,8 @@ import zipingIntroductionZh from "../content/ziping/introduction.zh.html";
 import zipingIntroductionEn from "../content/ziping/introduction.en.html";
 import zipingYinYangWuxingZh from "../content/ziping/yin-yang-wuxing.zh.html";
 import zipingYinYangWuxingEn from "../content/ziping/yin-yang-wuxing.en.html";
+import zipingTianGanZh from "../content/ziping/tian-gan.zh.html";
+import zipingTianGanEn from "../content/ziping/tian-gan.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -70,6 +72,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingYinYangWuxingZh, en: zipingYinYangWuxingEn },
+  },
+  {
+    slug: "tian-gan",
+    stage: 1,
+    no: 3,
+    publishedAt: "2026-12-17",
+    meta: {
+      zh: {
+        title: "天干：属性、五合与四冲",
+        description:
+          "子平学堂第 3 讲：十天干的阴阳五行与经典意象，五合五组与四冲四组，合化须月令引化的规矩，奇阳偶阴总规律。",
+      },
+      en: {
+        title: "The Ten Heavenly Stems",
+        description:
+          "Lesson 3 of Ziping Academy: the ten stems' yin-yang and five-element attributes with classical imagery, the five stem combinations and four stem clashes, and the rule that transformation awaits the Month Branch.",
+      },
+    },
+    content: { zh: zipingTianGanZh, en: zipingTianGanEn },
   },
 ];
 
