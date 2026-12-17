@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261218Zh from "../content/daily/2026-12-18.zh.html";
+import daily20261218En from "../content/daily/2026-12-18.en.html";
 import daily20261217Zh from "../content/daily/2026-12-17.zh.html";
 import daily20261217En from "../content/daily/2026-12-17.en.html";
 import daily20261216Zh from "../content/daily/2026-12-16.zh.html";
@@ -289,6 +291,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-18",
+    cover: "/covers/daily/2026-12-18.jpg",
+    meta: {
+      zh: { title: "2026年12月18日宜忌·虎", description: "2026年12月18日黄历宜忌：丙寅虎日白虎黑道值日而吉神十二位济济环列（月空、天恩、时德、相日、驿马、天后、天马、天巫、福德、福生、五合、鸣吠对），五虚、归忌、白虎三煞相随，宜纳采、订盟、开市、交易、立券、出行、会亲友、安机械、竖柱、上梁、平治道涂、伐木、拆卸、盖屋、起基、安床、安门、解除、安葬、启钻、除服、成服、修坟、立碑、移柩、入殓二十六事，忌嫁娶、动土、破土、祈福、出火、入宅六事，炉中火纳音，冲猴煞北，农历冬月初十；生肖虎今日运势与「白虎日取用之道：哀事不避虎、喜事避其锋」科普。" },
+      en: { title: "Daily Almanac — December 18, 2026 (Tiger)", description: "Daily almanac for December 18, 2026: a Bǐng Yín Tiger day under Báihǔ 白虎, the White Tiger of the Black Path, yet ringed by twelve auspicious spirits — Yuèkōng, Tiān'ēn, Shídé, Xiàngrì, Yìmǎ, Tiānhòu, Tiānmǎ, Tiānwū, Fúdé, Fúshēng, Wǔhé and Míngwūduì — while Wǔxū, Guījì and Báihǔ stand against, opening twenty-six favorable matters from betrothal, market-opening, trading, travel and machinery to a full set of mourning rites backed by the burial spirit, while marriage, blessing-prayers, ground-breaking, hearth-fire and moving in stand avoided; Fire-in-the-Furnace Na Yin, clashing the Monkey with the Sha in the North, the tenth day of the eleventh lunar month; Tiger fortunes today and an insight into using the White Tiger's day — mourning does not flee the tiger, joyous affairs keep off its line." },
+    },
+    content: { zh: daily20261218Zh, en: daily20261218En },
+  },
   {
     date: "2026-12-17",
     cover: "/covers/daily/2026-12-17.jpg",
