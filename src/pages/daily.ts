@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261219Zh from "../content/daily/2026-12-19.zh.html";
+import daily20261219En from "../content/daily/2026-12-19.en.html";
 import daily20261218Zh from "../content/daily/2026-12-18.zh.html";
 import daily20261218En from "../content/daily/2026-12-18.en.html";
 import daily20261217Zh from "../content/daily/2026-12-17.zh.html";
@@ -291,6 +293,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-19",
+    cover: "/covers/daily/2026-12-19.jpg",
+    meta: {
+      zh: { title: "2026年12月19日宜忌·兔", description: "2026年12月19日黄历宜忌：丁卯兔日玉堂黄道值日而月德合正临日干，天恩、民日、不将、五合、鸣吠对诸吉相扶，然天罡、死神、致死、天贼四煞压局，宜栏只开祭祀、平治道涂、除服、成服、安葬六事并挂「馀事勿取」，忌嫁娶、入宅、纳采、订盟、掘井五事，炉中火纳音，冲鸡煞西，农历冬月十一；生肖兔今日运势与「诸事不宜与馀事勿取：老黄历两道判词」科普。" },
+      en: { title: "Daily Almanac — December 19, 2026 (Rabbit)", description: "Daily almanac for December 19, 2026: a Dīng Mǎo Rabbit day under Yùtáng 玉堂, the Jade Hall of the Yellow Path, with Yuèdéhé — the Month's Virtue in Union — standing right on the day's stem, flanked by Tiān'ēn, Mín Rì, Bùjiāng, Wǔhé and Míngwūduì, yet Tiāngāng, Sǐshén, Zhìsǐ and Tiānzéi press the scales down so hard that the favorable column opens only six matters — worship, road-mending, mourning garments and burial — and appends the verdict \"take up no other matters,\" while marriage, moving in, betrothal, engagement and well-digging stand avoided; Fire-in-the-Furnace Na Yin, clashing the Rooster with the Sha in the West, the eleventh day of the eleventh lunar month; Rabbit fortunes today and an insight into the almanac's two verdicts — nothing-suits versus no-other-matters." },
+    },
+    content: { zh: daily20261219Zh, en: daily20261219En },
+  },
   {
     date: "2026-12-18",
     cover: "/covers/daily/2026-12-18.jpg",
