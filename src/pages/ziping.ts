@@ -6,6 +6,8 @@ import zipingYinYangWuxingZh from "../content/ziping/yin-yang-wuxing.zh.html";
 import zipingYinYangWuxingEn from "../content/ziping/yin-yang-wuxing.en.html";
 import zipingTianGanZh from "../content/ziping/tian-gan.zh.html";
 import zipingTianGanEn from "../content/ziping/tian-gan.en.html";
+import zipingDiZhi1Zh from "../content/ziping/di-zhi-1.zh.html";
+import zipingDiZhi1En from "../content/ziping/di-zhi-1.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -91,6 +93,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingTianGanZh, en: zipingTianGanEn },
+  },
+  {
+    slug: "di-zhi-1",
+    stage: 1,
+    no: 4,
+    publishedAt: "2026-12-18",
+    meta: {
+      zh: {
+        title: "地支（上）：月建、六合与六冲",
+        description:
+          "子平学堂第 4 讲：十二地支的阴阳五行生肖总表，正月建寅的月建职务，六合六组与六冲六组，合冲是子平讲「动」的语言。",
+      },
+      en: {
+        title: "Earthly Branches I: Month Order, Harmonies and Clashes",
+        description:
+          "Lesson 4 of Ziping Academy: the twelve branches with polarity, elements and zodiac animals, the commanding branch of the month, the six harmonies and six clashes, and harmonies-and-clashes as the language of motion.",
+      },
+    },
+    content: { zh: zipingDiZhi1Zh, en: zipingDiZhi1En },
   },
 ];
 

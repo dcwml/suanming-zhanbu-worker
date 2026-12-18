@@ -70,7 +70,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 1 | `introduction` | 导论：什么是子平学 | What Is Ziping? | ✅ 2026-12-15 |
 | 2 | `yin-yang-wuxing` | 阴阳与五行 | Yin, Yang and the Five Elements | ✅ 2026-12-16 |
 | 3 | `tian-gan` | 天干：属性、五合与四冲 | The Ten Heavenly Stems | ✅ 2026-12-17 |
-| 4 | `di-zhi-1` | 地支（上）：月建、六合与六冲 | Earthly Branches I: Month Order, Harmonies and Clashes | 未写 |
+| 4 | `di-zhi-1` | 地支（上）：月建、六合与六冲 | Earthly Branches I: Month Order, Harmonies and Clashes | ✅ 2026-12-18 |
 | 5 | `di-zhi-2` | 地支（下）：三合、六害、相刑与藏干 | Earthly Branches II: Trines, Harms, Punishments and Hidden Stems | 未写 |
 | 6 | `nian-zhu-yue-zhu` | 年柱与月柱：立春与五虎遁 | Year and Month Pillars: Lichun and the Five-Tiger Method | 未写 |
 | 7 | `ri-zhu-shi-zhu` | 日柱与时柱：日数推算与五鼠遁 | Day and Hour Pillars: the Five-Rat Method | 未写 |
@@ -263,6 +263,8 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 排盘 | casting the chart | |
 | 日主 | Day Master | |
 | 月令 | Month Branch | |
+| 月建 | the commanding branch of the month | 正月建寅：正月由寅指挥 |
+| 生肖 | zodiac animal | 每地支配一生肖 |
 | 提纲 | the Pivot (Month Branch) | |
 | 藏干 | Hidden Stems | |
 | 人元司令分野 | Month-Command division of hidden stems | |

@@ -74,6 +74,28 @@ describe("ziping archive module", () => {
     expect(lesson!.content.en).toContain("<h1>");
   });
 
+  it("registers lesson 4 (di-zhi-1) in both languages", () => {
+    const lesson = findZipingLesson("di-zhi-1");
+    expect(lesson).toBeDefined();
+    expect(lesson!.no).toBe(4);
+    expect(lesson!.stage).toBe(1);
+    expect(lesson!.publishedAt).toBe("2026-12-18");
+    expect(lesson!.meta.zh.title).toContain("地支");
+    expect(lesson!.meta.en.title).toContain("Earthly Branches I");
+    for (const section of [
+      "ziping-goals",
+      "ziping-body",
+      "ziping-practice",
+      "ziping-recap",
+      "ziping-disclaimer",
+    ]) {
+      expect(lesson!.content.zh).toContain(`class="${section}"`);
+      expect(lesson!.content.en).toContain(`class="${section}"`);
+    }
+    expect(lesson!.content.zh).toContain("<h1>");
+    expect(lesson!.content.en).toContain("<h1>");
+  });
+
   it("keeps lessons ordered by course number with unique slugs starting at 1", () => {
     const nos = ZIPING_LESSONS.map((l) => l.no);
     expect([...nos].sort((a, b) => a - b)).toEqual(nos);
