@@ -71,7 +71,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 2 | `yin-yang-wuxing` | 阴阳与五行 | Yin, Yang and the Five Elements | ✅ 2026-12-16 |
 | 3 | `tian-gan` | 天干：属性、五合与四冲 | The Ten Heavenly Stems | ✅ 2026-12-17 |
 | 4 | `di-zhi-1` | 地支（上）：月建、六合与六冲 | Earthly Branches I: Month Order, Harmonies and Clashes | ✅ 2026-12-18 |
-| 5 | `di-zhi-2` | 地支（下）：三合、六害、相刑与藏干 | Earthly Branches II: Trines, Harms, Punishments and Hidden Stems | 未写 |
+| 5 | `di-zhi-2` | 地支（下）：三合、六害、相刑与藏干 | Earthly Branches II: Trines, Harms, Punishments and Hidden Stems | ✅ 2026-12-19 |
 | 6 | `nian-zhu-yue-zhu` | 年柱与月柱：立春与五虎遁 | Year and Month Pillars: Lichun and the Five-Tiger Method | 未写 |
 | 7 | `ri-zhu-shi-zhu` | 日柱与时柱：日数推算与五鼠遁 | Day and Hour Pillars: the Five-Rat Method | 未写 |
 | 8 | `da-yun-liu-nian` | 大运与流年：顺逆与起运 | Luck Pillars and Annual Cycles | 未写 |
@@ -267,6 +267,9 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 生肖 | zodiac animal | 每地支配一生肖 |
 | 提纲 | the Pivot (Month Branch) | |
 | 藏干 | Hidden Stems | |
+| 本气 / 中气 / 余气 | main qi / middle qi / remnant qi | 藏干依次称谓 |
+| 透干 / 藏支 | revealed in the stems / hidden in the branches | 藏干现于天干谓之透 |
+| 长生 / 帝旺 / 墓库 | growth / peak / tomb stage | 三合局所取之三位 |
 | 人元司令分野 | Month-Command division of hidden stems | |
 | 通根 / 虚浮 | rooted / rootless (floating) | |
 | 得令 / 得地 / 得势 | in season / rooted / supported | |
@@ -296,6 +299,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 伏吟 / 反吟 | fu-yin / fan-yin | 拼音 + 释义 |
 | 六合 / 六冲 / 三合 / 半合 | six harmonies / six clashes / three harmonies (trine) / half combination | |
 | 六害 / 相刑 / 自刑 | six harms / punishments / self-punishments | |
+| 恃势之刑 / 无恩之刑 / 无礼之刑 | the punishment of leaning on power / of ingratitude / of discourtesy | 三刑俗称 |
 | 五合 / 四冲（天干） | five stem combinations / four stem clashes | |
 | 合化 / 引化 | transformation of a combination / drawn-out by the Month Branch | 合而不化 = combines but does not transform |
 | 神煞 | Symbolic Stars | |

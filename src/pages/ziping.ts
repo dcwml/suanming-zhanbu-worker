@@ -8,6 +8,8 @@ import zipingTianGanZh from "../content/ziping/tian-gan.zh.html";
 import zipingTianGanEn from "../content/ziping/tian-gan.en.html";
 import zipingDiZhi1Zh from "../content/ziping/di-zhi-1.zh.html";
 import zipingDiZhi1En from "../content/ziping/di-zhi-1.en.html";
+import zipingDiZhi2Zh from "../content/ziping/di-zhi-2.zh.html";
+import zipingDiZhi2En from "../content/ziping/di-zhi-2.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -112,6 +114,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingDiZhi1Zh, en: zipingDiZhi1En },
+  },
+  {
+    slug: "di-zhi-2",
+    stage: 1,
+    no: 5,
+    publishedAt: "2026-12-19",
+    meta: {
+      zh: {
+        title: "地支（下）：三合、六害、相刑与藏干",
+        description:
+          "子平学堂第 5 讲：三合局四组与半合，六害三刑自刑，地支藏干全表与人元司令分野，以核验命例演示月令藏干透出天干的查找。",
+      },
+      en: {
+        title: "Earthly Branches II: Trines, Harms, Punishments and Hidden Stems",
+        description:
+          "Lesson 5 of Ziping Academy: the four trines and half combinations, six harms and punishments, the full Hidden Stems table with the Month-Command division, and a worked example of hidden stems revealed in the stems.",
+      },
+    },
+    content: { zh: zipingDiZhi2Zh, en: zipingDiZhi2En },
   },
 ];
 
