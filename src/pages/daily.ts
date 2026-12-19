@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261220Zh from "../content/daily/2026-12-20.zh.html";
+import daily20261220En from "../content/daily/2026-12-20.en.html";
 import daily20261219Zh from "../content/daily/2026-12-19.zh.html";
 import daily20261219En from "../content/daily/2026-12-19.en.html";
 import daily20261218Zh from "../content/daily/2026-12-18.zh.html";
@@ -293,6 +295,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-20",
+    cover: "/covers/daily/2026-12-20.jpg",
+    meta: {
+      zh: { title: "2026年12月20日宜忌·龙", description: "2026年12月20日黄历宜忌：戊辰龙日天牢黑道值日而凶煞仅死气、天牢二位，天恩、三合、临日、时阴、天仓、圣心六吉相扶，日支辰与月建子作申子辰三合拱护，宜纳采、订盟、祭祀、祈福、开光、安香、出火、出行、会亲友、安机械、修造、动土、竖柱、上梁、盖屋、起基、定磉、安床、安门、拆卸、移徙、造桥、造船、安葬、破土、入殓二十六事，忌开市、造庙、置产、掘井四事，大林木纳音，冲狗煞南，农历冬月十二；生肖龙今日运势与「天牢之凶是缚不是煞：锁门不锁手脚」科普。" },
+      en: { title: "Daily Almanac — December 20, 2026 (Dragon)", description: "Daily almanac for December 20, 2026: a Wù Chén Dragon day under Tiānláo 天牢, Heaven's Prison of the Black Path, yet with only two malevolent spirits — Sǐqì and the Prison itself — while Tiān'ēn, Sānhé, Lín Rì, Shíyīn, Tiāncāng and Shèngxīn ring the day and the day branch Chén half-joins the month-builder Zǐ in the Shēn-Zǐ-Chén water frame, opening twenty-six favorable matters from betrothal, blessing-prayers, travel and machinery to a full construction docket, relocation, bed-setting and the mourning rites, while opening a market, building temples, acquiring property and digging wells stand avoided — the Prison locks gates, not hands; Wood-of-the-Great-Forest Na Yin, clashing the Dog with the Sha in the South, the twelfth day of the eleventh lunar month; Dragon fortunes today and an insight into Heaven's Prison — a binding, not a bleeding." },
+    },
+    content: { zh: daily20261220Zh, en: daily20261220En },
+  },
   {
     date: "2026-12-19",
     cover: "/covers/daily/2026-12-19.jpg",
