@@ -10,6 +10,8 @@ import zipingDiZhi1Zh from "../content/ziping/di-zhi-1.zh.html";
 import zipingDiZhi1En from "../content/ziping/di-zhi-1.en.html";
 import zipingDiZhi2Zh from "../content/ziping/di-zhi-2.zh.html";
 import zipingDiZhi2En from "../content/ziping/di-zhi-2.en.html";
+import zipingNianZhuYueZhuZh from "../content/ziping/nian-zhu-yue-zhu.zh.html";
+import zipingNianZhuYueZhuEn from "../content/ziping/nian-zhu-yue-zhu.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -133,6 +135,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingDiZhi2Zh, en: zipingDiZhi2En },
+  },
+  {
+    slug: "nian-zhu-yue-zhu",
+    stage: 2,
+    no: 6,
+    publishedAt: "2026-12-20",
+    meta: {
+      zh: {
+        title: "年柱与月柱：立春与五虎遁",
+        description:
+          "子平学堂第 6 讲：立春换年不以正月初一，月柱以十二节为准不涉中气，五虎遁月口诀逐句拆解，附立春与惊蛰交界日对照核验命例。",
+      },
+      en: {
+        title: "Year and Month Pillars: Lichun and the Five-Tiger Method",
+        description:
+          "Lesson 6 of Ziping Academy: the year turns at Lichun not the lunar new year, months follow the twelve terms, the Five-Tiger verse taken apart line by line, with verified same-day cases straddling Lichun and Jingzhe.",
+      },
+    },
+    content: { zh: zipingNianZhuYueZhuZh, en: zipingNianZhuYueZhuEn },
   },
 ];
 
