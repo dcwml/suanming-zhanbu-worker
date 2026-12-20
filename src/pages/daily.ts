@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261221Zh from "../content/daily/2026-12-21.zh.html";
+import daily20261221En from "../content/daily/2026-12-21.en.html";
 import daily20261220Zh from "../content/daily/2026-12-20.zh.html";
 import daily20261220En from "../content/daily/2026-12-20.en.html";
 import daily20261219Zh from "../content/daily/2026-12-19.zh.html";
@@ -295,6 +297,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-21",
+    cover: "/covers/daily/2026-12-21.jpg",
+    meta: {
+      zh: { title: "2026年12月21日宜忌·蛇", description: "2026年12月21日黄历宜忌：己巳蛇日玄武黑道值日，吉神三位个个对症——不将主婚嫁、益后主嗣续、五富主财进，劫煞、小耗、重日、元武四煞各守其位，宜嫁娶、冠笄、祭祀、祈福、求嗣、斋醮、进人口、会亲友、伐木、作梁、开柱眼、安床、掘井、捕捉、畋猎十五事，忌开生坟、破土、行丧、安葬四事（重日复临恐重丧），大林木纳音，冲猪煞东，农历冬月十三，明日冬至；生肖蛇今日运势与「玄武其神与吉神对症、凶煞对位」科普。" },
+      en: { title: "Daily Almanac — December 21, 2026 (Snake)", description: "Daily almanac for December 21, 2026: a Jǐ Sì Snake day under Xuánwǔ 玄武, the Dark Warrior of the Black Path, with three precisely-aimed auspicious spirits — Bùjiāng for marriage, Yìhòu for heirs, Wǔfù for wealth — while Jiéshà, Xiǎohào, Chóngrì and Yuánwǔ each hold their posts, opening fifteen favorable matters from marriage, the capping rite, heir-prayers and new household members to well-digging and fowling, while opening a tomb for the living, breaking ground, funeral processions and burial stand avoided on the doubled Sì day for fear of repeated mourning; Wood-of-the-Great-Forest Na Yin, clashing the Pig with the Sha in the East, the thirteenth day of the eleventh lunar month, the eve of the Winter Solstice; Snake fortunes today and an insight into the Dark Warrior — auspicious spirits aim at the matter, malevolent spirits aim at their post." },
+    },
+    content: { zh: daily20261221Zh, en: daily20261221En },
+  },
   {
     date: "2026-12-20",
     cover: "/covers/daily/2026-12-20.jpg",
