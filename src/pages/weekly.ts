@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import weekly20261221Zh from "../content/weekly/2026-12-21.zh.html";
+import weekly20261221En from "../content/weekly/2026-12-21.en.html";
 import weekly20261214Zh from "../content/weekly/2026-12-14.zh.html";
 import weekly20261214En from "../content/weekly/2026-12-14.en.html";
 import weekly20261130Zh from "../content/weekly/2026-11-30.zh.html";
@@ -52,6 +54,20 @@ export const WEEKLY_ARCHIVE_META = {
 } as const;
 
 export const WEEKLY_POSTS: readonly WeeklyPost[] = [
+  {
+    monday: "2026-12-21",
+    meta: {
+      zh: {
+        title: "十二生肖一周运势（2026年12月21日–27日）",
+        description: "2026年12月21日至27日十二生肖每周运势：特吉生肖兔、马、羊，次吉生肖虎、龙、蛇，属鼠者本周宜守；周一玄武凶日冲猪宜嫁娶祭祀会友安床，周二冬至司命吉日冲鼠馀事勿取，周三勾陈凶日冲牛宜项次丰、忌开市安葬，周四青龙吉日冲虎宜嫁娶出行入宅移徙，周五明堂吉日冲兔宜纳财理发扫舍，周六天刑凶日冲龙却宜项全周最丰、纳采订盟修造置产皆宜，周日朱雀凶日冲蛇宜入宅移徙出行收官；逐日干支速览与每日冲忌提醒。",
+      },
+      en: {
+        title: "Weekly Horoscope for All 12 Zodiacs — Dec 21–27, 2026",
+        description: "Weekly fortune for all twelve Chinese zodiac signs, December 21–27, 2026: Rabbit, Horse and Goat top the luckiest signs with Tiger, Dragon and Snake following, while Rat is advised to play it safe; Monday's Black Tortoise day clashes the Pig with weddings, worship and gatherings favored, Tuesday's Director of Fate day lands on the Winter Solstice marking nothing else advisable, Wednesday's Hook Array day suits haircuts and tomb repairs yet bars market openings, Thursday's Azure Dragon day carries weddings, travel and moving in, Friday's Bright Hall day favors wealth-taking and house-cleaning, Saturday's Heavenly Punishment day runs the week's richest almanac with betrothal, construction and property purchases favored, and Sunday's Vermilion Bird day closes with moving in and travel favored; plus a day-by-day stems-and-branches overview with daily clash alerts.",
+      },
+    },
+    content: { zh: weekly20261221Zh, en: weekly20261221En },
+  },
   {
     monday: "2026-12-14",
     meta: {
