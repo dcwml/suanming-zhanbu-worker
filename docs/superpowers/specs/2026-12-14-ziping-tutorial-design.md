@@ -73,7 +73,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 4 | `di-zhi-1` | 地支（上）：月建、六合与六冲 | Earthly Branches I: Month Order, Harmonies and Clashes | ✅ 2026-12-18 |
 | 5 | `di-zhi-2` | 地支（下）：三合、六害、相刑与藏干 | Earthly Branches II: Trines, Harms, Punishments and Hidden Stems | ✅ 2026-12-19 |
 | 6 | `nian-zhu-yue-zhu` | 年柱与月柱：立春与五虎遁 | Year and Month Pillars: Lichun and the Five-Tiger Method | ✅ 2026-12-20 |
-| 7 | `ri-zhu-shi-zhu` | 日柱与时柱：日数推算与五鼠遁 | Day and Hour Pillars: the Five-Rat Method | 未写 |
+| 7 | `ri-zhu-shi-zhu` | 日柱与时柱：日数推算与五鼠遁 | Day and Hour Pillars: the Five-Rat Method | ✅ 2026-12-21 |
 | 8 | `da-yun-liu-nian` | 大运与流年：顺逆与起运 | Luck Pillars and Annual Cycles | 未写 |
 | 9 | `pai-pan` | 排盘实践：读懂一张命盘 | Hands-on: Reading a Full Chart | 未写 |
 | 10 | `shi-shen-zonglun` | 十神总论 | The Ten Gods: Overview | 未写 |
@@ -268,6 +268,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 节 / 中气 | term / mid-qi | 十二节换月，中气不换月 |
 | 立春 | Lichun (Start of Spring) | 年界与寅月之节 |
 | 五虎遁月 | the Five-Tiger method | 由年干推月干起首 |
+| 五鼠遁时 | the Five-Rat method | 由日干推时干起首 |
 | 生肖 | zodiac animal | 每地支配一生肖 |
 | 提纲 | the Pivot (Month Branch) | |
 | 藏干 | Hidden Stems | |

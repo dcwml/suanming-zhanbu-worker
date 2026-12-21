@@ -12,6 +12,8 @@ import zipingDiZhi2Zh from "../content/ziping/di-zhi-2.zh.html";
 import zipingDiZhi2En from "../content/ziping/di-zhi-2.en.html";
 import zipingNianZhuYueZhuZh from "../content/ziping/nian-zhu-yue-zhu.zh.html";
 import zipingNianZhuYueZhuEn from "../content/ziping/nian-zhu-yue-zhu.en.html";
+import zipingRiZhuShiZhuZh from "../content/ziping/ri-zhu-shi-zhu.zh.html";
+import zipingRiZhuShiZhuEn from "../content/ziping/ri-zhu-shi-zhu.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -154,6 +156,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingNianZhuYueZhuZh, en: zipingNianZhuYueZhuEn },
+  },
+  {
+    slug: "ri-zhu-shi-zhu",
+    stage: 2,
+    no: 7,
+    publishedAt: "2026-12-21",
+    meta: {
+      zh: {
+        title: "日柱与时柱：日数推算与五鼠遁",
+        description:
+          "子平学堂第 7 讲：干支纪日连续循环与基准日推算原理，五鼠遁时口诀逐句拆解，0 点早子时口径定约，附五鼠遁推导全程核验命例。",
+      },
+      en: {
+        title: "Day and Hour Pillars: the Five-Rat Method",
+        description:
+          "Lesson 7 of Ziping Academy: the unbroken sixty-day ganzhi chain and the reference-day principle, the Five-Rat verse taken apart line by line, the early-Zi-hour convention fixed, with a fully verified derivation case.",
+      },
+    },
+    content: { zh: zipingRiZhuShiZhuZh, en: zipingRiZhuShiZhuEn },
   },
 ];
 

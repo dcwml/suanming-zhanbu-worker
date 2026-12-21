@@ -1,0 +1,66 @@
+<h1>Lesson 7: Day and Hour Pillars: the Five-Rat Method</h1>
+<section class="ziping-goals">
+  <h2>Goals of This Lesson</h2>
+  <ul>
+    <li>Say why the day pillar has no within-month formula, and understand the "reference day plus sixty-cycle" derivation principle.</li>
+    <li>Recite the Five-Rat verse and derive the hour pillar of any hour from the day stem.</li>
+    <li>Fix the Zi-hour convention: the early Zi hour from 0:00 belongs to its own day; the school that folds the late Zi hour into the next day is noted but not adopted.</li>
+    <li>Cast your own hour pillar and check it against the Five-Rat working.</li>
+  </ul>
+</section>
+<section class="ziping-body">
+  <h2>The Day Pillar: an Unbroken Sixty-Character Chain</h2>
+  <p>The third pillar is the day pillar — the ganzhi of the birth's own day. The year and month pillars of <a href="/en/ziping/nian-zhu-yue-zhu/">the previous lesson</a> were bounded by solar terms; the day pillar is different: ganzhi days form an <strong>unbroken chain</strong>, one step of the sixty-cycle per day from some ancient day to now, never pausing, never inserting a leap day. It does not restart at terms or new moons, so there is no rule of the form "the n-th day of a month is so-and-so" — which is exactly why the day pillar must be looked up in a perpetual calendar or a chart tool.</p>
+  <p>The principle is still worth knowing: with one cell per day and a cycle of sixty, <strong>choose any date whose day ganzhi is certain as a reference, count the days between it and the birth day, divide by sixty, and the remainder locates the day pillar</strong>. For instance, 1 January 2000 was a Wu-Wu day (verified); using it as a reference, any day can be reached forward or backward — the nearer the reference the easier the counting, the principle is the same. In practice no one counts by hand — perpetual calendars and chart tools do precisely this internally. One boundary to remember: the day pillar turns at midnight, which leads directly to the Zi-hour convention below.</p>
+  <p>The day pillar also carries the heaviest weight among the four: the day stem is the Day Master — the "self" of the whole Ten-God vocabulary, the axis of every naming from Lesson 10 onward; the day branch sits right beside it, the palace closest to the self, and takes the chief seat when Lesson 26 reads family and relations. Chart tools place the day pillar at the very centre for good reason.</p>
+  <h2>The Hour Pillar: the Branch from the Clock, the Stem from the Day</h2>
+  <p>The hour pillar has two halves. The branch comes from the clock: twelve hours of the day, one branch per two-hour block — 23:00–1:00 is Zi, 1:00–3:00 Chou, 3:00–5:00 Yin, on down to 21:00–23:00 Hai. This half has nothing to do with year or month; it reads the clock alone; when sorting by hand, note that a boundary hour belongs to the following block — 13:00 onward is Wei. The stem is derived from the day stem, by the verse called the <strong>Five-Rat method</strong> (the rat is the Zi hour; "shu" here means to derive):</p>
+  <p><strong>For Jia or Ji days, Jia returns to add Jia; for Yi or Geng days, Bing begins; for Bing or Xin days, start from Wu; for Ding or Ren days, Geng dwells at Zi; for Wu or Gui days, Ren-Zi is the true path.</strong></p>
+  <p>Line by line: with day stem Jia or Ji, the Zi hour's stem is Jia; with Yi or Geng, it is Bing; with Bing or Xin, it is Wu; with Ding or Ren, it is Geng; with Wu or Gui, it is Ren. Once the Zi hour's stem is fixed, run the stem order forward through the remaining hours. Five lines compress into one table:</p>
+  <table>
+    <thead>
+      <tr><th>Day stem</th><th>Zi hour starts</th><th>Twelve hour stems (Zi → Hai, in order)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Jia, Ji</td><td>Jia</td><td>Jia Yi Bing Ding Wu Ji Geng Xin Ren Gui Jia Yi</td></tr>
+      <tr><td>Yi, Geng</td><td>Bing</td><td>Bing Ding Wu Ji Geng Xin Ren Gui Jia Yi Bing Ding</td></tr>
+      <tr><td>Bing, Xin</td><td>Wu</td><td>Wu Ji Geng Xin Ren Gui Jia Yi Bing Ding Wu Ji</td></tr>
+      <tr><td>Ding, Ren</td><td>Geng</td><td>Geng Xin Ren Gui Jia Yi Bing Ding Wu Ji Geng Xin</td></tr>
+      <tr><td>Wu, Gui</td><td>Ren</td><td>Ren Gui Jia Yi Bing Ding Wu Ji Geng Xin Ren Gui</td></tr>
+    </tbody>
+  </table>
+  <h2>The Zi-Hour Convention: Early Zi from 0:00</h2>
+  <p>The Zi hour straddles midnight, and schools differ. This course now fixes its convention: <strong>in line with this site's chart tool, we take the early Zi hour beginning at 0:00</strong> — the block 0:00–1:00 belongs to its own day, whose day pillar has already turned; a birth between 23:00 and 24:00 keeps the current day's day pillar (the day changes at 0:00). The alternative reading, which folds everything after 23:00 into the next day, is <strong>noted but not adopted</strong>. The site's chart tool, as tested, outputs exactly this convention. Zi-hour births are the easiest place to step on the convention — one more item of the four-point checking list (year boundary, terms, Zi hour, leap months) is now in hand.</p>
+</section>
+<section class="ziping-example">
+  <h2>Example: the Five-Rat Derivation in Full</h2>
+  <p>Example case: born 22 March 1993 at 14:00, four pillars <strong>Gui-You · Yi-Mao · Ren-Yin · Ding-Wei</strong>. The hour pillar runs in four steps:</p>
+  <ol>
+    <li>Fix the day pillar: Ren-Yin (verified with lunar-javascript).</li>
+    <li>Fix the hour branch: 14:00 falls in the Wei hour (13:00–15:00).</li>
+    <li>Read the verse: day stem Ren matches "for Ding or Ren days, Geng dwells at Zi" — the Zi hour starts at Geng-Zi.</li>
+    <li>Run forward: Geng-Zi (Zi), Xin-Chou (Chou), Ren-Yin (Yin), Gui-Mao (Mao), Jia-Chen (Chen), Yi-Si (Si), Bing-Wu (Wu), Ding-Wei (Wei) — Wei is the eighth block, giving <strong>Ding-Wei</strong>, which matches the tool's output.</li>
+  </ol>
+  <p>Now an early-Zi case: born 16 March 2001 at 00:30, pillars <strong>Xin-Si · Xin-Mao · Wu-Yin · Ren-Zi</strong>. The day stem Wu matches "for Wu or Gui days, Ren-Zi is the true path" — the Zi hour is Ren-Zi; and the day pillar Wu-Yin belongs to 16 March itself (the day has turned at 0:00), a direct demonstration of the early-Zi convention.</p>
+  <p>The four pillars of these cases were verified by recalculation with lunar-javascript.</p>
+</section>
+<section class="ziping-practice">
+  <h2>Practice</h2>
+  <p><strong>Exercise 1</strong>: recite the Five-Rat verse and derive the Zi-hour pillar for Geng days, Jia days and Gui days.<br>Answer: Geng day Bing-Zi ("for Yi or Geng days, Bing begins"), Jia day Jia-Zi ("Jia returns to add Jia"), Gui day Ren-Zi ("Ren-Zi is the true path").</p>
+  <p><strong>Exercise 2</strong>: derive the You-hour pillar of 22 March 1993 (a Ren-Yin day).<br>Answer: a Ren day starts at Geng-Zi; running forward, Shen is Ren-Shen and You is Gui-You — the You hour (17:00–19:00) is Gui-You.</p>
+  <p><strong>Exercise 3</strong>: cast your own hour pillar with the <a href="/en/bazi/">BaZi chart tool</a> and check it against your Five-Rat working; if you were born after 23:00, pay attention to the tool's Zi-hour handling.</p>
+</section>
+<section class="ziping-recap">
+  <h2>Key Points</h2>
+  <ul>
+    <li>The day pillar = the birth day's ganzhi; ganzhi days run in an unbroken cycle with no within-month rule — derive it by the reference-day method (count days, divide by sixty) or read it from calendars and tools.</li>
+    <li>The hour branch is one branch per two hours, 23:00–1:00 being Zi; the hour stem comes from the day stem via the Five-Rat verse.</li>
+    <li>The Five-Rat verse: Jia-Ji adds Jia, Yi-Geng Bing begins, Bing-Xin starts from Wu, Ding-Ren Geng dwells at Zi, Wu-Gui's true path is Ren-Zi.</li>
+    <li>Zi-hour convention: the early Zi hour from 0:00 belongs to its own day; births after 23:00 keep the current day's pillar; the next-day reading is noted, not adopted.</li>
+    <li>All four pillars are now derivable: the year from Lichun, the month from the terms and the Five-Tiger verse, the day from calendars, the hour from the clock and the Five-Rat verse.</li>
+  </ul>
+  <p>Next lesson: Lesson 8, "Luck Pillars and Annual Cycles" — beyond the four pillars stands a fifth: the Luck Pillars, laid out forward or backward from the month pillar, with the starting age counted at three days per year.</p>
+</section>
+<section class="ziping-disclaimer">
+  <p>Ziping Academy content introduces traditional Chinese fate-calculation culture and does not constitute advice for real-life decisions.</p>
+</section>
