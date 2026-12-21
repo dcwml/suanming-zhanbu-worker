@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261222Zh from "../content/daily/2026-12-22.zh.html";
+import daily20261222En from "../content/daily/2026-12-22.en.html";
 import daily20261221Zh from "../content/daily/2026-12-21.zh.html";
 import daily20261221En from "../content/daily/2026-12-21.en.html";
 import daily20261220Zh from "../content/daily/2026-12-20.zh.html";
@@ -297,6 +299,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-22",
+    cover: "/covers/daily/2026-12-22.jpg",
+    meta: {
+      zh: { title: "2026年12月22日宜忌·马", description: "2026年12月22日（冬至）黄历宜忌：庚午马日司命黄道值日而恰逢月破——庚午冲子月月建，月破、大耗、灾煞、天火、厌对、招摇、五虚、血忌八煞环列，宜破屋、坏垣、治病、馀事勿取，忌移徙、入宅，路旁土纳音，冲鼠煞北，农历冬月十四，数九从今日起；生肖马今日运势与「冬至一阳生：一阳来复与拆旧迎新」科普。" },
+      en: { title: "Daily Almanac — December 22, 2026 (Horse)", description: "Daily almanac for December 22, 2026 — the Winter Solstice: a Gēng Wǔ Horse day under Sīmìng 司命, the Commander of Fate on the Yellow Path, yet falling on the Month's Breaker as Wǔ clashes the Zǐ month's builder, with Yuèpò, Dàhào, Zāishà, Tiānhuǒ, Yànduì, Zhāoyáo, Wǔxū and Xuèjì crowding the day; the favorable column is at its leanest — demolish houses, tear down walls, treat illness, take up no other matters — while relocation and moving into a new home stand avoided; Earth-by-the-Road Na Yin, clashing the Rat with the Sha in the North, the fourteenth day of the eleventh lunar month, the first day of the count of nines; Horse fortunes today and an insight into the Solstice — the returning yang and the tearing-down of the old to make room for the new." },
+    },
+    content: { zh: daily20261222Zh, en: daily20261222En },
+  },
   {
     date: "2026-12-21",
     cover: "/covers/daily/2026-12-21.jpg",
