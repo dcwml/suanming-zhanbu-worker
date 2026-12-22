@@ -74,7 +74,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 5 | `di-zhi-2` | 地支（下）：三合、六害、相刑与藏干 | Earthly Branches II: Trines, Harms, Punishments and Hidden Stems | ✅ 2026-12-19 |
 | 6 | `nian-zhu-yue-zhu` | 年柱与月柱：立春与五虎遁 | Year and Month Pillars: Lichun and the Five-Tiger Method | ✅ 2026-12-20 |
 | 7 | `ri-zhu-shi-zhu` | 日柱与时柱：日数推算与五鼠遁 | Day and Hour Pillars: the Five-Rat Method | ✅ 2026-12-21 |
-| 8 | `da-yun-liu-nian` | 大运与流年：顺逆与起运 | Luck Pillars and Annual Cycles | 未写 |
+| 8 | `da-yun-liu-nian` | 大运与流年：顺逆与起运 | Luck Pillars and Annual Cycles | ✅ 2026-12-22 |
 | 9 | `pai-pan` | 排盘实践：读懂一张命盘 | Hands-on: Reading a Full Chart | 未写 |
 | 10 | `shi-shen-zonglun` | 十神总论 | The Ten Gods: Overview | 未写 |
 | 11 | `zheng-guan-qi-sha` | 正官与七杀 | Direct Officer and Seven Killings | 未写 |
@@ -299,6 +299,8 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 建禄 / 月劫 / 阳刃 | Jian Lu / Yue Jie / Yang Blade | 拼音 + 释义 |
 | 大运 / 流年 / 小运 | Luck Pillar / annual pillar / minor luck | |
 | 起运 | starting age | |
+| 阳年 / 阴年 | yang year / yin year | 年干为阳干者为阳年 |
+| 干支并管 | stem and branch governing together | 大运十年干支同管；他说干支各管五年不采 |
 | 岁运并临 | duplicated pillar year | |
 | 冲提纲 | clashing the Month Branch | |
 | 伏吟 / 反吟 | fu-yin / fan-yin | 拼音 + 释义 |

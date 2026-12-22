@@ -14,6 +14,8 @@ import zipingNianZhuYueZhuZh from "../content/ziping/nian-zhu-yue-zhu.zh.html";
 import zipingNianZhuYueZhuEn from "../content/ziping/nian-zhu-yue-zhu.en.html";
 import zipingRiZhuShiZhuZh from "../content/ziping/ri-zhu-shi-zhu.zh.html";
 import zipingRiZhuShiZhuEn from "../content/ziping/ri-zhu-shi-zhu.en.html";
+import zipingDaYunLiuNianZh from "../content/ziping/da-yun-liu-nian.zh.html";
+import zipingDaYunLiuNianEn from "../content/ziping/da-yun-liu-nian.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -175,6 +177,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingRiZhuShiZhuZh, en: zipingRiZhuShiZhuEn },
+  },
+  {
+    slug: "da-yun-liu-nian",
+    stage: 2,
+    no: 8,
+    publishedAt: "2026-12-22",
+    meta: {
+      zh: {
+        title: "大运与流年：顺逆与起运",
+        description:
+          "子平学堂第 8 讲：大运自月柱顺逆排（阳年男顺阴年男逆阳年女逆阴年女顺），起运岁数三天折一岁，干支并管十年口径，流年与小运定位，附同一命例顺逆两链核验。",
+      },
+      en: {
+        title: "Luck Pillars and Annual Cycles",
+        description:
+          "Lesson 8 of Ziping Academy: Luck Pillars run forward or backward from the month pillar by year-stem polarity and gender, the starting age counts three days per year, ten years per pillar with stem and branch together, and one case shown both ways.",
+      },
+    },
+    content: { zh: zipingDaYunLiuNianZh, en: zipingDaYunLiuNianEn },
   },
 ];
 
