@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261223Zh from "../content/daily/2026-12-23.zh.html";
+import daily20261223En from "../content/daily/2026-12-23.en.html";
 import daily20261222Zh from "../content/daily/2026-12-22.zh.html";
 import daily20261222En from "../content/daily/2026-12-22.en.html";
 import daily20261221Zh from "../content/daily/2026-12-21.zh.html";
@@ -299,6 +301,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-23",
+    cover: "/covers/daily/2026-12-23.jpg",
+    meta: {
+      zh: { title: "2026年12月23日宜忌·羊", description: "2026年12月23日黄历宜忌：辛未羊日勾陈黑道值日——黑道六神至此走满，吉神仅要安一位，月煞、月虚、月害、四击、勾陈五煞环列，月支子与日支未构成六害（昨日冲今日害），宜安床、架马、祭祀、塑绘、开光、出行、理发、伐木、作梁、开柱眼、开厕、畋猎、破土、入殓、除服、成服、移柩、启钻、修坟、立碑二十事，忌作灶、安门、造桥、开市、安葬五事，路旁土纳音，冲牛煞西，农历冬月十五；生肖羊今日运势与「勾陈收尾：黄黑道十二神走满一周」科普。" },
+      en: { title: "Daily Almanac — December 23, 2026 (Goat)", description: "Daily almanac for December 23, 2026: a Xīn Wèi Goat day under Gōuchén 勾陈, the last of the Black Path's six, closing a full turn of the twelve gods; with only Yào'ān, the Spirit of Ease, auspicious and Yuèshà, Yuèxū, Yuèhài, Sìjī and Gōuchén standing against — the month's Zǐ water in the Six Harm with the day's Wèi (yesterday a clash, today a harm); twenty favorable matters from bed-setting, haircutting and sacred images to a full set of mourning steps, while building the stove, setting doors, building bridges, opening a market and burial stand avoided; Earth-by-the-Road Na Yin, clashing the Ox with the Sha in the West, the fifteenth day of the eleventh lunar month; Goat fortunes today and an insight into the Hooked Array — the wheel of twelve run complete." },
+    },
+    content: { zh: daily20261223Zh, en: daily20261223En },
+  },
   {
     date: "2026-12-22",
     cover: "/covers/daily/2026-12-22.jpg",
