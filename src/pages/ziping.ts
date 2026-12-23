@@ -16,6 +16,8 @@ import zipingRiZhuShiZhuZh from "../content/ziping/ri-zhu-shi-zhu.zh.html";
 import zipingRiZhuShiZhuEn from "../content/ziping/ri-zhu-shi-zhu.en.html";
 import zipingDaYunLiuNianZh from "../content/ziping/da-yun-liu-nian.zh.html";
 import zipingDaYunLiuNianEn from "../content/ziping/da-yun-liu-nian.en.html";
+import zipingPaiPanZh from "../content/ziping/pai-pan.zh.html";
+import zipingPaiPanEn from "../content/ziping/pai-pan.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -196,6 +198,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingDaYunLiuNianZh, en: zipingDaYunLiuNianEn },
+  },
+  {
+    slug: "pai-pan",
+    stage: 2,
+    no: 9,
+    publishedAt: "2026-12-23",
+    meta: {
+      zh: {
+        title: "排盘实践：读懂一张命盘",
+        description:
+          "子平学堂第 9 讲：命盘五要素逐项走读（四柱、十神、藏干、大运、神煞），真太阳时与北京时间的口径边界，排盘自查清单四项，附完整核验命例。",
+      },
+      en: {
+        title: "Hands-on: Reading a Full Chart",
+        description:
+          "Lesson 9 of Ziping Academy: walking a full chart item by item (four pillars, Ten Gods, hidden stems, Luck Pillars, symbolic stars), true solar time versus Beijing time, and the four-point casting checklist, with a fully verified example shared with Lesson 29.",
+      },
+    },
+    content: { zh: zipingPaiPanZh, en: zipingPaiPanEn },
   },
 ];
 

@@ -75,7 +75,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 6 | `nian-zhu-yue-zhu` | 年柱与月柱：立春与五虎遁 | Year and Month Pillars: Lichun and the Five-Tiger Method | ✅ 2026-12-20 |
 | 7 | `ri-zhu-shi-zhu` | 日柱与时柱：日数推算与五鼠遁 | Day and Hour Pillars: the Five-Rat Method | ✅ 2026-12-21 |
 | 8 | `da-yun-liu-nian` | 大运与流年：顺逆与起运 | Luck Pillars and Annual Cycles | ✅ 2026-12-22 |
-| 9 | `pai-pan` | 排盘实践：读懂一张命盘 | Hands-on: Reading a Full Chart | 未写 |
+| 9 | `pai-pan` | 排盘实践：读懂一张命盘 | Hands-on: Reading a Full Chart | ✅ 2026-12-23 |
 | 10 | `shi-shen-zonglun` | 十神总论 | The Ten Gods: Overview | 未写 |
 | 11 | `zheng-guan-qi-sha` | 正官与七杀 | Direct Officer and Seven Killings | 未写 |
 | 12 | `yin-xing` | 印星：正印与偏印 | Resource Stars: Direct and Indirect | 未写 |
@@ -313,6 +313,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 天乙贵人 / 桃花 / 驿马 | Nobleman / Peach Blossom / Travel Horse | 驿马亦作 Sky Horse，统一 Travel Horse |
 | 华盖 / 文昌 / 红鸾 / 魁罡 | Canopy / Literary Star / Red Phoenix / Kui-Gang | |
 | 早晚子时 | early / late Zi hour | |
+| 真太阳时 | true solar time | 随出生地经度而变，与东八区北京时间可差半小时以上 |
 
 ## 6. 每讲内容模板
 
