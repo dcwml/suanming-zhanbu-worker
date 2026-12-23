@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261224Zh from "../content/daily/2026-12-24.zh.html";
+import daily20261224En from "../content/daily/2026-12-24.en.html";
 import daily20261223Zh from "../content/daily/2026-12-23.zh.html";
 import daily20261223En from "../content/daily/2026-12-23.en.html";
 import daily20261222Zh from "../content/daily/2026-12-22.zh.html";
@@ -301,6 +303,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-24",
+    cover: "/covers/daily/2026-12-24.jpg",
+    meta: {
+      zh: { title: "2026年12月24日宜忌·猴", description: "2026年12月24日黄历宜忌：壬申猴日青龙黄道值日——黄道之首复归、十二神新一周自此开始，月德正临日干而九吉环列（月德、母仓、三合、天喜、天医、玉宇、除神、青龙、鸣吠），九坎、九焦、土符、大煞、五离五煞相随，宜嫁娶、祭祀、祈福、求嗣、开光、出行、解除、入宅、移徙、纳畜、入殓、破土、修坟、立碑十四事，忌伐木、作梁、动土、安床、栽种、造桥六事（三土煞锁土木），剑锋金纳音，冲虎煞南，农历冬月十六；生肖猴今日运势与「青龙复归：黄道为首而众吉为辅」科普。" },
+      en: { title: "Daily Almanac — December 24, 2026 (Monkey)", description: "Daily almanac for December 24, 2026: a Rén Shēn Monkey day under Qīnglóng 青龙, the Azure Dragon returning as head of the Yellow Path to open a new week of the twelve, with the Month's Virtue standing right on the day's stem and nine auspicious spirits in the ranks — Yuèdé, Mǔcāng, Sānhé, Tiānxǐ, Tiānyī, Yùyǔ, Chúshén, Qīnglóng and Míngwū — while Jiǔkǎn, Jiǔjiāo, Tǔfú, Dàshà and Wǔlí stand against; fourteen favorable matters open from marriage, moving into a new home, relocation and livestock to travel and cleansing, while felling trees, beams, ground-breaking, bed-setting, planting and bridge-building stand barred by the three earth spirits; Metal-of-the-Sword's-Edge Na Yin, clashing the Tiger with the Sha in the South, the sixteenth day of the eleventh lunar month; Monkey fortunes today and an insight into the Azure Dragon — the Yellow Path sets the tone and the host of auspicious spirits fills the offices." },
+    },
+    content: { zh: daily20261224Zh, en: daily20261224En },
+  },
   {
     date: "2026-12-23",
     cover: "/covers/daily/2026-12-23.jpg",
