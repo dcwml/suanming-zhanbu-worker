@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261225Zh from "../content/daily/2026-12-25.zh.html";
+import daily20261225En from "../content/daily/2026-12-25.en.html";
 import daily20261224Zh from "../content/daily/2026-12-24.zh.html";
 import daily20261224En from "../content/daily/2026-12-24.en.html";
 import daily20261223Zh from "../content/daily/2026-12-23.zh.html";
@@ -303,6 +305,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-25",
+    cover: "/covers/daily/2026-12-25.jpg",
+    meta: {
+      zh: { title: "2026年12月25日宜忌·鸡", description: "2026年12月25日黄历宜忌：癸酉鸡日明堂黄道值日而凶煞栏藏咸池——月建子属申子辰之局咸池正在酉，今日桃花正坐其位，母仓、金堂、除神、明堂、鸣吠五吉相扶，河魁、大时、大败、咸池、复日、五离六煞环列，宜祭祀、沐浴、理发、纳财、进人口、栽种、扫舍、捕捉、畋猎、结网十事，忌会亲友、安葬、入宅、移徙、安床、开市、行丧、出火、作灶、安门十事，剑锋金纳音，冲兔煞东，农历冬月十七；生肖鸡今日运势与「咸池：桃花的本名与它的双面性」科普。" },
+      en: { title: "Daily Almanac — December 25, 2026 (Rooster)", description: "Daily almanac for December 25, 2026: a Guǐ Yǒu Rooster day under Míngtáng 明堂, the Bright Hall of the Yellow Path, yet with Xiánchí 咸池 — the Peach Blossom proper — sitting in its own seat as the month's Zǐ meets the day's Yǒu; five auspicious spirits (Mǔcāng, Jīntáng, Chúshén, Míngtáng, Míngwū) against six malevolent ones (Hékuí, Dàshí, Dàbài, Xiánchí, Fù Rì, Wǔlí); ten favorable matters of tending oneself — worship, bathing, haircutting, collecting wealth, planting and sweeping — while meetings and feasts, markets, moving and the mourning rites stand avoided; Metal-of-the-Sword's-Edge Na Yin, clashing the Rabbit with the Sha in the East, the seventeenth day of the eleventh lunar month; Rooster fortunes today and an insight into the Pool of Desire — the Peach Blossom's proper name and its double face." },
+    },
+    content: { zh: daily20261225Zh, en: daily20261225En },
+  },
   {
     date: "2026-12-24",
     cover: "/covers/daily/2026-12-24.jpg",
