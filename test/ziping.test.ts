@@ -211,6 +211,28 @@ describe("ziping archive module", () => {
     expect(lesson!.content.en).toContain("verified by recalculation with lunar-javascript");
   });
 
+  it("registers lesson 10 (shi-shen-zonglun) in both languages", () => {
+    const lesson = findZipingLesson("shi-shen-zonglun");
+    expect(lesson).toBeDefined();
+    expect(lesson!.no).toBe(10);
+    expect(lesson!.stage).toBe(3);
+    expect(lesson!.publishedAt).toBe("2026-12-24");
+    expect(lesson!.meta.zh.title).toContain("十神总论");
+    expect(lesson!.meta.en.title).toContain("The Ten Gods: Overview");
+    for (const section of [
+      "ziping-goals",
+      "ziping-body",
+      "ziping-practice",
+      "ziping-recap",
+      "ziping-disclaimer",
+    ]) {
+      expect(lesson!.content.zh).toContain(`class="${section}"`);
+      expect(lesson!.content.en).toContain(`class="${section}"`);
+    }
+    expect(lesson!.content.zh).toContain("lunar-javascript");
+    expect(lesson!.content.en).toContain("lunar-javascript");
+  });
+
   it("keeps lessons ordered by course number with unique slugs starting at 1", () => {
     const nos = ZIPING_LESSONS.map((l) => l.no);
     expect([...nos].sort((a, b) => a - b)).toEqual(nos);

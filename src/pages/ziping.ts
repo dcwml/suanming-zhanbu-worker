@@ -18,6 +18,8 @@ import zipingDaYunLiuNianZh from "../content/ziping/da-yun-liu-nian.zh.html";
 import zipingDaYunLiuNianEn from "../content/ziping/da-yun-liu-nian.en.html";
 import zipingPaiPanZh from "../content/ziping/pai-pan.zh.html";
 import zipingPaiPanEn from "../content/ziping/pai-pan.en.html";
+import zipingShiShenZonglunZh from "../content/ziping/shi-shen-zonglun.zh.html";
+import zipingShiShenZonglunEn from "../content/ziping/shi-shen-zonglun.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -217,6 +219,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingPaiPanZh, en: zipingPaiPanEn },
+  },
+  {
+    slug: "shi-shen-zonglun",
+    stage: 3,
+    no: 10,
+    publishedAt: "2026-12-24",
+    meta: {
+      zh: {
+        title: "十神总论",
+        description:
+          "子平学堂第 10 讲：以日主为「我」的十神命名规则全表（同性为偏异性为正），五对人事意象框架，十神配宫位与六亲的通行口径，附批量核验的标注练习。",
+      },
+      en: {
+        title: "The Ten Gods: Overview",
+        description:
+          "Lesson 10 of Ziping Academy: the full naming rules taking the Day Master as the self (same polarity indirect, different polarity direct), the five paired frames of imagery, and the palaces and family correspondences, with bulk-verified exercises.",
+      },
+    },
+    content: { zh: zipingShiShenZonglunZh, en: zipingShiShenZonglunEn },
   },
 ];
 

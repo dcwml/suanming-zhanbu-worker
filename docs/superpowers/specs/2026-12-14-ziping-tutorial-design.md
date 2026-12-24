@@ -76,7 +76,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 7 | `ri-zhu-shi-zhu` | 日柱与时柱：日数推算与五鼠遁 | Day and Hour Pillars: the Five-Rat Method | ✅ 2026-12-21 |
 | 8 | `da-yun-liu-nian` | 大运与流年：顺逆与起运 | Luck Pillars and Annual Cycles | ✅ 2026-12-22 |
 | 9 | `pai-pan` | 排盘实践：读懂一张命盘 | Hands-on: Reading a Full Chart | ✅ 2026-12-23 |
-| 10 | `shi-shen-zonglun` | 十神总论 | The Ten Gods: Overview | 未写 |
+| 10 | `shi-shen-zonglun` | 十神总论 | The Ten Gods: Overview | ✅ 2026-12-24 |
 | 11 | `zheng-guan-qi-sha` | 正官与七杀 | Direct Officer and Seven Killings | 未写 |
 | 12 | `yin-xing` | 印星：正印与偏印 | Resource Stars: Direct and Indirect | 未写 |
 | 13 | `bi-jian-jie-cai` | 比肩与劫财 | Peer and Rob Wealth | 未写 |
@@ -287,6 +287,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 食神 / 伤官 | Eating God / Hurting Officer | |
 | 正财 / 偏财 | Direct Wealth / Indirect Wealth | |
 | 宫位 | Palaces | |
+| 六亲 | family and relations | 十神配六亲的传统口径，第 26 讲展开 |
 | 格局 | Structure | 英文圈亦作 Pattern，全站统一 Structure |
 | 顺用 / 逆用 | nurture / control | 顺用=宜生扶，逆用=宜制化 |
 | 相神 | Supporting God | |
