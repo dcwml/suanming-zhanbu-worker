@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261226Zh from "../content/daily/2026-12-26.zh.html";
+import daily20261226En from "../content/daily/2026-12-26.en.html";
 import daily20261225Zh from "../content/daily/2026-12-25.zh.html";
 import daily20261225En from "../content/daily/2026-12-25.en.html";
 import daily20261224Zh from "../content/daily/2026-12-24.zh.html";
@@ -305,6 +307,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-26",
+    cover: "/covers/daily/2026-12-26.jpg",
+    meta: {
+      zh: { title: "2026年12月26日宜忌·狗", description: "2026年12月26日黄历宜忌：甲戌狗日天刑黑道值日而吉神四吉滋长——月恩、四相、时阳、生气，五虚、八风、九空、往亡、天刑五煞相随，宜纳采、订盟、祭祀、祈福、求嗣、塑绘、解除、拆卸、修造、动土、竖柱、上梁、安门、置产、开池、掘井、纳畜、安床、栽种、造畜稠、破土、移柩、立碑二十三事，忌嫁娶、开市、出火、进人口、入殓、赴任、入宅、移徙、出行、安葬十事（往亡当班出行赴任皆避），山头火纳音，冲龙煞北，农历冬月十八；生肖狗今日运势与「往亡：民用读出行有失、兵家反用我往彼亡」科普。" },
+      en: { title: "Daily Almanac — December 26, 2026 (Dog)", description: "Daily almanac for December 26, 2026: a Jiǎ Xū Dog day under Tiānxíng 天刑, the Black Path's penal spirit, yet carried by four breaths of growth — Yuè'ēn, Sìxiàng, Shíyáng and Shēngqì — while Wǔxū, Bāfēng, Jiǔkōng, Wǎngwáng and Tiānxíng stand against; twenty-three favorable matters of building and acquiring open from betrothal, worship and construction to property, wells, livestock and planting, while marriage, markets, moving, travel and taking up a post stand avoided with Wǎngwáng on duty; Fire-on-the-Mountaintop Na Yin, clashing the Dragon with the Sha in the North, the eighteenth day of the eleventh lunar month; Dog fortunes today and an insight into Wǎngwáng — the civilian reads \"go and be lost,\" the strategist flips it to \"I go, they die.\"" },
+    },
+    content: { zh: daily20261226Zh, en: daily20261226En },
+  },
   {
     date: "2026-12-25",
     cover: "/covers/daily/2026-12-25.jpg",
