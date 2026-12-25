@@ -77,7 +77,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 8 | `da-yun-liu-nian` | 大运与流年：顺逆与起运 | Luck Pillars and Annual Cycles | ✅ 2026-12-22 |
 | 9 | `pai-pan` | 排盘实践：读懂一张命盘 | Hands-on: Reading a Full Chart | ✅ 2026-12-23 |
 | 10 | `shi-shen-zonglun` | 十神总论 | The Ten Gods: Overview | ✅ 2026-12-24 |
-| 11 | `zheng-guan-qi-sha` | 正官与七杀 | Direct Officer and Seven Killings | 未写 |
+| 11 | `zheng-guan-qi-sha` | 正官与七杀 | Direct Officer and Seven Killings | ✅ 2026-12-25 |
 | 12 | `yin-xing` | 印星：正印与偏印 | Resource Stars: Direct and Indirect | 未写 |
 | 13 | `bi-jian-jie-cai` | 比肩与劫财 | Peer and Rob Wealth | 未写 |
 | 14 | `shi-shen-shang-guan` | 食神与伤官 | Eating God and Hurting Officer | 未写 |
@@ -282,6 +282,8 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 土王四季 | Earth commanding the season's end | 土寄旺于每季之末十八日 |
 | 十神 | Ten Gods | |
 | 正官 / 七杀 | Direct Officer / Seven Killings | |
+| 官杀混杂 / 去留 | mixed officers and killings / keep one, discard the other | 合杀留官、去官留杀 |
+| 制杀 / 化杀 | taming / transforming the Killings | 食神制杀、印化杀 |
 | 正印 / 偏印（枭） | Direct Resource / Indirect Resource (Owl Star) | |
 | 比肩 / 劫财 | Peer / Rob Wealth | |
 | 食神 / 伤官 | Eating God / Hurting Officer | |

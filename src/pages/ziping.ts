@@ -20,6 +20,8 @@ import zipingPaiPanZh from "../content/ziping/pai-pan.zh.html";
 import zipingPaiPanEn from "../content/ziping/pai-pan.en.html";
 import zipingShiShenZonglunZh from "../content/ziping/shi-shen-zonglun.zh.html";
 import zipingShiShenZonglunEn from "../content/ziping/shi-shen-zonglun.en.html";
+import zipingZhengGuanQiShaZh from "../content/ziping/zheng-guan-qi-sha.zh.html";
+import zipingZhengGuanQiShaEn from "../content/ziping/zheng-guan-qi-sha.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -238,6 +240,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingShiShenZonglunZh, en: zipingShiShenZonglunEn },
+  },
+  {
+    slug: "zheng-guan-qi-sha",
+    stage: 3,
+    no: 11,
+    publishedAt: "2026-12-25",
+    meta: {
+      zh: {
+        title: "正官与七杀",
+        description:
+          "子平学堂第 11 讲：克我者的第一对——正官有情之克与七杀无情之克，官杀混杂与去留两法，制杀两路（食神制杀、印化杀）与杀不离制，附官透与食神制杀两个核验命例。",
+      },
+      en: {
+        title: "Direct Officer and Seven Killings",
+        description:
+          "Lesson 11 of Ziping Academy: the first controlling pair — the affectionate Officer and the merciless Killings, mixing and keep-one remedies, the two routes of taming (Eating God and Resource), with two verified cases reused in Lesson 17.",
+      },
+    },
+    content: { zh: zipingZhengGuanQiShaZh, en: zipingZhengGuanQiShaEn },
   },
 ];
 
