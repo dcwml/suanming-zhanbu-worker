@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261227Zh from "../content/daily/2026-12-27.zh.html";
+import daily20261227En from "../content/daily/2026-12-27.en.html";
 import daily20261226Zh from "../content/daily/2026-12-26.zh.html";
 import daily20261226En from "../content/daily/2026-12-26.en.html";
 import daily20261225Zh from "../content/daily/2026-12-25.zh.html";
@@ -307,6 +309,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-27",
+    cover: "/covers/daily/2026-12-27.jpg",
+    meta: {
+      zh: { title: "2026年12月27日宜忌·猪", description: "2026年12月27日黄历宜忌：乙亥猪日朱雀黑道值日，四相、王日二吉相扶，游祸、血支、重日、朱雀四煞环列，宜入宅、移徙、出行、进人口、修造、动土、起基、上梁、安门、造仓、补垣、塞穴、造畜稠十三事，忌嫁娶、开市、安床、栽种、安葬、祈福、开光、掘井八事（重日复临恐重丧），山头火纳音，冲蛇煞西，农历冬月十九；生肖猪今日运势与「朱雀：司言之神——言语是火」科普。" },
+      en: { title: "Daily Almanac — December 27, 2026 (Pig)", description: "Daily almanac for December 27, 2026: a Yǐ Hài Pig day under Zhūquè 朱雀, the Vermilion Bird of the Black Path, with Sìxiàng and Wáng Rì, the King's Day, standing beside, and Yóuhuò, Xuèzhī, Chóngrì and Zhūquè standing against; thirteen favorable matters of moving and building open — moving into a new home, relocation, travel, new household members and a full construction docket with granaries, wall-mending and livestock pens — while marriage, markets, planting, blessing-prayers and burial stand avoided on the Doubled Day for fear of repeated mourning; Fire-on-the-Mountaintop Na Yin, clashing the Snake with the Sha in the West, the nineteenth day of the eleventh lunar month; Pig fortunes today and an insight into the Vermilion Bird — the god of the word, for speech is fire." },
+    },
+    content: { zh: daily20261227Zh, en: daily20261227En },
+  },
   {
     date: "2026-12-26",
     cover: "/covers/daily/2026-12-26.jpg",
