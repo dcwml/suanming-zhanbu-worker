@@ -78,7 +78,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 9 | `pai-pan` | 排盘实践：读懂一张命盘 | Hands-on: Reading a Full Chart | ✅ 2026-12-23 |
 | 10 | `shi-shen-zonglun` | 十神总论 | The Ten Gods: Overview | ✅ 2026-12-24 |
 | 11 | `zheng-guan-qi-sha` | 正官与七杀 | Direct Officer and Seven Killings | ✅ 2026-12-25 |
-| 12 | `yin-xing` | 印星：正印与偏印 | Resource Stars: Direct and Indirect | 未写 |
+| 12 | `yin-xing` | 印星：正印与偏印 | Resource Stars: Direct and Indirect | ✅ 2026-12-26 |
 | 13 | `bi-jian-jie-cai` | 比肩与劫财 | Peer and Rob Wealth | 未写 |
 | 14 | `shi-shen-shang-guan` | 食神与伤官 | Eating God and Hurting Officer | 未写 |
 | 15 | `cai-xing-zuhe` | 财星与十神组合 | Wealth Stars and Ten-God Combinations | 未写 |
@@ -285,6 +285,8 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 官杀混杂 / 去留 | mixed officers and killings / keep one, discard the other | 合杀留官、去官留杀 |
 | 制杀 / 化杀 | taming / transforming the Killings | 食神制杀、印化杀 |
 | 正印 / 偏印（枭） | Direct Resource / Indirect Resource (Owl Star) | |
+| 枭神夺食 / 埋印 | the Owl seizing the Eating God / buried Resource | 偏印克食神；印多母旺子病 |
+| 官印相生 | the Officer-Resource relay | 官杀生印、印生日主 |
 | 比肩 / 劫财 | Peer / Rob Wealth | |
 | 食神 / 伤官 | Eating God / Hurting Officer | |
 | 正财 / 偏财 | Direct Wealth / Indirect Wealth | |

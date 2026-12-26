@@ -22,6 +22,8 @@ import zipingShiShenZonglunZh from "../content/ziping/shi-shen-zonglun.zh.html";
 import zipingShiShenZonglunEn from "../content/ziping/shi-shen-zonglun.en.html";
 import zipingZhengGuanQiShaZh from "../content/ziping/zheng-guan-qi-sha.zh.html";
 import zipingZhengGuanQiShaEn from "../content/ziping/zheng-guan-qi-sha.en.html";
+import zipingYinXingZh from "../content/ziping/yin-xing.zh.html";
+import zipingYinXingEn from "../content/ziping/yin-xing.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -259,6 +261,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingZhengGuanQiShaZh, en: zipingZhengGuanQiShaEn },
+  },
+  {
+    slug: "yin-xing",
+    stage: 3,
+    no: 12,
+    publishedAt: "2026-12-26",
+    meta: {
+      zh: {
+        title: "印星：正印与偏印",
+        description:
+          "子平学堂第 12 讲：生我者的第一对——正印有情庇荫与偏印（枭）生中带距，枭神夺食的中性口径，印多埋印（母旺子病），官印相生主线伏笔。",
+      },
+      en: {
+        title: "Resource Stars: Direct and Indirect",
+        description:
+          "Lesson 12 of Ziping Academy: what generates the self — the Direct Resource's affectionate shelter and the Indirect's offbeat craft, the Owl seizing the Eating God read neutrally, buried Resource and the Officer-Resource relay.",
+      },
+    },
+    content: { zh: zipingYinXingZh, en: zipingYinXingEn },
   },
 ];
 
