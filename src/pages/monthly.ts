@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import monthly202701Zh from "../content/monthly/2027-01.zh.html";
+import monthly202701En from "../content/monthly/2027-01.en.html";
 import monthly202612Zh from "../content/monthly/2026-12.zh.html";
 import monthly202612En from "../content/monthly/2026-12.en.html";
 import monthly202611Zh from "../content/monthly/2026-11.zh.html";
@@ -30,6 +32,20 @@ export const MONTHLY_ARCHIVE_META = {
 } as const;
 
 export const MONTHLY_POSTS: readonly MonthlyPost[] = [
+  {
+    month: "2027-01",
+    meta: {
+      zh: {
+        title: "2027年1月十二生肖每月运势（辛丑月）",
+        description: "2027年1月（农历辛丑月）十二生肖每月运势：小寒入丑月、湿土金库当令，月支丑六合鼠、三合蛇鸡、冲羊害马；附本月嫁娶、搬家、开业、出行、修造吉日速查。",
+      },
+      en: {
+        title: "Monthly Horoscope for All 12 Zodiacs — January 2027",
+        description: "January 2027 monthly fortune for all twelve Chinese zodiac signs: the Xīn Chǒu Ox month brings damp winter earth from Minor Cold through Major Cold; the month branch harmonizes with Rat, forms a trinity with Snake and Rooster while clashing with Goat; plus a quick reference of auspicious days for weddings, moving, business, travel and construction.",
+      },
+    },
+    content: { zh: monthly202701Zh, en: monthly202701En },
+  },
   {
     month: "2026-12",
     meta: {
