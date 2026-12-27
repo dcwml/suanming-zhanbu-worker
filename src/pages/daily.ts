@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261228Zh from "../content/daily/2026-12-28.zh.html";
+import daily20261228En from "../content/daily/2026-12-28.en.html";
 import daily20261227Zh from "../content/daily/2026-12-27.zh.html";
 import daily20261227En from "../content/daily/2026-12-27.en.html";
 import daily20261226Zh from "../content/daily/2026-12-26.zh.html";
@@ -309,6 +311,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-28",
+    cover: "/covers/daily/2026-12-28.jpg",
+    meta: {
+      zh: { title: "2026年12月28日宜忌·鼠", description: "2026年12月28日黄历宜忌：丙子鼠日金匮黄道值日而恰逢建日——月建、小时、土府相随，月厌、地火、触水龙又至，月空、官日、敬安、金匮、鸣吠对五吉相扶，宜造畜稠、教牛马两事（罕见单题日），忌入宅、移徙、分居、作灶、出火、安香、动土、嫁娶、掘井、扫舍、造桥十一事，涧下水纳音，冲马煞南，农历冬月二十；生肖鼠今日运势与「教牛马：老黄历最冷门的一页与农耕文明的底色」科普。" },
+      en: { title: "Daily Almanac — December 28, 2026 (Rat)", description: "Daily almanac for December 28, 2026: a Bǐng Zǐ Rat day under Jīnkuì 金匮, the Golden Vault of the Yellow Path, falling on the month's Builder day — Yuèjiàn, Xiǎoshí and Tǔfǔ attending with Yuèyàn, Dìhuǒ and Chù Shuǐlóng behind, while Yuèkōng, Guān Rì, Jìng'ān, Jīnkuì and Míngwūduì stand auspicious; the favorable column shrinks to a rare pair — building livestock pens and training cattle and horses — while eleven matters of moving, stove-fire and ground stand avoided; Water-in-the-Ravine Na Yin, clashing the Horse with the Sha in the South, the twentieth day of the eleventh lunar month; Rat fortunes today and an insight into training the draft beasts — the almanac's coldest page and its agrarian base color." },
+    },
+    content: { zh: daily20261228Zh, en: daily20261228En },
+  },
   {
     date: "2026-12-27",
     cover: "/covers/daily/2026-12-27.jpg",
