@@ -24,6 +24,8 @@ import zipingZhengGuanQiShaZh from "../content/ziping/zheng-guan-qi-sha.zh.html"
 import zipingZhengGuanQiShaEn from "../content/ziping/zheng-guan-qi-sha.en.html";
 import zipingYinXingZh from "../content/ziping/yin-xing.zh.html";
 import zipingYinXingEn from "../content/ziping/yin-xing.en.html";
+import zipingBiJianJieCaiZh from "../content/ziping/bi-jian-jie-cai.zh.html";
+import zipingBiJianJieCaiEn from "../content/ziping/bi-jian-jie-cai.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -280,6 +282,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingYinXingZh, en: zipingYinXingEn },
+  },
+  {
+    slug: "bi-jian-jie-cai",
+    stage: 3,
+    no: 13,
+    publishedAt: "2026-12-27",
+    meta: {
+      zh: {
+        title: "比肩与劫财",
+        description:
+          "子平学堂第 13 讲：同我者的第一对——比肩如兄、劫财别名败财，身弱得助与身旺再旺的吉凶反转，十干禄位与四组阳刃（阴刃不采），比劫夺财的结构意象。",
+      },
+      en: {
+        title: "Peer and Rob Wealth",
+        description:
+          "Lesson 13 of Ziping Academy: same-as-self — the Peer like a brother and Rob Wealth alias losing wealth, the reversal of help for the weak and surplus for the strong, the ten growth seats and four Yang Blades, and peers robbing wealth as structural imagery.",
+      },
+    },
+    content: { zh: zipingBiJianJieCaiZh, en: zipingBiJianJieCaiEn },
   },
 ];
 

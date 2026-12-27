@@ -79,7 +79,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 10 | `shi-shen-zonglun` | 十神总论 | The Ten Gods: Overview | ✅ 2026-12-24 |
 | 11 | `zheng-guan-qi-sha` | 正官与七杀 | Direct Officer and Seven Killings | ✅ 2026-12-25 |
 | 12 | `yin-xing` | 印星：正印与偏印 | Resource Stars: Direct and Indirect | ✅ 2026-12-26 |
-| 13 | `bi-jian-jie-cai` | 比肩与劫财 | Peer and Rob Wealth | 未写 |
+| 13 | `bi-jian-jie-cai` | 比肩与劫财 | Peer and Rob Wealth | ✅ 2026-12-27 |
 | 14 | `shi-shen-shang-guan` | 食神与伤官 | Eating God and Hurting Officer | 未写 |
 | 15 | `cai-xing-zuhe` | 财星与十神组合 | Wealth Stars and Ten-God Combinations | 未写 |
 | 16 | `yueling-geju` | 月令与格局总论 | The Month Branch and Structures | 未写 |
@@ -274,7 +274,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 藏干 | Hidden Stems | |
 | 本气 / 中气 / 余气 | main qi / middle qi / remnant qi | 藏干依次称谓 |
 | 透干 / 藏支 | revealed in the stems / hidden in the branches | 藏干现于天干谓之透 |
-| 长生 / 帝旺 / 墓库 | growth / peak / tomb stage | 三合局所取之三位 |
+| 长生 / 临官 / 帝旺 / 墓库 | growth / approaching-maturity / peak / tomb stage | 禄＝临官位、阳刃＝帝旺位 |
 | 人元司令分野 | Month-Command division of hidden stems | |
 | 通根 / 虚浮 | rooted / rootless (floating) | |
 | 得令 / 得地 / 得势 | in season / rooted / supported | |
@@ -287,7 +287,8 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 正印 / 偏印（枭） | Direct Resource / Indirect Resource (Owl Star) | |
 | 枭神夺食 / 埋印 | the Owl seizing the Eating God / buried Resource | 偏印克食神；印多母旺子病 |
 | 官印相生 | the Officer-Resource relay | 官杀生印、印生日主 |
-| 比肩 / 劫财 | Peer / Rob Wealth | |
+| 比肩 / 劫财 | Peer / Rob Wealth | 劫财别名败财 |
+| 比劫夺财 | peers robbing wealth | 结构意象，不作个体断语 |
 | 食神 / 伤官 | Eating God / Hurting Officer | |
 | 正财 / 偏财 | Direct Wealth / Indirect Wealth | |
 | 宫位 | Palaces | |
