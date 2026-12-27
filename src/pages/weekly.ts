@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import weekly20261228Zh from "../content/weekly/2026-12-28.zh.html";
+import weekly20261228En from "../content/weekly/2026-12-28.en.html";
 import weekly20261221Zh from "../content/weekly/2026-12-21.zh.html";
 import weekly20261221En from "../content/weekly/2026-12-21.en.html";
 import weekly20261214Zh from "../content/weekly/2026-12-14.zh.html";
@@ -54,6 +56,20 @@ export const WEEKLY_ARCHIVE_META = {
 } as const;
 
 export const WEEKLY_POSTS: readonly WeeklyPost[] = [
+  {
+    monday: "2026-12-28",
+    meta: {
+      zh: {
+        title: "十二生肖一周运势（2026年12月28日–2027年1月3日）",
+        description: "2026年12月28日至2027年1月3日十二生肖每周运势：特吉生肖猴、鸡、狗，次吉生肖鼠、牛、猪，丙午本命年的属马者本周宜守；周一金匮吉日冲马却宜项极简，周二天德吉日冲羊宜项次丰、开市交易立券移徙入宅皆宜，周三白虎凶日冲猴宜修造安葬忌嫁娶开市，周四跨年夜玉堂吉日冲鸡馀事勿取，周五元旦天牢凶日冲狗却宜项全周最丰、忌开市纳采订盟，周六玄武凶日冲猪宜嫁娶移徙入宅忌出行，周日司命吉日冲鼠馀事勿取收官；逐日干支速览与每日冲忌提醒。",
+      },
+      en: {
+        title: "Weekly Horoscope for All 12 Zodiacs — Dec 28, 2026 – Jan 3, 2027",
+        description: "Weekly fortune for all twelve Chinese zodiac signs, December 28, 2026 – January 3, 2027: Monkey, Rooster and Dog top the luckiest signs with Rat, Ox and Pig following, while Horse — in its own Bǐng Wǔ year — is advised to play it safe; Monday's Golden Chest day clashes the Horse yet keeps a spare almanac, Tuesday's Heavenly Virtue day carries the week's second-richest almanac with openings, trade and moving in favored, Wednesday's White Tiger day suits construction and burials yet bars weddings and openings, Thursday's New Year's Eve Jade Hall day marks nothing else advisable, Friday's New Year's Day Heavenly Prison runs the week's richest almanac yet bars market openings and betrothals, Saturday's Black Tortoise day favors weddings and moving in while barring travel, and Sunday's Director of Fate day closes with nothing else advisable; plus a day-by-day stems-and-branches overview with daily clash alerts.",
+      },
+    },
+    content: { zh: weekly20261228Zh, en: weekly20261228En },
+  },
   {
     monday: "2026-12-21",
     meta: {
