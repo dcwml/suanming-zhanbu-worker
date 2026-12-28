@@ -26,6 +26,8 @@ import zipingYinXingZh from "../content/ziping/yin-xing.zh.html";
 import zipingYinXingEn from "../content/ziping/yin-xing.en.html";
 import zipingBiJianJieCaiZh from "../content/ziping/bi-jian-jie-cai.zh.html";
 import zipingBiJianJieCaiEn from "../content/ziping/bi-jian-jie-cai.en.html";
+import zipingShiShenShangGuanZh from "../content/ziping/shi-shen-shang-guan.zh.html";
+import zipingShiShenShangGuanEn from "../content/ziping/shi-shen-shang-guan.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -301,6 +303,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingBiJianJieCaiZh, en: zipingBiJianJieCaiEn },
+  },
+  {
+    slug: "shi-shen-shang-guan",
+    stage: 3,
+    no: 14,
+    publishedAt: "2026-12-28",
+    meta: {
+      zh: {
+        title: "食神与伤官",
+        description:
+          "子平学堂第 14 讲：我生者的一对——食神温和吐秀与伤官锋芒外露，两条生财路线与化解路数，「伤官见官」古歌的语境边界，附两张旧盘的泄秀判断。",
+      },
+      en: {
+        title: "Eating God and Hurting Officer",
+        description:
+          "Lesson 14 of Ziping Academy: what the self generates — the Eating God's gentle flow and the Hurting Officer's sharp edge, two wealth routes and two remedies, and the context boundary of the old verse, with the output pair read on two standing charts.",
+      },
+    },
+    content: { zh: zipingShiShenShangGuanZh, en: zipingShiShenShangGuanEn },
   },
 ];
 

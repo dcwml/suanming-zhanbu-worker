@@ -80,7 +80,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 11 | `zheng-guan-qi-sha` | 正官与七杀 | Direct Officer and Seven Killings | ✅ 2026-12-25 |
 | 12 | `yin-xing` | 印星：正印与偏印 | Resource Stars: Direct and Indirect | ✅ 2026-12-26 |
 | 13 | `bi-jian-jie-cai` | 比肩与劫财 | Peer and Rob Wealth | ✅ 2026-12-27 |
-| 14 | `shi-shen-shang-guan` | 食神与伤官 | Eating God and Hurting Officer | 未写 |
+| 14 | `shi-shen-shang-guan` | 食神与伤官 | Eating God and Hurting Officer | ✅ 2026-12-28 |
 | 15 | `cai-xing-zuhe` | 财星与十神组合 | Wealth Stars and Ten-God Combinations | 未写 |
 | 16 | `yueling-geju` | 月令与格局总论 | The Month Branch and Structures | 未写 |
 | 17 | `geju-shang` | 格局详解（上）：官杀财四格 | Structures I: Officer, Killings and Wealth | 未写 |
@@ -290,6 +290,8 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 比肩 / 劫财 | Peer / Rob Wealth | 劫财别名败财 |
 | 比劫夺财 | peers robbing wealth | 结构意象，不作个体断语 |
 | 食神 / 伤官 | Eating God / Hurting Officer | |
+| 泄秀 | venting into brilliance | 日主精华经食伤外显 |
+| 伤官见官 | the Hurting Officer seeing the Officer | 古歌一句，语境有边界 |
 | 正财 / 偏财 | Direct Wealth / Indirect Wealth | |
 | 宫位 | Palaces | |
 | 六亲 | family and relations | 十神配六亲的传统口径，第 26 讲展开 |
