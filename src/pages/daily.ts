@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261229Zh from "../content/daily/2026-12-29.zh.html";
+import daily20261229En from "../content/daily/2026-12-29.en.html";
 import daily20261228Zh from "../content/daily/2026-12-28.zh.html";
 import daily20261228En from "../content/daily/2026-12-28.en.html";
 import daily20261227Zh from "../content/daily/2026-12-27.zh.html";
@@ -311,6 +313,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-29",
+    cover: "/covers/daily/2026-12-29.jpg",
+    meta: {
+      zh: { title: "2026年12月29日宜忌·牛", description: "2026年12月29日黄历宜忌：丁丑牛日天德黄道值日而月德合正临日干、六合拱身（子丑合），阴德、守日、吉期、不将、普护、宝光八吉环列，三丧、鬼哭、大退三煞专守哀事之门，宜订盟、纳采、造车器、祭祀、祈福、出行、安香、修造、动土、上梁、开市、交易、立券、移徙、入宅、会亲友、安机械、栽种、纳畜、盖屋、起基、安床、造畜稠二十三事，忌破土、安葬、行丧、开生坟四事，涧下水纳音，冲羊煞东，农历冬月廿一；生肖牛今日运势与「阴德：行善的收据落在天上」科普。" },
+      en: { title: "Daily Almanac — December 29, 2026 (Ox)", description: "Daily almanac for December 29, 2026: a Dīng Chǒu Ox day under Tiāndé 天德, the Heavenly Virtue of the Yellow Path, with the Month's Virtue in Union on the day's stem and the Six Harmony arching beneath — Yuèdéhé, Yīndé, Shǒurì, Jíqī, Liùhé, Bùjiāng, Pǔhù and Bǎoguāng in an eight-spirit row — while Sānsāng, Guǐkū and Dàtuì keep the mourning gate; twenty-three favorable matters swing open from betrothal, market-opening, trading and contracts to moving, relocation, reunions and a full construction docket, while breaking ground, burial, processions and the living tomb stand avoided; Water-in-the-Ravine Na Yin, clashing the Goat with the Sha in the East, the twenty-first day of the eleventh lunar month; Ox fortunes today and an insight into Hidden Virtue — the receipt of goodness filed in heaven." },
+    },
+    content: { zh: daily20261229Zh, en: daily20261229En },
+  },
   {
     date: "2026-12-28",
     cover: "/covers/daily/2026-12-28.jpg",
