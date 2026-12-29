@@ -81,7 +81,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 12 | `yin-xing` | 印星：正印与偏印 | Resource Stars: Direct and Indirect | ✅ 2026-12-26 |
 | 13 | `bi-jian-jie-cai` | 比肩与劫财 | Peer and Rob Wealth | ✅ 2026-12-27 |
 | 14 | `shi-shen-shang-guan` | 食神与伤官 | Eating God and Hurting Officer | ✅ 2026-12-28 |
-| 15 | `cai-xing-zuhe` | 财星与十神组合 | Wealth Stars and Ten-God Combinations | 未写 |
+| 15 | `cai-xing-zuhe` | 财星与十神组合 | Wealth Stars and Ten-God Combinations | ✅ 2026-12-29 |
 | 16 | `yueling-geju` | 月令与格局总论 | The Month Branch and Structures | 未写 |
 | 17 | `geju-shang` | 格局详解（上）：官杀财四格 | Structures I: Officer, Killings and Wealth | 未写 |
 | 18 | `geju-xia` | 格局详解（下）：印食伤四格 | Structures II: Resource and Output | 未写 |
@@ -293,6 +293,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 泄秀 | venting into brilliance | 日主精华经食伤外显 |
 | 伤官见官 | the Hurting Officer seeing the Officer | 古歌一句，语境有边界 |
 | 正财 / 偏财 | Direct Wealth / Indirect Wealth | |
+| 食神生财 / 杀印相生 / 财生杀党 / 官印双清 | Eating God generating Wealth / Killings-Resource relay / Wealth feeding the Killings / a clean Officer-Resource pair | 十神两两组合速览（第 15 讲） |
 | 宫位 | Palaces | |
 | 六亲 | family and relations | 十神配六亲的传统口径，第 26 讲展开 |
 | 格局 | Structure | 英文圈亦作 Pattern，全站统一 Structure |

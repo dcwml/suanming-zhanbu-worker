@@ -28,6 +28,8 @@ import zipingBiJianJieCaiZh from "../content/ziping/bi-jian-jie-cai.zh.html";
 import zipingBiJianJieCaiEn from "../content/ziping/bi-jian-jie-cai.en.html";
 import zipingShiShenShangGuanZh from "../content/ziping/shi-shen-shang-guan.zh.html";
 import zipingShiShenShangGuanEn from "../content/ziping/shi-shen-shang-guan.en.html";
+import zipingCaiXingZuheZh from "../content/ziping/cai-xing-zuhe.zh.html";
+import zipingCaiXingZuheEn from "../content/ziping/cai-xing-zuhe.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -322,6 +324,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingShiShenShangGuanZh, en: zipingShiShenShangGuanEn },
+  },
+  {
+    slug: "cai-xing-zuhe",
+    stage: 3,
+    no: 15,
+    publishedAt: "2026-12-29",
+    meta: {
+      zh: {
+        title: "财星与十神组合",
+        description:
+          "子平学堂第 15 讲：十神篇收官——我克者的正财偏财两副面孔，身旺任财与身弱财重，六组经典组合速览，与「组合吉凶的语境性」收官结论。",
+      },
+      en: {
+        title: "Wealth Stars and Ten-God Combinations",
+        description:
+          "Lesson 15 of Ziping Academy: Stage 3 closes — the two faces of Wealth, carrying wealth versus being carried by it, six classic combinations at a glance, and the closing principle that combinations judge only in context.",
+      },
+    },
+    content: { zh: zipingCaiXingZuheZh, en: zipingCaiXingZuheEn },
   },
 ];
 
