@@ -82,7 +82,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 13 | `bi-jian-jie-cai` | 比肩与劫财 | Peer and Rob Wealth | ✅ 2026-12-27 |
 | 14 | `shi-shen-shang-guan` | 食神与伤官 | Eating God and Hurting Officer | ✅ 2026-12-28 |
 | 15 | `cai-xing-zuhe` | 财星与十神组合 | Wealth Stars and Ten-God Combinations | ✅ 2026-12-29 |
-| 16 | `yueling-geju` | 月令与格局总论 | The Month Branch and Structures | 未写 |
+| 16 | `yueling-geju` | 月令与格局总论 | The Month Branch and Structures | ✅ 2026-12-30 |
 | 17 | `geju-shang` | 格局详解（上）：官杀财四格 | Structures I: Officer, Killings and Wealth | 未写 |
 | 18 | `geju-xia` | 格局详解（下）：印食伤四格 | Structures II: Resource and Output | 未写 |
 | 19 | `po-ge-xiang-shen` | 破格与相神 | Broken Structures and the Supporting God | 未写 |
@@ -297,6 +297,9 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 宫位 | Palaces | |
 | 六亲 | family and relations | 十神配六亲的传统口径，第 26 讲展开 |
 | 格局 | Structure | 英文圈亦作 Pattern，全站统一 Structure |
+| 八格 | the eight structures | 官杀财印食伤各正偏，共八格 |
+| 取格三步法 | the three steps of taking a Structure | 本气→透干→会支，顺序即优先级 |
+| 格局用神 / 扶抑用神 | the structural Useful God / the balancing Useful God | 用神两义，第 22 讲分梳 |
 | 顺用 / 逆用 | nurture / control | 顺用=宜生扶，逆用=宜制化 |
 | 相神 | Supporting God | |
 | 破格 | broken structure | |

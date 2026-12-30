@@ -30,6 +30,8 @@ import zipingShiShenShangGuanZh from "../content/ziping/shi-shen-shang-guan.zh.h
 import zipingShiShenShangGuanEn from "../content/ziping/shi-shen-shang-guan.en.html";
 import zipingCaiXingZuheZh from "../content/ziping/cai-xing-zuhe.zh.html";
 import zipingCaiXingZuheEn from "../content/ziping/cai-xing-zuhe.en.html";
+import zipingYueLingGeJuZh from "../content/ziping/yueling-geju.zh.html";
+import zipingYueLingGeJuEn from "../content/ziping/yueling-geju.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -343,6 +345,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingCaiXingZuheZh, en: zipingCaiXingZuheEn },
+  },
+  {
+    slug: "yueling-geju",
+    stage: 4,
+    no: 16,
+    publishedAt: "2026-12-30",
+    meta: {
+      zh: {
+        title: "月令与格局总论",
+        description:
+          "子平学堂第 16 讲：格局篇开篇——月令为提纲（当令之气、司令之权），八格名目，取格三步法（本气→透干→会支），格局用神与扶抑用神的定调声明，附三步法各一核验命例。",
+      },
+      en: {
+        title: "The Month Branch and Structures",
+        description:
+          "Lesson 16 of Ziping Academy: Stage 4 opens — the Month Branch as the Pivot, the eight structures, the three steps of taking a Structure (main qi, revealed stems, gathered frames), and the orientation statement on the two senses of the Useful God, with one verified case per step.",
+      },
+    },
+    content: { zh: zipingYueLingGeJuZh, en: zipingYueLingGeJuEn },
   },
 ];
 
