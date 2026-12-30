@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261231Zh from "../content/daily/2026-12-31.zh.html";
+import daily20261231En from "../content/daily/2026-12-31.en.html";
 import daily20261230Zh from "../content/daily/2026-12-30.zh.html";
 import daily20261230En from "../content/daily/2026-12-30.en.html";
 import daily20261229Zh from "../content/daily/2026-12-29.zh.html";
@@ -315,6 +317,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-31",
+    cover: "/covers/daily/2026-12-31.jpg",
+    meta: {
+      zh: { title: "2026年12月31日宜忌·兔", description: "2026年12月31日黄历宜忌：己卯兔日玉堂黄道值日而凶煞六位分量不轻——天罡、死神、月刑、天吏、致死、天贼，天恩、民日、不将、五合五吉相扶，宜祭祀、平治道涂、修坟、除服、成服、馀事勿取六事（建除轮到平日），忌移徙、入宅、嫁娶、掘井、安葬五事，城头土纳音，冲鸡煞西，农历冬月廿三，公历除夕；生肖兔今日运势与「平日：黄历不识元旦——岁末最后一日黄历给了一个平字」科普。" },
+      en: { title: "Daily Almanac — December 31, 2026 (Rabbit)", description: "Daily almanac for December 31, 2026: a Jǐ Mǎo Rabbit day under Yùtáng 玉堂, the Jade Hall of the Yellow Path, with Tiān'ēn, Mín Rì, Bùjiāng and Wǔhè beside, while Tiāngāng, Sǐshén, Yuèxíng, Tiānlì, Zhìsǐ and Tiānzéi press the scales — the favorable column opens only six matters (worship, road-mending, grave-repair and mourning garments, with the Duty wheel reaching Píng, the Even), appended with \"take up no other matters,\" while relocation, moving into a new home, marriage, wells and burial stand avoided; Earth-on-the-City-Wall Na Yin, clashing the Rooster with the Sha in the West, the twenty-third day of the eleventh lunar month — New Year's Eve on the Gregorian calendar; Rabbit fortunes today and an insight into the Even day — the almanac knows no New Year, and for the year's last day it gives one word: level." },
+    },
+    content: { zh: daily20261231Zh, en: daily20261231En },
+  },
   {
     date: "2026-12-30",
     cover: "/covers/daily/2026-12-30.jpg",
