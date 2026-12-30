@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20261230Zh from "../content/daily/2026-12-30.zh.html";
+import daily20261230En from "../content/daily/2026-12-30.en.html";
 import daily20261229Zh from "../content/daily/2026-12-29.zh.html";
 import daily20261229En from "../content/daily/2026-12-29.en.html";
 import daily20261228Zh from "../content/daily/2026-12-28.zh.html";
@@ -313,6 +315,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2026-12-30",
+    cover: "/covers/daily/2026-12-30.jpg",
+    meta: {
+      zh: { title: "2026年12月30日宜忌·虎", description: "2026年12月30日黄历宜忌：戊寅虎日白虎黑道值日而吉神九位环列——时德、相日、驿马、天后、天马、天巫、福德、福生、五合，五虚、归忌、白虎三煞相随，宜订盟、纳采、会亲友、安机械、开光、修造、动土、竖柱、上梁、盖屋、起基、造桥、栽种、纳畜、造畜稠、移柩、入殓、启钻、修坟、立碑、安葬二十一事，忌祈福、出火、嫁娶、入宅、开市、破土六事（归忌拦归），城头土纳音，冲猴煞北，农历冬月廿二；生肖虎今日运势与「驿马：驿站的马——动与静相冲处马蹄扬起」科普。" },
+      en: { title: "Daily Almanac — December 30, 2026 (Tiger)", description: "Daily almanac for December 30, 2026: a Wù Yín Tiger day under Báihǔ 白虎, the White Tiger of the Black Path, yet ringed by nine auspicious spirits — Shídé, Xiàngrì, Yìmǎ, Tiānhòu, Tiānmǎ, Tiānwū, Fúdé, Fúshēng and Wǔhé — while Wǔxū, Guījì and Báihǔ stand against; twenty-one favorable matters of pledging and building open from betrothal, reunions and construction to planting, livestock and the mourning rites, while blessing-prayers, hearth-fire, marriage, moving into a new home, markets and breaking ground stand avoided — the Post-Horse urges motion and the Return Taboo holds the rein; Earth-on-the-City-Wall Na Yin, clashing the Monkey with the Sha in the North, the twenty-second day of the eleventh lunar month; Tiger fortunes today and an insight into the Post-Horse — where stillness and motion clash, hooves rise." },
+    },
+    content: { zh: daily20261230Zh, en: daily20261230En },
+  },
   {
     date: "2026-12-29",
     cover: "/covers/daily/2026-12-29.jpg",
