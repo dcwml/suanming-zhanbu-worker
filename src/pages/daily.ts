@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20270101Zh from "../content/daily/2027-01-01.zh.html";
+import daily20270101En from "../content/daily/2027-01-01.en.html";
 import daily20261231Zh from "../content/daily/2026-12-31.zh.html";
 import daily20261231En from "../content/daily/2026-12-31.en.html";
 import daily20261230Zh from "../content/daily/2026-12-30.zh.html";
@@ -317,6 +319,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2027-01-01",
+    cover: "/covers/daily/2027-01-01.jpg",
+    meta: {
+      zh: { title: "2027年1月1日宜忌·龙", description: "2027年1月1日黄历宜忌：庚辰龙日天牢黑道值日而凶煞仅死气、天牢二位，天恩、三合、临日、时阴、天仓、不将、圣心七吉环列，日支辰与月建子作申子辰三合拱护，宜嫁娶、冠笄、祭祀、祈福、求嗣、雕刻、开光、安香、出行、入学、修造、动土、竖柱、上梁、盖屋、起基、安门、出火、移徙、入宅、掘井、造畜稠、安葬、破土、除服、成服二十六事，忌开市、纳采、订盟、作灶、造庙、造船、经络七事，白蜡金纳音，冲狗煞南，农历冬月廿四，公历元旦；生肖龙今日运势与「白蜡金：新年第一日配初凝之金——宜养宜炼不必急成」科普。" },
+      en: { title: "Daily Almanac — January 1, 2027 (Dragon)", description: "Daily almanac for January 1, 2027: a Gēng Chén Dragon day under Tiānláo 天牢, Heaven's Prison of the Black Path, with only Sǐqì and the Prison itself against, while Tiān'ēn, Sānhé, Lín Rì, Shíyīn, Tiāncāng, Bùjiāng and Shèngxīn ring the day and the day branch Chén half-joins the month-builder Zǐ; twenty-six favorable matters swing open from marriage, capping, travel, schooling and moving into a new home to a full construction docket and the mourning rites, while market-opening, betrothal, engagement, stove, temple, boat and loom stand avoided; Metal-of-White-Wax Na Yin, clashing the Dog with the Sha in the South, the twenty-fourth day of the eleventh lunar month — New Year's Day on the Gregorian calendar; Dragon fortunes today and an insight into White-Wax Gold — the year's first day wearing newly cast metal: nourish it, temper it, and do not hurry it into a vessel." },
+    },
+    content: { zh: daily20270101Zh, en: daily20270101En },
+  },
   {
     date: "2026-12-31",
     cover: "/covers/daily/2026-12-31.jpg",
