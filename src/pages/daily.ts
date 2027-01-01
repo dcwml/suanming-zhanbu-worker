@@ -1,5 +1,7 @@
 import type { Lang } from "../config/site";
 import type { PageMeta } from "./registry";
+import daily20270102Zh from "../content/daily/2027-01-02.zh.html";
+import daily20270102En from "../content/daily/2027-01-02.en.html";
 import daily20270101Zh from "../content/daily/2027-01-01.zh.html";
 import daily20270101En from "../content/daily/2027-01-01.en.html";
 import daily20261231Zh from "../content/daily/2026-12-31.zh.html";
@@ -327,6 +329,15 @@ export const DAILY_ARCHIVE_META = {
 } as const;
 
 export const DAILY_POSTS: readonly DailyPost[] = [
+  {
+    date: "2027-01-02",
+    cover: "/covers/daily/2027-01-02.jpg",
+    meta: {
+      zh: { title: "2027年1月2日宜忌·蛇", description: "2027年1月2日黄历宜忌：辛巳蛇日玄武黑道值日，天恩、五富、不将、益后四吉对症（不将主婚嫁、益后主嗣续、五富主财进），劫煞、小耗、重日、元武四煞各关一扇门——月建子属申子辰之局劫煞正在巳、今日劫煞正临，重日复临恐犯重丧，宜嫁娶、订盟、纳采、祭祀、祈福、求嗣、斋醮、安香、出火、修造、起基、盖屋、合脊、安门、安碓磑、动土、上梁、移徙、入宅十九事，忌出行、掘井、破土、行丧、安葬五事，白蜡金纳音，冲猪煞东，农历冬月廿五；生肖蛇今日运势与「劫煞：三合局的绝处——神煞像一间间房各配各的锁」科普。" },
+      en: { title: "Daily Almanac — January 2, 2027 (Snake)", description: "Daily almanac for January 2, 2027: a Xīn Sì Snake day under Xuánwǔ 玄武, the Dark Warrior of the Black Path, with four precisely aimed auspicious spirits — Tiān'ēn, Wǔfù, Bùjiāng and Yìhòu — against Jiéshà, Xiǎohào, Chóngrì and Yuánwǔ, each locking its own door: the Robbery Sha stands in its own seat (the month's Zǐ belongs to the Shēn-Zǐ-Chén frame whose Sha falls at Sì) and the Doubled Day returns, so nineteen favors swing the red doors wide — marriage, betrothal, heir-prayers, worship and a full construction docket with ridge-joining and beam-raising — while travel, wells, breaking ground, processions and burial stand barred; Metal-of-the-White-Wax Na Yin, clashing the Pig with the Sha in the East, the twenty-fifth day of the eleventh lunar month; Snake fortunes today and an insight into the Robbery Sha — the place where a Triple Harmony's qi runs out." },
+    },
+    content: { zh: daily20270102Zh, en: daily20270102En },
+  },
   {
     date: "2027-01-01",
     cover: "/covers/daily/2027-01-01.jpg",
