@@ -32,6 +32,8 @@ import zipingCaiXingZuheZh from "../content/ziping/cai-xing-zuhe.zh.html";
 import zipingCaiXingZuheEn from "../content/ziping/cai-xing-zuhe.en.html";
 import zipingYueLingGeJuZh from "../content/ziping/yueling-geju.zh.html";
 import zipingYueLingGeJuEn from "../content/ziping/yueling-geju.en.html";
+import zipingGejuShangZh from "../content/ziping/geju-shang.zh.html";
+import zipingGejuShangEn from "../content/ziping/geju-shang.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -364,6 +366,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingYueLingGeJuZh, en: zipingYueLingGeJuEn },
+  },
+  {
+    slug: "geju-shang",
+    stage: 4,
+    no: 17,
+    publishedAt: "2027-01-01",
+    meta: {
+      zh: {
+        title: "格局详解（上）：官杀财四格",
+        description:
+          "子平学堂第 17 讲：顺用与逆用总纲——正官格喜财生印护、七杀格喜食制印化、正偏财格喜食伤生忌比劫分，附七张经 lunar-javascript 核验的成破对照命例。",
+      },
+      en: {
+        title: "Structures I: Officer, Killings and Wealth",
+        description:
+          "Lesson 17 of Ziping Academy: the nurture principle across the Officer, Killings and two Wealth structures — likes, dreads, standing and broken forms, with seven verified case charts in matched pairs.",
+      },
+    },
+    content: { zh: zipingGejuShangZh, en: zipingGejuShangEn },
   },
 ];
 

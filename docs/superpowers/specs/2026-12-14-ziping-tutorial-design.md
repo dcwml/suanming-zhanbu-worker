@@ -83,7 +83,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 14 | `shi-shen-shang-guan` | 食神与伤官 | Eating God and Hurting Officer | ✅ 2026-12-28 |
 | 15 | `cai-xing-zuhe` | 财星与十神组合 | Wealth Stars and Ten-God Combinations | ✅ 2026-12-29 |
 | 16 | `yueling-geju` | 月令与格局总论 | The Month Branch and Structures | ✅ 2026-12-30 |
-| 17 | `geju-shang` | 格局详解（上）：官杀财四格 | Structures I: Officer, Killings and Wealth | 未写 |
+| 17 | `geju-shang` | 格局详解（上）：官杀财四格 | Structures I: Officer, Killings and Wealth | ✅ 2027-01-01 |
 | 18 | `geju-xia` | 格局详解（下）：印食伤四格 | Structures II: Resource and Output | 未写 |
 | 19 | `po-ge-xiang-shen` | 破格与相神 | Broken Structures and the Supporting God | 未写 |
 | 20 | `wai-ge` | 外格与变格：从格与专旺 | Special Structures: Followers and Dominant Elements | 未写 |
@@ -302,7 +302,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 格局用神 / 扶抑用神 | the structural Useful God / the balancing Useful God | 用神两义，第 22 讲分梳 |
 | 顺用 / 逆用 | nurture / control | 顺用=宜生扶，逆用=宜制化 |
 | 相神 | Supporting God | |
-| 破格 | broken structure | |
+| 成格 / 破格 | standing structure / broken structure | 成败先看天干配置（第 17 讲） |
 | 用神 / 喜神 / 忌神 / 仇神 | Useful God / favorable element / unfavorable element / antagonistic element | |
 | 通关 | bridging (element) | |
 | 调候 | seasonal adjustment | |
