@@ -50,6 +50,12 @@ import daily20261209Zh from "../content/daily/2026-12-09.zh.html";
 import daily20261209En from "../content/daily/2026-12-09.en.html";
 import daily20261208Zh from "../content/daily/2026-12-08.zh.html";
 import daily20261208En from "../content/daily/2026-12-08.en.html";
+import daily20261207Zh from "../content/daily/2026-12-07.zh.html";
+import daily20261207En from "../content/daily/2026-12-07.en.html";
+import daily20261206Zh from "../content/daily/2026-12-06.zh.html";
+import daily20261206En from "../content/daily/2026-12-06.en.html";
+import daily20261205Zh from "../content/daily/2026-12-05.zh.html";
+import daily20261205En from "../content/daily/2026-12-05.en.html";
 import daily20261204Zh from "../content/daily/2026-12-04.zh.html";
 import daily20261204En from "../content/daily/2026-12-04.en.html";
 import daily20261203Zh from "../content/daily/2026-12-03.zh.html";
@@ -106,6 +112,8 @@ import daily20261108Zh from "../content/daily/2026-11-08.zh.html";
 import daily20261108En from "../content/daily/2026-11-08.en.html";
 import daily20261107Zh from "../content/daily/2026-11-07.zh.html";
 import daily20261107En from "../content/daily/2026-11-07.en.html";
+import daily20261106Zh from "../content/daily/2026-11-06.zh.html";
+import daily20261106En from "../content/daily/2026-11-06.en.html";
 import daily20261105Zh from "../content/daily/2026-11-05.zh.html";
 import daily20261105En from "../content/daily/2026-11-05.en.html";
 import daily20261104Zh from "../content/daily/2026-11-04.zh.html";
@@ -545,6 +553,33 @@ export const DAILY_POSTS: readonly DailyPost[] = [
     content: { zh: daily20261208Zh, en: daily20261208En },
   },
   {
+    date: "2026-12-07",
+    cover: "/covers/daily/2026-12-07.jpg",
+    meta: {
+      zh: { title: "2026年12月7日宜忌·兔", description: "2026年12月7日（大雪）黄历宜忌：乙卯兔日玉堂黄道值日而凶煞六位分量极重——天罡、死神、月刑、天吏、致死、天贼，四相、民日、五合、玉堂、鸣吠对五吉相扶，宜栏仅祭祀、修饰垣墙并挂「馀事勿取」，忌栏直书「诸事不宜」——两道判词同日并见为黄历最严格局，月柱自此由己亥转庚子，大溪水纳音，冲鸡煞西，农历十月廿九；生肖兔今日运势与「大雪：三候里的寒极与生机暗动」科普。" },
+      en: { title: "Daily Almanac — December 7, 2026 (Rabbit)", description: "Daily almanac for December 7, 2026, Major Snow: a Yǐ Mǎo Rabbit day under Yùtáng 玉堂, the Jade Hall of the Yellow Path, yet six heavy malevolent spirits — Tiāngāng, Sǐshén, Yuèxíng, Tiānlì, Zhìsǐ and Tiānzéi — answer Sìxiàng, Mín Rì, Wǔhé, Yùtáng and Míngwūduì, so the favorable column opens only worship and plastering the walls appended with \"take up no other matters\" while the avoided column reads outright \"nothing is favorable\": two verdicts on one page, the almanac's strictest pattern, as the month pillar turns from Hài to Zǐ; Water-of-the-Great-Stream Na Yin, clashing the Rooster with the Sha in the West, the twenty-ninth day of the tenth lunar month; Rabbit fortunes today and an insight into Major Snow — its three phenologies, cold at its utmost and life stirring beneath." },
+    },
+    content: { zh: daily20261207Zh, en: daily20261207En },
+  },
+  {
+    date: "2026-12-06",
+    cover: "/covers/daily/2026-12-06.jpg",
+    meta: {
+      zh: { title: "2026年12月6日宜忌·虎", description: "2026年12月6日黄历宜忌：甲寅虎日天牢黑道值日而月德正临日干（亥卯未月月德在甲）、寅亥六合拱身，月德、四相、时德、相日、六合、五富、金堂、五合、鸣吠对九吉环列，河魁、死神、游祸、五虚、八风、八专、天牢七煞相随，宜纳采、移徙、纳财、开市、交易、立券、入宅、修造、动土、竖柱、起基、定磉、造庙、安香、出火、修饰垣墙、平治道涂、会亲友、出行、开池、开厕二十一事，忌开仓、盖屋、造桥、祭祀四事，大溪水纳音，冲猴煞北，农历十月廿八；生肖虎今日运势与「造庙安香宜而祭祀忌：把一件事拆到最小单位定宜忌」科普。" },
+      en: { title: "Daily Almanac — December 6, 2026 (Tiger)", description: "Daily almanac for December 6, 2026: a Jiǎ Yín Tiger day under Tiānláo 天牢, Heaven's Prison of the Black Path, yet with Yuèdé 月德, the Month's Virtue, standing right on the day's stem and the Yín-Hài Six Harmony arching over — nine auspicious names against Hékuí, Sǐshén, Yóuhuò, Wǔxū, Bāfēng, Bāzhuān and the Prison — opening twenty-one favorable matters from betrothal, market-opening, trading, contracts, moving in and relocation to a full construction docket and even temple-building and incense, while the granary, roofing, bridges and sacrifice stand avoided; Water-of-the-Great-Stream Na Yin, clashing the Monkey with the Sha in the North, the twenty-eighth day of the tenth lunar month; Tiger fortunes today and an insight into why temple-building is favored while sacrifice is barred — one matter cut to its smallest units." },
+    },
+    content: { zh: daily20261206Zh, en: daily20261206En },
+  },
+  {
+    date: "2026-12-05",
+    cover: "/covers/daily/2026-12-05.jpg",
+    meta: {
+      zh: { title: "2026年12月5日宜忌·牛", description: "2026年12月5日黄历宜忌：癸丑牛日玉堂黄道值日而凶煞九位为近日之最——月厌、地火、九空、大煞、归忌、八专、触水龙、了戾、阴错，天恩、守日、天巫、福德、玉宇、玉堂六吉相扶，宜栏仅塑绘、会亲友、安机械、塞穴、结网、裁衣、经络七事（皆不涉门户财货神祇的室内细活），忌嫁娶、开市、祈福、斋醮、安葬五事，桑柘木纳音，冲羊煞东，农历十月廿七；生肖牛今日运势与「桑柘木：一棵养人的树，不必长成栋梁」科普。" },
+      en: { title: "Daily Almanac — December 5, 2026 (Ox)", description: "Daily almanac for December 5, 2026: a Guǐ Chǒu Ox day under Míngtáng 明堂, the Bright Hall of the Yellow Path, yet nine malevolent spirits in the heaviest muster of late — Yuèyàn, Dìhuǒ, Jiǔkōng, Dàshà, Guījì, Bāzhuān, Chù Shuǐlóng, Liǎolì and Yīncuò — against Tiān'ēn, Shǒurì, Tiānwū, Fúdé, Yùyǔ and Míngtáng, closing the favorable column to seven indoor matters — sculpting images, meeting friends, installing machinery, plugging holes, setting nets, cutting garments and spinning thread — while marriage, markets, blessing-prayers, Daoist rites and burial stand avoided; Mulberry-and-Locust Na Yin, clashing the Goat with the Sha in the East, the twenty-seventh day of the tenth lunar month; Ox fortunes today and an insight into mulberry and locust — the tree that feeds people need not grow into a pillar." },
+    },
+    content: { zh: daily20261205Zh, en: daily20261205En },
+  },
+  {
     date: "2026-12-04",
     cover: "/covers/daily/2026-12-04.jpg",
     meta: {
@@ -795,6 +830,15 @@ export const DAILY_POSTS: readonly DailyPost[] = [
       en: { title: "Daily Almanac — November 7, 2026 (Rooster)", description: "Daily almanac for November 7, 2026, Start of Winter: a Yǐ Yǒu day under the Black Path's Zhūquè, the Vermilion Bird, with nine auspicious spirits ranged — the Heavenly Virtue, the Mother's Granary, the Spirit of Sweeping and more; favorable for dispelling and releasing, all other matters set aside, and the avoided column empty — every ban gathered into \"no other matters.\" The month pillar turns to Jǐ Hài as water's season opens, a Spring Middle Water day answering the term, clashing the Rabbit with the Sha in the East; Rooster fortunes today and an insight into Start of Winter — the Eight Nodes, the three pentads of storing, and the old rite of welcoming winter in the northern suburbs." },
     },
     content: { zh: daily20261107Zh, en: daily20261107En },
+  },
+  {
+    date: "2026-11-06",
+    cover: "/covers/daily/2026-11-06.jpg",
+    meta: {
+      zh: { title: "2026年11月6日宜忌·猴", description: "2026年11月6日黄历宜忌：甲申猴日金匮黄道值日，王日、驿马、天后、时阳、生气、六仪、金堂、除神、金匮、鸣吠十吉环列而凶煞仅厌对、招摇、五离三位，月建戌属寅午戌之局驿马正在申，宜嫁娶、订盟、纳采、祭祀、祈福、出行、求医、治病、出火、移徙、入宅十一事（皆入库迎入之事），忌开市、开仓、出货财、安床、安门、安葬六事（皆出库散财之象），泉中水纳音，冲虎煞南，农历九月廿八明日立冬；生肖猴今日运势与「泉中水：纳音里的六种水」科普。" },
+      en: { title: "Daily Almanac — November 6, 2026 (Monkey)", description: "Daily almanac for November 6, 2026: a Jiǎ Shēn Monkey day under Jīnkuì 金匮, the Golden Vault of the Yellow Path, with ten auspicious names — Wáng Rì, Yìmǎ, Tiānhòu, Shíyáng, Shēngqì, Liùyí, Jīntáng, Chúshén, Jīnkuì and Míngwū — against only Yànduì, Zhāoyáo and Wǔlí, the month's Post-Horse standing at Shēn, opening eleven favorable matters of storing in — marriage, betrothal, worship, travel, healing, hearth-fire and moving in — while markets, granary-opening, disbursing goods, bed-setting, door-setting and burial, all matters of drawing out, stand avoided; Water-from-the-Spring Na Yin, clashing the Tiger with the Sha in the South, the twenty-eighth day of the eighth lunar month, the eve of the Start of Winter; Monkey fortunes today and an insight into the six waters of the Na Yin." },
+    },
+    content: { zh: daily20261106Zh, en: daily20261106En },
   },
   {
     date: "2026-11-05",
