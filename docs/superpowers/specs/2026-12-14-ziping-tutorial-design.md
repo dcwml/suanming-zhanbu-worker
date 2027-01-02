@@ -84,7 +84,7 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 15 | `cai-xing-zuhe` | 财星与十神组合 | Wealth Stars and Ten-God Combinations | ✅ 2026-12-29 |
 | 16 | `yueling-geju` | 月令与格局总论 | The Month Branch and Structures | ✅ 2026-12-30 |
 | 17 | `geju-shang` | 格局详解（上）：官杀财四格 | Structures I: Officer, Killings and Wealth | ✅ 2027-01-01 |
-| 18 | `geju-xia` | 格局详解（下）：印食伤四格 | Structures II: Resource and Output | 未写 |
+| 18 | `geju-xia` | 格局详解（下）：印食伤四格 | Structures II: Resource and Output | ✅ 2027-01-02 |
 | 19 | `po-ge-xiang-shen` | 破格与相神 | Broken Structures and the Supporting God | 未写 |
 | 20 | `wai-ge` | 外格与变格：从格与专旺 | Special Structures: Followers and Dominant Elements | 未写 |
 | 21 | `qiang-ruo` | 日主强弱判断 | Judging the Day Master's Strength | 未写 |
@@ -286,6 +286,9 @@ export function zipingArchive();                // 含上一讲/下一讲邻接�
 | 制杀 / 化杀 | taming / transforming the Killings | 食神制杀、印化杀 |
 | 正印 / 偏印（枭） | Direct Resource / Indirect Resource (Owl Star) | |
 | 枭神夺食 / 埋印 | the Owl seizing the Eating God / buried Resource | 偏印克食神；印多母旺子病 |
+| 财坏印 | Wealth damaging the Resource | 正印格第一忌（第 18 讲） |
+| 拟印 | the tamed Owl | 偏印得财制化之名（第 18 讲） |
+| 伤官配印 / 伤官用财 | Hurting Officer with Resource / with Wealth | 伤官格两条成路，忌财印并见 |
 | 官印相生 | the Officer-Resource relay | 官杀生印、印生日主 |
 | 比肩 / 劫财 | Peer / Rob Wealth | 劫财别名败财 |
 | 比劫夺财 | peers robbing wealth | 结构意象，不作个体断语 |

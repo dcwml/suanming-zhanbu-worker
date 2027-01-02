@@ -34,6 +34,8 @@ import zipingYueLingGeJuZh from "../content/ziping/yueling-geju.zh.html";
 import zipingYueLingGeJuEn from "../content/ziping/yueling-geju.en.html";
 import zipingGejuShangZh from "../content/ziping/geju-shang.zh.html";
 import zipingGejuShangEn from "../content/ziping/geju-shang.en.html";
+import zipingGejuXiaZh from "../content/ziping/geju-xia.zh.html";
+import zipingGejuXiaEn from "../content/ziping/geju-xia.en.html";
 
 export interface ZipingLesson {
   /** 常青章节 slug（URL 键，双语共用，无日期无序号） */
@@ -385,6 +387,25 @@ export const ZIPING_LESSONS: readonly ZipingLesson[] = [
       },
     },
     content: { zh: zipingGejuShangZh, en: zipingGejuShangEn },
+  },
+  {
+    slug: "geju-xia",
+    stage: 4,
+    no: 18,
+    publishedAt: "2027-01-02",
+    meta: {
+      zh: {
+        title: "格局详解（下）：印食伤四格",
+        description:
+          "子平学堂第 18 讲：正印格官印相生忌财坏印、偏印格枭得制名拟印、食神格身旺生财忌枭夺，伤官格配印用财见官三路之辨——逆用原则正式登场，附同日三盘等八例核验命例。",
+      },
+      en: {
+        title: "Structures II: Resource and Output",
+        description:
+          "Lesson 18 of Ziping Academy: the Direct Resource's Officer relay and Wealth's damage, the tamed Owl, the Eating God's chain, and the Hurting Officer's three routes — the rein principle on stage, with eight verified cases including a same-day triple.",
+      },
+    },
+    content: { zh: zipingGejuXiaZh, en: zipingGejuXiaEn },
   },
 ];
 
